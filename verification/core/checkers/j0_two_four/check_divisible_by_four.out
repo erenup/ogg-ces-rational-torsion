@@ -1,0 +1,22 @@
+PASS E1 T^x L^y = L^(y/t) D_t T^(x/t), t = 1 + xy, and the torus relations (1514 cases)
+PASS E1-control the factorisation with y in place of y/t fails in 746 cases
+PASS E2 image of Gamma_0(2^2) in SL_2(Z/2^5): order 2^12, abelianisation of order 128, T and L_a of order 8, 8 there, -1 non-trivial there
+PASS E2 image of Gamma_0(2^3) in SL_2(Z/2^6): order 2^14, abelianisation of order 256, T and L_a of order 8, 8 there, -1 non-trivial there, D_(1+2^a) trivial there
+PASS E2 image of Gamma_0(2^4) in SL_2(Z/2^7): order 2^16, abelianisation of order 512, T and L_a of order 8, 8 there, -1 non-trivial there, D_(1+2^a) trivial there
+PASS E2 image of Gamma_0(2^5) in SL_2(Z/2^8): order 2^18 (not enumerated), abelianisation of order 1024, T and L_a of order 8, 8 there, -1 non-trivial there, D_(1+2^a) trivial there
+PASS E2-control for a = 2 the element D_5 is not trivial in the abelianisation
+PASS E2-control for (a, f) = (3, 4) the abelianisation has order 64 < 256
+PASS E3 theta_v(L_a) = zeta_8^(-sum 2^(a-i) c_i) for 240 cubes of eta quotients, levels 4..128
+PASS E3 the characters are multiplicative on 1875 products
+PASS E3 c -> (sum 2^i c_i, -sum 2^(a-i) c_i) is onto (Z/8)^2 for 2 <= a <= 10
+PASS E3 the character of (eta(z)^2 eta(2z)/(eta(4z) eta(8z)^2))^3 is chi_8(d) on 600 elements of Gamma_0(8)
+PASS E3-control it is non-trivial on 318 of them
+PASS E3 the character of (eta(z)/eta(2z))^12 is sgn on 600 elements of Gamma_0(4)
+PASS E3-control sgn is non-trivial on 300 of them
+PASS E3 the character of (eta(z)^6 eta(4z)^4/eta(2z)^10)^3 is psi_2 chi_-4 on 600 elements of Gamma_0(4)
+PASS E4 exponents of eta(delta z/2) eta(delta (z+1)/2): 3[delta|n] - [2 delta|n] (delta odd), 2[delta/2 | n] (delta even) (32989 values)
+PASS E4 prod (1 - (-q)^n) * (q;q) (q^4;q^4) = (q^2;q^2)^3 modulo q^160
+PASS E4-control the identity with exponent 2 fails
+PASS E5 tau_{2j} gamma tau_{2j'}^-1 lies in Gamma_0(L') ∩ Gamma^0(2), same d modulo odd primes, = T^(2j/r) gamma T^(-2j'/r) mod 2^7 (1110 matrices)
+PASS E5-control with j' = j the matrix is not integral in 308 cases
+ALL PASS

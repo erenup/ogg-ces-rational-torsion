@@ -1,0 +1,17 @@
+Source: Yifan Yang, “Modular units and cuspidal divisor class groups of X_1(N),” arXiv:0712.0629v1.
+Source SHA-256 of the complete source text formerly used for these checks:
+b03864715bb58fac9e2783d11e0e5df5524383b3588578eaa5decac6b28778f4
+This file contains only the rows and quoted statements used by deltaB_tables.py.
+
+20 3 22 · 5 cyclic
+21 5 2 · 7 · 13 cyclic
+25 12 5 · 71 · 641 cyclic
+49 69 73 · 113 · 2437 · 1940454849859 [7, 26183855453442042671]
+
+(1) Is C1∞ (N ) the full rational torsion subgroup of J1 (N ) when the ∞-cusps are the only cusps whose images in J1 (N ) are rational over Q?
+
+Proposition 1 ([30, Corollary 2]). The functions Eg satisfy
+Eg+N = E−g = −Eg.
+
+Proposition 2 ([30, Corollary 3]). … for the cases where N is a positive odd integer … Proposition 3 ([30, Lemma 2]). The order of the function Eg at a cusp a/c of
+is (c, N )B2 (ag/(c, N ))/2

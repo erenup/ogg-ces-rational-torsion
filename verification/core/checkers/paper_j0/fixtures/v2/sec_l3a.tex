@@ -1,0 +1,264 @@
+\section{\texorpdfstring{$J_0(N)$ at $\ell=3$: levels not divisible by $9$}{J0(N) at l = 3: levels not divisible by 9}}\label{sec:l3a}
+
+In this section and the next $\ell=3$ and $\G=\G_0(N)$; we write $A(N)=A_3(N)$, $A'(N)=A'_3(N)$. An elliptic point
+of order $3$ of $X_0(N)$ is a point of $Y_0(N)$ above which $e_z=3$; these are the points with $j=0$ at which
+$j\colon X_0(N)\to X(1)$ is unramified, so their set is $G_\Q$-stable. Their number is \cite[Proposition 1.43]{Shi}
+\[ \nu_3(N)=0\ \text{ if }9\mid N,\qquad\nu_3(N)=\prod_{s\mid N}\Bigl(1+\Bigl(\frac{-3}s\Bigr)\Bigr)\ \text{ otherwise}, \]
+with $(\frac{-3}3)=0$. Let $A^j(N)$ be the group of $f\in A(N)$ such that the residue of $\ord_x(f)$ modulo $3$ is
+the same for all elliptic points $x$ of order $3$ (no condition if there are none). So
+$A'(N)\subseteq A^j(N)\subseteq A(N)$. Let $\mathcal N_c$ be the set of integers $N=3^vM$ with $v\in\{0,1\}$ and
+$M\ge1$ a product of primes congruent to $1$ modulo $3$; for $N\in\mathcal N_c$, $\nu_3(N)=2^t\ge1$, $t$ the number
+of prime divisors of $M$.
+
+\begin{theorem}\label{thm:l3C}
+For every $N\in\mathcal N_c$:
+\[ A^j(N)=\Q^\times\,U(N)\,j^{\Z}\,\cF_0(N)^{\times3}\qquad\text{and}\qquad A'(N)=\Q^\times\,U(N)\,\cF_0(N)^{\times3}. \]
+Consequently $J_0(N)(\Q)_{\tors}[3^\infty]=C_N(\Q)[3^\infty]=C(N)[3^\infty]$, and $C(N)$ is $3$-saturated in
+$J_0(N)(\Q)$.
+\end{theorem}
+
+\subsection{Elliptic points}
+\begin{lemma}\label{lem:j3}
+{\rm(a)} $j\in A^j(N)$, with $\ord_x(j)=1$ at every elliptic point $x$ of order $3$; hence
+$A^j(N)=A'(N)\cdot j^\Z$ if $\nu_3(N)>0$.
+
+{\rm(b)} $\up_3(j)$ is a cube; so $\pat(j)=0$.
+
+{\rm(c)} If $r$ is a prime, $f\in A^j(N)$, and $x$ is an elliptic point of order $3$ of $X_0(Nr)$ with image $x'$ in
+$X_0(N)$, then $x'$ is elliptic of order $3$ and $\ord_x(f)=\ord_{x'}(f)$. So $A^j(N)\subseteq A^j(Nr)$ and
+$A'(N)\subseteq A'(Nr)$.
+\end{lemma}
+\begin{proof}
+(a) $j$ has a zero of order $3$ at the points of $\SL_2(\Z)\rho$, $\rho=e^{2\pi i/3}$, and no other zero on $\HH$.
+(b) $j=E_4^3/\Delta=q^{-1}\bigl(E_4(q)/\prod(1-q^n)^8\bigr)^3$ with $E_4\in1+q\Z[[q]]$. (c) A stabiliser of order $3$
+in $\G_0(Nr)/\{\pm1\}$ is contained in the stabiliser in $\G_0(N)/\{\pm1\}$, and $\ord_x(f)=\ord_z(f)/3=\ord_{x'}(f)$.
+\end{proof}
+
+\begin{lemma}[Twist-norms and elliptic points]\label{lem:twistell3}
+Let $r\ne3$ be a prime dividing $N$, $N^\flat=\lcm(N,r^2)$, $f\in A(N)$, and $x$ an elliptic point of order $3$ of
+$X_0(N^\flat)$ with image $x'$ in $X_0(N)$. Then $\ord_x(f^{(r)})\equiv\ord_{x'}(f)\bmod3$. Hence $f\in A^j(N)$
+implies $f^{(r)}\in A^j(N^\flat)$, and $f\in A'(N)$ implies $f^{(r)}\in A'(N^\flat)$.
+\end{lemma}
+\begin{proof}
+Let $z_0\in\HH$ lie over $x$ and let $\gamma=\mat abcd\in\G_0(N^\flat)$ generate its stabiliser modulo $\pm1$; so
+$\gamma$ has order $3$ modulo $\pm1$, $a+d=\pm1$ and $ad\equiv1\bmod r$ (as $r\mid c$). Hence
+$d^2\mp d+1\equiv0\bmod r$, and $u:=d/a\equiv d^2$ satisfies $u^3=1$, $u\ne1$ modulo $r$ (if $u=1$, then
+$\mp d+2\equiv0$ and $3\equiv0\bmod r$). With $\tau_i=\mat1{i/r}01$ and $f_i=f\circ\tau_i$, the computation in the
+proof of Lemma~\ref{lem:ops}(b) shows that $\tau_i\gamma\tau_{iu}^{-1}\in\G_0(N)$, so $f_i\circ\gamma=f_{iu}$; as
+$\gamma$ fixes $z_0$, $\ord_{z_0}(f_i)=\ord_{z_0}(f_i\circ\gamma)=\ord_{z_0}(f_{iu})$. Multiplication by $u$ on
+$\Z/r$ fixes $0$ and has
+orbits of length $3$ on the non-zero classes. Therefore
+$\ord_{z_0}(f^{(r)})=\ord_{z_0}(f)+3\sum_{O\ne\{0\}}\ord_{z_0}(f_{i_O})$, and each
+$\ord_{z_0}(f_i)=\ord_{z_0+i/r}(f)$ is divisible by $3$ because $f\in A(N)$; so
+$\ord_{z_0}(f^{(r)})\equiv\ord_{z_0}(f)\bmod9$. The point $z_0$ has a stabiliser of order $3$ in both groups
+(Lemma~\ref{lem:j3}(c)); dividing by $3$ gives the claim. The last sentence follows, using
+Lemma~\ref{lem:j3}(c) for the orders of $f$ at the elliptic points of $X_0(N^\flat)$.
+\end{proof}
+
+\begin{lemma}[Elliptic points under $z\mapsto rz$]\label{lem:ellrz}
+Let $9\nmid N$ and let $r$ be a prime dividing $N$ with $r\equiv1\bmod3$ or $r=3$; let $\pi_2\colon X_0(N)\to
+X_0(N/r)$ be induced by $z\mapsto rz$. Then every elliptic point $y$ of order $3$ of $X_0(N/r)$ is the image of an
+elliptic point $x$ of order $3$ of $X_0(N)$, and for every such pair and $f\in\cF_0(N/r)^\times$,
+$\ord_x(f(rz))=\ord_y(f)$. Consequently, if $g_1\in\cF_0(N/r)^\times$ and $g_1(rz)\in A^j(N)$, then $g_1\in A^j(N/r)$.
+\end{lemma}
+\begin{proof}
+The degree of $\pi_2$ is $d=r$ if $r^2\mid N$ and $d=r+1$ if $r\,\|\,N$. A point in the fibre of $y$ is elliptic of
+order $3$ with ramification index $1$, or not elliptic with ramification index $3$; so $d=a_y+3b_y$ with $a_y$ the
+number of elliptic points in the fibre. If $r\equiv1$ and $r^2\mid N$: $d\equiv1$, so $a_y\ge1$, and
+$\sum_ya_y\le\nu_3(N)=\nu_3(N/r)$ gives $a_y=1$. If $r\equiv1$ and $r\,\|\,N$: $d\equiv2$, $a_y\ge2$, and
+$\nu_3(N)=2\nu_3(N/r)$ gives $a_y=2$. If $r=3$: $d=4$, $a_y\ge1$, $\nu_3(N)=\nu_3(N/3)$, so $a_y=1$. For the last
+statement: $\ord_w(g_1)=\ord_{w/r}(g_1(rz))$ is divisible by $3$ for $w\in\HH$, and the residues of $g_1$ at the
+elliptic points are residues of $g_1(rz)$ at elliptic points of $X_0(N)$.
+\end{proof}
+
+\subsection{Cubes of congruence functions}
+Let $\omega=e^{2\pi i/3}$, $\Lambda_3=\mat1031$, and
+\[ \gamma_2=E_4/\eta^8,\qquad f_b(z)=(\eta(z)/\eta(3z))^4,\qquad u_b=f_b^3 . \]
+So $\gamma_2^3=j$, and $u_b\in U(3)$ by (Lig); $\gamma_2$ and $f_b$ have rational coefficients in $q^{1/3}$.
+
+\begin{lemma}\label{lem:char3}
+\begin{enumerate}
+\item[(a)] $\Hom(\SL_2(\Z),\mu_3)$ is cyclic of order $3$, its elements are trivial on $\G(3)$, and
+$\gamma_2\circ\gamma=\theta_2(\gamma)\gamma_2$ with $\theta_2$ a generator, $\theta_2(T)=\omega^{-1}$.
+\item[(b)] $\G_0(3)$ is generated by $T$, $\Lambda_3$ and $-1$. $\Hom(\G_0(3),\mu_3)$ has order $9$ and consists of
+the maps $\gamma\mapsto\omega^{x\chi_b(\gamma)+y\varphi_c(\gamma)}$, $x,y\in\F_3$, with
+$\chi_b\mat abcd=b/d$, $\varphi_c\mat abcd=(c/3)/a$ modulo $3$; all are trivial on $\G(9)$. The function $f_b$ has a
+character $\theta_b\in\Hom(\G_0(3),\mu_3)$ with $\theta_b(T)=\theta_b(\Lambda_3)=\omega^{-1}$.
+\item[(c)] $\theta_2(\Lambda_3)=1$; so $\theta_2|_{\G_0(3)}$ and $\theta_b$ form a basis of $\Hom(\G_0(3),\mu_3)$.
+\item[(d)] $\theta\circ\iota=\theta^{-1}$ for every $\theta$ in $\Hom(\SL_2(\Z),\mu_3)$ or $\Hom(\G_0(3),\mu_3)$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) A homomorphism to $\mu_3$ is trivial on $S$ and determined by its value on $T$; and $\SL_2(\F_3)$ has a
+quotient of order $3$. $\gamma_2$ has no poles and its cube is invariant, so $\gamma_2\circ\gamma/\gamma_2$ is a
+constant $\theta_2(\gamma)\in\mu_3$; $\theta_2(T)=\omega^{-1}$ from the $q$-expansion.
+(b) Let $\gamma=\mat abcd\in\G_0(3)$, $c\ne0$. Multiplying on the left by a power of $T$ gives $|a|\le|c|/2$, then by
+a power of $\Lambda_3$, $|c'|\le3|a|/2<|c|$; induction on $|c|$. The maps $\chi_b,\varphi_c$ are homomorphisms
+$\G_0(3)\to\Z/3$ (use $a\equiv d\bmod 3$), depend only on $\gamma$ modulo $9$, and take the values $(1,0)$ on $T$ and
+$(0,1)$ on $\Lambda_3$. From $\eta(z+1)=e^{2\pi i/24}\eta(z)$, $f_b(z+1)=\omega^{-1}f_b(z)$; from
+$\eta(-1/z)=(z/i)^{1/2}\eta(z)$, $f_b(Wz)=9/f_b(z)$ for $Wz=-1/(3z)$, and $\Lambda_3z=W(Wz-1)$ gives
+$f_b(\Lambda_3z)=\omega^{-1}f_b(z)$.
+(c) $\Lambda_3\in\G(3)$. (d) $\iota$ is an automorphism of $\SL_2(\Z)$ preserving $\G_0(3)$ and inverting $T$, $S$,
+$\Lambda_3$.
+\end{proof}
+
+\begin{lemma}[Kernel lemma]\label{lem:K}
+Let $9\nmid N$, $f\in\cF_0(N)^\times$, and suppose $f=G^3$ with $G\in\cL$. Then
+\[ f=c\cdot u_b^i\cdot j^k\cdot h^3\qquad\text{with }c\in\Q^\times,\ h\in\cF_0(N)^\times,\ i,k\in\{0,1,2\},\text{ and }
+i=0\text{ if }3\nmid N. \]
+In particular this holds for every $f\in A(N)$ with $\pat(f)=0$ $($Corollary~\ref{cor:patzero}$)$.
+\end{lemma}
+\begin{proof}
+Let $G\in L=\cL_m$ with $9N\mid m$. For $\gamma\in\G_0(N)$, $G\circ\gamma=\theta(\gamma)G$ with a homomorphism
+$\theta\colon\G_0(N)\to\mu_3$, trivial on $\G(m)$ and on $-1$.
+
+(1) Let $\sigma$ be the complex conjugation. As $f$ has rational coefficients, $\sigma(G)=\zeta G$ with
+$\zeta\in\mu_3$. Applying $\sigma$ to $\mathbf q(G)=\theta(\gamma)G$ ($\mathbf q$ the class of $\gamma^{-1}$) and
+using \eqref{eq:recip} with $d=-1$ gives
+\begin{equation}\label{eq:iota}
+\theta\circ\iota=\theta^{-1}.
+\end{equation}
+
+(2) The image of $\G_0(N)$ in $\SL_2(\Z/m)$ is the product over the primes $s\mid m$ of the groups
+$G_s=\{c\equiv0\bmod s^{\ord_sN}\}\subseteq\SL_2(\Z/s^{e_s})$; so $\theta=\prod\theta_s$, and \eqref{eq:iota} holds
+for each $\theta_s$. If $s\ne3$, $s\nmid N$: $G_s=\SL_2(\Z/s^e)$ has no quotient of order $3$, so $\theta_s=1$. If
+$s\mid N$, $s\ne3$: the kernel of $G_s\to(\Z/s)^\times$, $\gamma\mapsto d$, is an $s$-group, so
+$\theta_s(\gamma)=\chi(d\bmod s)$; then $\theta_s\circ\iota=\theta_s$, and \eqref{eq:iota} gives $\theta_s^2=1$,
+$\theta_s=1$. If $s=3\nmid N$: $\theta_3=\theta_2^k$ by Lemma~\ref{lem:char3}(a). If $3\,\|\,N$:
+$\theta_3=\theta_2^k\theta_b^i$ by Lemma~\ref{lem:char3}(b),(c). So $\theta=\theta_2^k\theta_b^i$ on $\G_0(N)$.
+
+(3) $k_0=G\gamma_2^{-k}f_b^{-i}\in L$ is invariant under $\G_0(N)$, so $k_0\in\Qbar\cF_0(N)$, and its cube
+$fj^{-k}u_b^{-i}$ has rational coefficients. With $h=k_0/\lc(k_0)$: $h^3$ has rational coefficients and $\lc(h)=1$,
+so $h$ is fixed by $G_\Q$, $h\in\cF_0(N)$, and $f=\lc(k_0^3)u_b^ij^kh^3$.
+\end{proof}
+
+\subsection{Norm descent}
+\begin{lemma}[Descent along $z\mapsto rz$ by a norm]\label{lem:N}
+Let $\ell$ be any prime, $r$ a prime dividing $N$, and $d$ the index of $\G'=\G_0(N/r)\cap\G^0(r)$ in $\G_0(N/r)$
+$(d=r$ if $r^2\mid N$, $d=r+1$ if $r\,\|\,N)$. Assume $\ell\nmid d$. Let $g\in A_\ell(N)$ satisfy
+\eqref{eq:hyp31} $($for instance: $\pat(g)$ is supported on the multiples of $r)$. Then there are
+$g_1\in A_\ell(N/r)$ and $h_2\in\cL$ with
+\[ g(z)=g_1(rz)\cdot h_2(z)^\ell . \]
+If $\ell=3$ and $9\nmid N$, then moreover $g(z)=c\,u_b^i\,j^k\,g_1(rz)\,h(z)^3$ with $c\in\Q^\times$,
+$h\in\cF_0(N)^\times$, $i,k\in\{0,1,2\}$, and $i=0$ if $3\nmid N$.
+\end{lemma}
+\begin{proof}
+Put $g'(z)=g(z/r)$; it is $\G'$-invariant with expansion in $\Q((q^{1/r}))$. By Lemma~\ref{lem:roots},
+$g'(z+1)/g'(z)=G(z/r)^\ell$ with $G\in\cL$. Choose $m$ with $g'$, $G(z/r)\in L=\cL_m$, and let $Q'\subseteq Q$ be the
+images of $\G'\subseteq\G_0(N/r)$.
+
+(1) For every $\mathbf q\in Q$, $\mathbf q(g')/g'\in L^{\times\ell}$: the set of such $\mathbf q$ is a subgroup
+containing $Q'$ and the class of $T$, and $Q$ is generated by $Q'$ and $T$ (Lemma~\ref{lem:D}, Step 0).
+
+(2) Let $\mathbf q_1,\dots,\mathbf q_d$ represent the left cosets of $Q'$ in $Q$ and $n=\prod_i\mathbf q_i(g')$. It
+is fixed by $Q$, and by $G_\Q$ (conjugation by $\sigma\in G_\Q$ preserves $Q$ and $Q'$ and permutes the cosets); so
+$n\in\cF_0(N/r)$ by (S2). By (1), $\mathbf q_i(g')=g'k_i^\ell$ with $k_i\in L^\times$; so
+$n=g'^d(\prod k_i)^\ell$.
+
+(3) Choose integers $a,b$ with $ad+\ell b=1$. Then $g'=n^a\cdot((\prod k_i)^{-a}g'^b)^\ell=g_1k_2^\ell$ with
+$g_1=n^a\in\cF_0(N/r)^\times$, $k_2\in L^\times$; and $\ord_w(g_1)=\ord_{w/r}(g)-\ell\,\ord_w(k_2)$ is divisible by
+$\ell$, so $g_1\in A_\ell(N/r)$. Put $h_2(z)=k_2(rz)$.
+
+(4) If $\ell=3$ and $9\nmid N$, apply Lemma~\ref{lem:K} to $g(z)/g_1(rz)=h_2^3\in\cF_0(N)^\times$.
+\end{proof}
+
+For $\ell=3$, $r=3$ and $9\mid N$ the index is $3$ and the statement fails (Remark~\ref{rem:l5fails}).
+
+\subsection{The Hecke relation and units}
+\begin{lemma}\label{lem:H3}
+Let $f\in A^j(N)$ and $s$ a prime not dividing $N$ $(s=3$ allowed$)$. Then $\pat(f)_{ns}=\pat(f)_n$ for all $n$.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:j3}(a),(b) we may replace $f$ by $fj^{-k}$ and assume $f\in A'(N)$; apply Lemma~\ref{lem:H}.
+\end{proof}
+
+\begin{lemma}\label{lem:E3}
+{\rm(a)} Let $M_0\ge1$ be a product of primes $\equiv1\bmod3$, and $M=M_0$ or $M=3M_0$. Let $\epsilon$ be a function
+from the divisors of $M$ to $\F_3$ with $\epsilon(M)=0$ and, if $M=3M_0$, $\epsilon(M_0)=0$. Then there is
+$u\in U(M)$ with $\pat(u)_n=\epsilon(\gcd(n,M))$ for all $n$.
+
+{\rm(b)} Let $r'\equiv1\bmod3$ be a prime, $L$ an integer divisible by $r'$, $L_0$ the largest divisor of $L$ prime to
+$r'$, and $\epsilon_0$ any function from the divisors of $L_0$ to $\F_3$. Then there is $u\in U(L)$ with
+$\pat(u)_n=\epsilon_0(\gcd(n,L_0))$ if $r'\nmid n$ and $\pat(u)_n=0$ if $r'\mid n$.
+\end{lemma}
+\begin{proof}
+(a) Let $\rho_\delta\in\F_3$ $(\delta\mid M)$ with $\sum_{\delta\mid d}\rho_\delta=\epsilon(d)$ for all $d\mid M$
+(M\"obius inversion). Choose integers $r_\delta\equiv\rho_\delta\bmod3$ with $8\mid r_\delta$ for $\delta\ne M$,
+and $r_M=-\sum_{\delta\ne M}r_\delta$; then $8\mid r_M$ and $r_M\equiv\rho_M\bmod3$, because
+$\sum\rho_\delta=\epsilon(M)=0$. In (Lig) at level $M$: $\sum r_\delta=0$; $\prod\delta^{r_\delta}$ is a square
+(all $r_\delta$ are even); $\sum\delta r_\delta$ and $\sum(M/\delta)r_\delta$ are divisible by $8$, and modulo $3$
+they are both congruent to $\sum r_\delta=0$ if $M=M_0$ (because $\delta\equiv M/\delta\equiv1\bmod3$), resp.
+congruent to $\sum_{\delta\mid M_0}r_\delta=\epsilon(M_0)=0$ and to
+$\sum_{\delta'\mid M_0}r_{3\delta'}=\epsilon(M)-\epsilon(M_0)=0$ if $M=3M_0$. So
+$u=\prod\eta(\delta z)^{r_\delta}\in\cF_0(M)$; it has no zeros or poles on $\HH$, and its product exponents are
+$\sum_{\delta\mid\gcd(n,M)}r_\delta\equiv\epsilon(\gcd(n,M))$.
+(b) With $\rho_\delta$ $(\delta\mid L_0)$ as before and $r_\delta\equiv\rho_\delta$, $8\mid r_\delta$, put
+$u=\prod_{\delta\mid L_0}(\eta(\delta z)/\eta(r'\delta z))^{r_\delta}$. The conditions of (Lig) at level $L$ hold
+($8\mid r_\delta$ and $3\mid r'-1$), and the exponent of $1-q^n$ in $u$ is
+$\sum_{\delta\mid L_0,\,\delta\mid n}r_\delta-\sum_{\delta\mid L_0,\,r'\delta\mid n}r_\delta$.
+\end{proof}
+
+\subsection{The induction}
+For $N'\in\mathcal N_c$ and a finite set $I$ of primes $\equiv1\bmod3$ not dividing $N'$, $\Lev(I;N')$ is the set
+of $L=N'\prod_{r\in I}r^{w_r}$, $w_r\ge2$; it is contained in $\mathcal N_c$.
+
+\begin{proposition}\label{prop:ind3C}
+For every $N'\in\mathcal N_c$ the following statement $S(N')$ holds: for every finite set $I$ of primes
+$\equiv1\bmod3$ not dividing $N'$, every $L\in\Lev(I;N')$ and every $I$-depleted $y\in A^j(L)$,
+\[ y\in\Q^\times\,U(L)\,j^\Z\,\cF_0(L)^{\times3}. \]
+\end{proposition}
+\begin{proof}
+Induction on $N'$. Let $I,L,y$ be as in $S(N')$, $e=\pat(y)$. Two remarks. (R1) If $L\in\mathcal N_c$, $L'\mid L$,
+$f\in\Q^\times U(L')j^\Z\cF_0(L')^{\times3}$ and $sL'\mid L$, then $f(sz)\in\Q^\times U(L)j^\Z\cF_0(L)^{\times3}$:
+$j(sz)=\gamma_2(sz)^3$ is in $\Q^\times u_b^\Z j^\Z\cF_0(L)^{\times3}$ by Lemma~\ref{lem:K}. (R2) If $f\in A(L)$ has
+$\pat(f)=0$, then $f\in\Q^\times U(L)j^\Z\cF_0(L)^{\times3}$ by Lemma~\ref{lem:K}.
+
+\emph{Step 1: $N'=1$.} If $I=\emptyset$: $L=1$ and $y=c\prod(j-a_i)^{n_i}\in\Q(j)$ over $\Qbar$, with conjugate
+$a_i$ having equal exponents; for $a_i\ne0$ the function $j-a_i$ has a zero of order $1$ or $2$ at the points of
+$\HH$ above it, so $3\mid n_i$; hence $y\in\Q^\times j^\Z\Q(j)^{\times3}$. Let $I\ne\emptyset$,
+$M=\prod_{r\in I}r^2$. By Lemma~\ref{lem:H3} (for the level $L$ and all primes not in $I$, including $3$),
+$I$-depletion and \eqref{eq:lambda}, $e_n=e_1\prod_{r\in I}\lambda_r(\ord_rn)=\epsilon(\gcd(n,M))$ with
+$\epsilon(M)=0$. By
+Lemma~\ref{lem:E3}(a) there is $u\in U(M)$ with $\pat(u)=e$; conclude by (R2).
+
+\emph{Step 2: $N'=3$.} If $I=\emptyset$, $L=3$: $X_0(3)$ has genus $0$, two cusps (both rational) and one
+elliptic point $x_0$ of order $3$, which is therefore rational; $u_b$ has divisor $(0)-(\infty)$ (its order at
+$\infty$ is $12(1-3)/24=-1$), so $\cF_0(3)=\Q(u_b)$ and $x_0$ is the zero of $u_b-t_0$ for some $t_0\in\Q^\times$. A
+function in $\Q(u_b)^\times$ lies in $A(3)$ if and only if every irreducible factor other than $u_b$ and $u_b-t_0$
+occurs with exponent divisible by $3$; so $A(3)=\Q^\times u_b^\Z(u_b-t_0)^\Z\cF_0(3)^{\times3}$. As
+$(u_b-t_0)/j\in A(3)$ has order $0$ at $x_0$ (Lemma~\ref{lem:j3}(a)), it lies in
+$\Q^\times u_b^\Z\cF_0(3)^{\times3}$; hence $A(3)=\Q^\times u_b^\Z j^\Z\cF_0(3)^{\times3}$. Let $I\ne\emptyset$, $M_0=\prod_{r\in I}r^2$, $M=3M_0$. For $n$ prime to $3$,
+$e_n=e_1\prod\lambda_r(\ord_rn)$. Define $\epsilon(d)=e_1\prod\lambda_r(\ord_rd)$ if $3\nmid d$, $\epsilon(d)=0$ if
+$3\mid d$; then $\epsilon(M)=\epsilon(M_0)=0$, and by Lemma~\ref{lem:E3}(a) there is $u\in U(M)$ with
+$\pat(u)_n=[3\nmid n]e_n$. Then $g=y/u\in A^j(L)$ has a pattern supported on the multiples of $3$, and by
+Lemma~\ref{lem:N} ($r=3$, index $4$), $g=c\,u_b^ij^kg_1(3z)h^3$ with $g_1\in A(L/3)$. As $g,u_b,j,h^3\in A^j(L)$, so
+is $g_1(3z)$, and $g_1\in A^j(L/3)$ by Lemma~\ref{lem:ellrz}. Since $\pat(u_b)=\pat(j)=0$,
+$\pat(g)=B_3\pat(g_1)$, and $g_1$ is $I$-depleted as in the proof of Proposition~\ref{prop:ind5}. Now
+$L/3\in\Lev(I;1)$; by $S(1)$ and (R1), $g_1(3z)$ and $y=ug$ are in $\Q^\times U(L)j^\Z\cF_0(L)^{\times3}$.
+
+\emph{Step 3: $N'$ is divisible by a prime $r'\equiv1\bmod3$.} Let $v'=\ord_{r'}(N')$, $N''=N'/r'^{v'}$,
+$I'=I\cup\{r'\}$, $L_0=L/r'^{v'}$.
+
+(a) $y^\flat=y/y^{(r')}$ (Corollary~\ref{cor:depletion} with $m=1$) lies in $A(L^\flat)$,
+$L^\flat=\lcm(L,r'^2)\in\Lev(I';N'')$, it is in $A^j(L^\flat)$ by Lemmas~\ref{lem:twistell3} and~\ref{lem:j3}(c), and
+it is $I'$-depleted. By $S(N'')$, $y^\flat\in\Q^\times U(L^\flat)j^\Z\cF_0(L^\flat)^{\times3}$.
+
+(b) By (a), Lemma~\ref{lem:E}(b) and $\pat(j)=0$, $\pat(y^\flat)_n$ depends only on $\gcd(n,L^\flat)$. For $n$ prime
+to $r'$: $e_n=\pat(y^\flat)_n=\epsilon_0(\gcd(n,L_0))$ with $\epsilon_0(d)=e_d$. By Lemma~\ref{lem:E3}(b) there is
+$u\in U(L)$ with $\pat(u)_n=[r'\nmid n]e_n$.
+
+(c) $g=y/u\in A^j(L)$ has a pattern supported on the multiples of $r'$. By Lemma~\ref{lem:N} (the index is $r'$ or
+$r'+1$), $g=c\,u_b^ij^kg_1(r'z)h^3$ with $g_1\in A(L/r')$. As in Step 2, $g_1\in A^j(L/r')$ is $I$-depleted, and
+$S(N'/r')$ with (R1) gives $y\in\Q^\times U(L)j^\Z\cF_0(L)^{\times3}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:l3C}]
+The first equality is $S(N)$ with $I=\emptyset$. For the second let $f\in A'(N)$, $f=c\,u\,j^kh^3$; comparing
+orders at an elliptic point of order $3$ (which exists) gives $3\mid k$. The consequences follow from
+Lemma~\ref{lem:kummer}.
+\end{proof}
+
+\begin{remark}
+The hypothesis on $N$ is used in Lemma~\ref{lem:N} (the index $r$ or $r+1$ must be prime to $3$, which excludes
+primes $r\equiv2\bmod3$ with $r\,\|\,N$ and $r=3$ with $9\mid N$) and in Lemma~\ref{lem:E3}.
+\end{remark}

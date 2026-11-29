@@ -1,0 +1,156 @@
+\section{Unit parts and patterns}\label{sec:patterns}
+
+\subsection{The unit part}
+Let $\ell$ be a prime, $\cO=\Z_\ell[\zeta]$ for a root of unity $\zeta$ (possibly $\zeta=1$), and $K_\ell$ its
+fraction field.
+
+\begin{lemma}\label{lem:unitpart}
+Every nonzero element $f$ of $\Frac(\cO[[q]])$ can be written uniquely as
+\[ f=c\,q^b\,(P_1/P_2)\,V, \]
+with $c\in K_\ell^\times$, $b\in\Z$, $P_1,P_2$ coprime distinguished polynomials with $P_i(0)\ne0$, and
+$V\in1+q\cO[[q]]$.
+\end{lemma}
+\begin{proof}
+Apply (W) to numerator and denominator, split off the powers of $q$, cancel common factors and normalise the unit.
+Uniqueness: $P_1,P_2$ are determined by the zeros and poles of $f$ in the punctured open unit disc, $b$ by the order
+at $0$, and then $cV$ is determined.
+\end{proof}
+
+We call $V$ the \emph{unit part} of $f$ at $\ell$ and write $V=\up_\ell(f)$. The map $\up_\ell$ is a homomorphism
+from $\Frac(\cO[[q]])^\times$ to $1+q\cO[[q]]$. If $f\in\Frac(\Z_\ell[[q]])$, then $P_i\in\Z_\ell[q]$ and
+$V\in1+q\Z_\ell[[q]]$.
+
+\begin{lemma}\label{lem:disc}
+Let $l$ be a prime, $\C_l$ the completion of an algebraic closure of $\Q_l$, and $D^*=\{0<|q|<1\}\subseteq\C_l$.
+\begin{enumerate}
+\item[(a)] $\cF_\G\subseteq\Frac(\Z_l[[q]])$, and $\C_l(X_\G)=\Frac(\C_l\otimes_\Q\cF_\G)$ embeds into the field of
+meromorphic functions on $D^*$, compatibly with $q$-expansions.
+\item[(b)] For $\beta\in D^*$ there is a point $x_\beta\in Y_\G(\C_l)$ with
+$\ord_{q=\beta}(f)=\ord_{x_\beta}(f)$ for all $f\in\C_l(X_\G)^\times$, and $j(x_\beta)=j(\beta)$. As
+$|j(\beta)|=|\beta|^{-1}>1$, the point $x_\beta$ does not lie above $j=0$ or $j=1728$; in particular it is not an
+elliptic point.
+\item[(c)] Let $\ell$ be a prime and $f\in A_\ell(\G)$. In the decomposition of $f$ over $\Z_l$ the polynomials
+$P_1,P_2$ are $\ell$-th powers of distinguished polynomials in $\Z_l[q]$.
+\item[(d)] Let $f\in\cF_\G^\times$. For all but finitely many primes $l$ the decomposition of $f$ over $\Z_l$ has
+$P_1=P_2=1$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) Let $R$ be the ring of the $f\in\cF_\G$ without poles on $\HH$. For $f\in R$ and $s$ large, $f\Delta^s$ is a
+cusp form for $\G$ with rational Fourier coefficients ($\Delta$ is the discriminant form), hence a
+rational combination of cusp forms with integral coefficients \cite[Theorem 3.52]{Shi}; so
+$f\in q^{-s}M^{-1}\Z[[q]]$
+for some integer $M\ge1$, because $\Delta\in q\,(1+q\Z[[q]])$. Thus the elements of $R$ are analytic functions on
+$D^*$ whose Laurent expansion at $0$ is the $q$-expansion. Every $f\in\cF_\G$ is a quotient of elements of $R$
+(multiply by a polynomial in $j$ vanishing at the poles of $f$ on $\HH$), which gives the first claim. The map
+$\C_l\otimes_\Q R\to\C_l((q))$ is injective, as $\Q$-linearly independent elements of $\Q((q))$ remain independent
+over $\C_l$; and $\C_l\otimes_\Q\cF_\G$ is a domain with fraction field $\C_l(X_\G)$, since $X_\G$ is geometrically
+integral.
+
+(b) For $f=a/b$ as in (a) put $v_\beta(f)=\ord_{q=\beta}(a)-\ord_{q=\beta}(b)$. This is a discrete valuation of
+$\C_l(X_\G)$, trivial on $\C_l$ and not trivial; so $v_\beta=e\cdot\ord_x$ for a closed point $x$ and an integer
+$e\ge1$. The function $j-j(\beta)$ has $v_\beta=1$, because $q^2\,dj/dq\in-1+q\Z[[q]]$ does not vanish on $D^*$.
+Hence $e=1$, and $x$ is not a cusp since $j(x)=j(\beta)$ is finite. Finally $j\in q^{-1}(1+q\Z[[q]])$ gives
+$|j(\beta)|=|\beta|^{-1}$.
+
+(c) The divisor of $f$ is defined over $\Q$, and the order of $f$ at a point of $Y_\G$ that is not elliptic is
+divisible by $\ell$; this holds over $\C$, hence over $\Qbar$ and over $\C_l$. By (b) the multiplicity of a root
+$\beta$ of $P_1P_2$ is $\pm\ord_{x_\beta}(f)$ with $x_\beta$ not elliptic, so it is divisible by $\ell$. The
+polynomials $\prod(q-\beta)^{m_\beta/\ell}$ are stable under $\Gal(\overline{\Q}_l/\Q_l)$, so they lie in $\Z_l[q]$,
+and they are distinguished.
+
+(d) Write $f=a/b$ with $a,b\in R$; then $a,b\in M^{-1}\Z((q))$ for some $M$. If $l$ does not divide $M$ and the
+numerators of the leading coefficients of $a$ and $b$, both are of the form (unit of $\Z_l$)$\cdot$(power of
+$q$)$\cdot$(element of $1+q\Z_l[[q]]$).
+\end{proof}
+
+The same statements hold, with the same proofs, for the fields $\cL_m$ in the following form, which is used for
+functions with characters.
+
+\smallskip\noindent\textbf{(BD)} Every $f\in\cL_m^\times$ is a quotient $\Phi_1/\Phi_2$ of holomorphic modular forms
+of the same weight for $\G(m)$ whose expansions in $x=q^{1/m}$ have coefficients in the ring of integers $\cO_K$
+of a number field $K$ (take $\Phi_2=\Delta^sP(j)$ as above; $z\mapsto\Phi_1(mz)$ is then a cusp form for
+$\G_1(m^2)$ with algebraic coefficients, and \cite[Theorem 3.52]{Shi} applies). Hence, for every place $w$ of $K$
+above a prime $l$ with completed ring of integers $\cO_w$, $f\in\Frac(\cO_w[[x]])$, and Lemma~\ref{lem:unitpart}
+in the variable $x$ gives a unit part $\up_w(f)\in1+x\cO_w[[x]]$. If $f$ lies in $\Q_l((q))$, this decomposition
+is the one over $\Z_l$ in the variable $q$ (by uniqueness, applying the automorphisms of $\cO_w$ over $\Z_l$ and
+the substitutions $x\mapsto\zeta x$, $\zeta^m=1$).
+
+\subsection{Patterns}
+Fix the torsion prime $\ell$. Every $V\in1+q\Z_\ell[[q]]$ is a convergent product
+$\prod_{n\ge1}(1-q^n)^{e_n}$ with unique $e_n\in\Z_\ell$ (determine $e_n$ recursively from the coefficient of
+$q^n$). For $f\in\Frac(\Z_\ell[[q]])^\times$, in particular for $f\in\cF_\G^\times$, the \emph{pattern} of $f$ is
+\[ \pat(f)=(e_n\bmod\ell)_{n\ge1}\in\Pat:=\prod_{n\ge1}\F_\ell,\qquad \up_\ell(f)=\prod_{n\ge1}(1-q^n)^{e_n}. \]
+The map $\pat$ is a homomorphism, trivial on $\Q^\times$ and on $\ell$-th powers, and $\pat(f)=0$ if and only if
+$\up_\ell(f)$ is an $\ell$-th power in $1+q\Z_\ell[[q]]$. More generally, if $e_n\equiv0\bmod\ell$ for all $n$ not
+divisible by an integer $r$, then
+\begin{equation}\label{eq:supp}
+\up_\ell(f)=V_0(q^r)\,H(q)^\ell\qquad\text{with }V_0,H\in1+q\Z_\ell[[q]].
+\end{equation}
+For a prime $r$ define operators on $\Pat$:
+\[ (B_re)_n=e_{n/r}\ \ (\text{zero if } r\nmid n),\qquad (U_re)_n=r\,e_{nr}+[r\nmid n]\,e_n. \]
+$B_r$ is injective. For primes $r\ne s$ the operators $U_r,B_r$ commute with $U_s,B_s$.
+
+\begin{lemma}\label{lem:formal}
+Let $f\in\Frac(\Z_\ell[[q]])^\times$, $r$ a prime, $\zeta=\zeta_r$, and $e=\pat(f)$. Then the series
+\[ f(q^r),\qquad \prod_{j\bmod r}f(\zeta^jq),\qquad \prod_{j\bmod r}f(\zeta^jq^{1/r}) \]
+lie in $\Frac(\Z_\ell[[q]])$, and their patterns are $B_re$, $B_rU_re$ and $U_re$ respectively.
+\end{lemma}
+\begin{proof}
+Write $f=c\,q^b(P_1/P_2)V$. For a distinguished polynomial $P=\prod(x-\beta)$ with $P(0)\ne0$, the polynomials
+$P(q^r)$, $\prod_jP(\zeta^jq)=\pm\prod_\beta(q^r-\beta^r)$ and $\prod_jP(\zeta^jq^{1/r})=\pm\prod_\beta(q-\beta^r)$
+are, up to sign, distinguished polynomials in $\Z_\ell[q]$ with nonzero constant term, and $q^b$ goes to a
+constant times a power of $q$. So each operation sends $f$ to (constant)$\cdot$(power of $q$)$\cdot$(quotient of
+distinguished polynomials)$\cdot$(the corresponding expression in $V$); after cancelling common factors this is
+the decomposition of Lemma~\ref{lem:unitpart}, provided the last expression lies in $1+q\Z_\ell[[q]]$. For
+$V=\prod(1-q^n)^{e_n}$ we use $\prod_{j\bmod r}(1-\zeta^{jn}x^n)=1-x^{rn}$ for $r\nmid n$ and $=(1-x^n)^r$ for
+$r\mid n$:
+\begin{align*}
+V(q^r)&=\textstyle\prod_n(1-q^{rn})^{e_n},\\
+\textstyle\prod_jV(\zeta^jq)&=\textstyle\prod_{r\nmid n}(1-q^{rn})^{e_n}\prod_{r\mid n}(1-q^n)^{re_n},\\
+\textstyle\prod_jV(\zeta^jq^{1/r})&=\textstyle\prod_{r\nmid n}(1-q^n)^{e_n}\prod_{r\mid n}(1-q^{n/r})^{re_n}.
+\end{align*}
+The exponent of $1-q^m$ is $e_{m/r}$ in the first line, $[r\mid m](re_m+[r\nmid m/r]e_{m/r})=(B_rU_re)_m$ in the
+second, and $[r\nmid m]e_m+re_{rm}=(U_re)_m$ in the third.
+\end{proof}
+
+\begin{lemma}\label{lem:ops}
+Let $f\in A_\ell(N)$ and $r$ a prime.
+\begin{enumerate}
+\item[(a)] $f(rz)$ lies in $A_\ell(Nr)$ and $\pat(f(rz))=B_r\pat(f)$.
+\item[(b)] If $r\mid N$, then $f^{(r)}(z):=\prod_{j\bmod r}f(z+j/r)$ lies in $A_\ell(\lcm(N,r^2))$ and
+$\pat(f^{(r)})=B_rU_r\pat(f)$.
+\item[(c)] If $r^2\mid N$, then $(U_rf)(z):=\prod_{j\bmod r}f((z+j)/r)$ lies in $A_\ell(N/r)$,
+$\pat(U_rf)=U_r\pat(f)$, and $f^{(r)}(z)=(U_rf)(rz)$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) is clear. (b) For $\gamma=\mat abcd\in\G_0(\lcm(N,r^2))$ and $j\bmod r$ put $j'=jda^{-1}\bmod r$. With
+$\tau_j=\mat1{j/r}01$ the matrix $\tau_j\gamma\tau_{j'}^{-1}$ has entries
+\[ a+jc/r,\qquad b+(jd-j'a)/r-jj'c/r^2,\qquad c,\qquad d-j'c/r; \]
+it is integral and lies in $\G_0(N)$. As $j\mapsto j'$ is a bijection, the product is invariant. Its
+$q$-expansion $\prod_jf(\zeta_r^jq)$ is fixed by $\Gal(\Q(\zeta_r)/\Q)$, which permutes the factors.
+(c) $U_rf$ is the norm of $f(z/r)$ from $\G_0(N/r)\cap\G^0(r)=\delta\G_0(N)\delta^{-1}$, $\delta=\mat r001$, to
+$\G_0(N/r)$: the index is $r$ and the $T^j$ are coset representatives, because $r\mid N/r$
+(Lemma~\ref{lem:D}, Step~0). Its expansion $\prod_jf(\zeta_r^jq^{1/r})$ has rational coefficients.
+In all cases the function is meromorphic at the cusps and its order at a point of $\HH$ is a sum of orders of
+$f$. The patterns are given by Lemma~\ref{lem:formal}.
+\end{proof}
+
+\begin{corollary}[Depletion]\label{cor:depletion}
+Let $r\ne\ell$ be a prime with $r\mid N$, $f\in A_\ell(N)$, and $m$ an integer with $mr\equiv1\bmod\ell$. Then
+$f^\flat:=f\cdot(f^{(r)})^{-m}$ lies in $A_\ell(\lcm(N,r^2))$ and, with $e=\pat(f)$,
+\[ \pat(f^\flat)_n=e_n\ \ (r\nmid n),\qquad =-e_{n/r}/r\ \ (r\,\|\,n),\qquad =0\ \ (r^2\mid n). \]
+In particular $U_r\pat(f^\flat)=0$, and $\pat(f^\flat)$ agrees with $\pat(f)$ on the $n$ prime to $r$.
+\end{corollary}
+\begin{proof}
+$\pat(f^\flat)=(1-mB_rU_r)e$. At $n$ with $r\nmid n$ this is $e_n$; for $n=rn'$, $r\nmid n'$, it is
+$e_n-m(re_n+e_{n'})=-e_{n'}/r$; for $r^2\mid n$ it is $e_n-mre_n=0$. Then $(U_r\pat(f^\flat))_n$ is
+$r(-e_n/r)+e_n=0$ for $r\nmid n$ and $0$ for $r\mid n$.
+\end{proof}
+
+If $e\in\Pat$ is killed by $U_r$ $(r\ne\ell)$, then for every $k$ prime to $r$
+\begin{equation}\label{eq:lambda}
+e_{kr^i}=\lambda_r(i)\,e_k,\qquad \lambda_r(0)=1,\ \ \lambda_r(1)=-1/r,\ \ \lambda_r(i)=0\ \ (i\ge2).
+\end{equation}
+A function $f$ is called \emph{$I$-depleted}, for a set $I$ of primes, if $U_r\pat(f)=0$ for all $r\in I$.

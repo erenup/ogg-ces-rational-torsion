@@ -1,0 +1,161 @@
+\section{\texorpdfstring{$\ell$-th}{l-th} roots with bounded denominators}\label{sec:roots}
+
+We shall apply the unbounded denominators theorem not only to elements of $A_\ell(\G)$ but also to their products
+with certain functions with characters. Let $\mathcal V$ be the group of $v\in\cL^\times$ without zeros and poles on
+$\HH$ whose expansion at $\infty$ is of the form $c\,q^b\,W(q)$ with $c\in\Q^\times$, $b\in\Q$ and $W\in1+q\Z[[q]]$.
+Examples are the eta quotients $\prod_\delta\eta(\delta z)^{c_\delta}$ with $c_\delta\in\Z$, $\sum c_\delta=0$
+(Remark~\ref{rem:etaunits}) and the products of the functions $E_k$ of Section~\ref{sec:j1}.
+
+\begin{definition}\label{def:tw}
+$A_\ell^{\tw}(\G)$ is the set of functions $g=f\,v$ with $f\in A_\ell(\G)$ and $v\in\mathcal V$. Such a $g$ lies in
+$\cL_\Q$, all its orders on $\HH$ are divisible by $\ell$, and $g=c\,q^bW_g(q)$ with $c\in\Q^\times$, $b\in\Q$,
+$W_g\in1+q\Q[[q]]$. We put $\up_\ell(g)=\up_\ell(f)\cdot W$ and $\pat(g)=\pat(f)+\pat(W)$; these depend only on
+$W_g$, and $\pat$ is a homomorphism on $A_\ell^{\tw}(\G)$ extending $\pat$ on $A_\ell(\G)$.
+\end{definition}
+
+\begin{lemma}\label{lem:roots}
+Let $g=f\,v\in A_\ell^{\tw}(\G)$, and let $r$ be a prime or $r=1$. Assume
+\begin{equation}\label{eq:hyp31}
+\up_\ell(g)=V_0(q^r)\,H(q)^\ell\qquad\text{with }V_0,H\in1+q\Z_\ell[[q]]
+\end{equation}
+$($for $r=1$ the hypothesis is to be read with $V_0=1$: $\up_\ell(g)$ is an $\ell$-th power, that is $\pat(g)=0$;
+for a prime $r$ it holds if $\pat(g)_n=0$ for all $n$ not divisible by $r$, by \eqref{eq:supp}$)$. Put $R(z)=g(z+1/r)/g(z)$ if $r$ is a prime and $R=g$ if $r=1$. Then $R$ has
+a meromorphic $\ell$-th root $G$ on $\HH$, and $G$ lies in $\cL$: it is a modular function for a congruence subgroup
+whose expansion at $\infty$ has algebraic coefficients.
+\end{lemma}
+
+\begin{proof}[Proof for a prime $r$]
+Let $\zeta=\zeta_r$, $\tau=\mat1{1/r}01$. Let $m_g$ be such that $g$ is invariant under $\G(m_g)$, and write
+$b=b_0/M_0$ with integers $b_0,M_0$.
+
+(a) For $\gamma=\mat abcd\in\G(m_gr^2)$ the matrix $\tau\gamma\tau^{-1}$ has entries $a+c/r$,
+$b+(d-a)/r-c/r^2$, $c$, $d-c/r$; it is integral and congruent to $1$ modulo $m_g$. So $g\circ\tau$, and hence $R$,
+is invariant under $\G(m_gr^2)$ and meromorphic at the cusps. All orders of $R$ on $\HH$ are divisible by $\ell$,
+so $R$ has a meromorphic $\ell$-th root $G$ on $\HH$, and $G\circ\gamma=\psi_0(\gamma)G$ for a homomorphism
+$\psi_0\colon\G(m_gr^2)\to\mu_\ell$; let $\G_\psi$ be its kernel, a subgroup of finite index in $\SL_2(\Z)$.
+
+(b) $R=\xi_0\,(1+\sum_{n\ge1}r_nq^n)$ with $\xi_0=e^{2\pi ib/r}$ and
+$1+\sum r_nq^n=W_g(\zeta q)/W_g(q)\in1+q\Q(\zeta)[[q]]$. Near $i\infty$, $R$ is a holomorphic function of $q$ without
+zeros; so $G=\xi\,S(q)$, where $\xi^\ell=\xi_0$ and $S$ is the unique series in $1+q\Q(\zeta)[[q]]$ with
+$S^\ell=1+\sum r_nq^n$. Let $K=\Q(\zeta_{M_1})$, $M_1=\ell rM_0$; it contains $\zeta$ and $\xi$.
+
+(c) Integrality. Let $w$ be a finite place of $K$ above a prime $l$, $\cO_w$ the completed ring of integers, $K_w$
+its fraction field; fix an embedding of $\Qbar$ into $\C_l$ inducing $w$. By Lemma~\ref{lem:disc}(c), over $\Z_l$,
+$f=c_1q^{b_f}(P_1/P_2)^\ell V_{l,f}$ with coprime distinguished polynomials $P_1,P_2\in\Z_l[q]$, nonzero at $0$.
+Hence $W_g=\nu^\ell(P_1/P_2)^\ell V_l$ with $\nu=P_2(0)/P_1(0)$ and $V_l=V_{l,f}W\in1+q\Z_l[[q]]$; for $l=\ell$,
+$V_\ell=\up_\ell(g)$. Therefore
+\[ R=\xi_0\cdot\Bigl(\frac{P_1(\zeta q)P_2(q)}{P_2(\zeta q)P_1(q)}\Bigr)^{\ell}\cdot\frac{V_l(\zeta q)}{V_l(q)}. \]
+If $l=\ell$, then $V_\ell(\zeta q)/V_\ell(q)=(H(\zeta q)/H(q))^\ell$ by \eqref{eq:hyp31}, because
+$V_0((\zeta q)^r)=V_0(q^r)$. If $l\ne\ell$, then $V_l(\zeta q)/V_l(q)\in1+q\cO_w[[q]]$ has an $\ell$-th root in
+$1+q\cO_w[[q]]$ (binomial series; $\ell$ is a unit of $\cO_w$). In both cases let $H_w\in1+q\cO_w[[q]]$ be this
+$\ell$-th root. By uniqueness of $\ell$-th roots with constant term $1$ in $K_w[[q]]$,
+\begin{equation}\label{eq:32}
+S=\frac{P_1(\zeta q)P_2(q)}{P_2(\zeta q)P_1(q)}\cdot H_w\qquad\text{in }K_w[[q]].
+\end{equation}
+
+(d) Clearing the poles. Let $\mu$ be the maximum of $|\ord_z(f)|$ over $z\in\HH$, $Z$ the set of zeros and poles of
+$f$ on $Y_\G$ (a finite $G_\Q$-stable set of points of $Y_\G(\Qbar)$), $j(Z)$ the set of their $j$-invariants, and
+\begin{gather*}
+P(x)=\Bigl(n_P\prod_{t\in j(Z)}(x-t)\Bigr)^{2\mu}\in\Z[x],\qquad d=\deg P,\\
+E(z)=P(j(z))\,P(j(z+1/r)),\qquad \Phi=\Delta^{2d}EG,
+\end{gather*}
+with $n_P$ a positive integer clearing denominators. $E$ is holomorphic on $\HH$, invariant under $\G(r^2)$, with
+$q$-expansion $P(j(q))P(j(\zeta q))\in q^{-2d}\Z[\zeta][[q]]$.
+\begin{itemize}
+\item $\Phi$ is holomorphic on $\HH$: $\ord_z(G)=(\ord_{z+1/r}(f)-\ord_z(f))/\ell\ge-2\mu/\ell$, and
+$\ord_z(E)\ge2\mu$ whenever $z$ or $z+1/r$ is a zero or pole of $f$ (also at elliptic points).
+\item $\Phi$ transforms with weight $24d$ under $\G_\psi\cap\G(r^2)$ and is meromorphic at the cusps.
+\item $\Phi\in\cO_K[[q]]$. Fix $w$ and use \eqref{eq:32}. Put $F(q)=q^dP(j(q))\in\Z[[q]]$. A root $\beta$ of $P_1$,
+of multiplicity $m_\beta$, gives by Lemma~\ref{lem:disc}(b) a zero $x_\beta$ of $f$ of order $\ell m_\beta$ on
+$Y_\G$ over $\C_l$, hence a point of $Z$, and $j(\beta)=j(x_\beta)$ is a root of $P$ of multiplicity
+$\ge2\mu\ge m_\beta$. By (W), $P_1(q)$ divides $F(q)$ in $\Z_l[[q]]$; in the same way $P_2(\zeta q)$ divides
+$F(\zeta q)$ in $\cO_w[[q]]$. As $E=q^{-d}F(q)\,(\zeta q)^{-d}F(\zeta q)$,
+\[ \Phi=\xi\zeta^{-d}\,\Delta^{2d}q^{-2d}\cdot\frac{F(q)}{P_1(q)}\cdot\frac{F(\zeta q)}{P_2(\zeta q)}\cdot
+P_1(\zeta q)P_2(q)\,H_w \]
+lies in $\cO_w[[q]]$. This holds for every $w$.
+\end{itemize}
+
+(e) Reduction to integer coefficients. For an integer $a$ prime to $M_1$ let $s_a$ be the automorphism
+$\zeta_{M_1}\mapsto\zeta_{M_1}^a$ of $K$. The series $s_a(\Phi)$ is the $q$-expansion of the function
+$\Phi_a=\Delta^{2d}E_aG_a$, where $E_a(z)=P(j(z))P(j(z+a/r))$ and $G_a$ is the meromorphic $\ell$-th root on $\HH$,
+with expansion $s_a(\xi)s_a(S)$, of $R_a(z)=g(z+a/r)/g(z)=e^{2\pi iab/r}\,W_g(\zeta^aq)/W_g(q)$, whose expansion is
+$s_a(R)$. As in (a) and (d), $\Phi_a$ is holomorphic on $\HH$, of weight $24d$ for a subgroup of finite index, and
+meromorphic at the cusps. Let $\alpha_1,\dots,\alpha_n$ be a $\Z$-basis of $\cO_K$ and
+\[ f_i=\Tr_{K/\Q}(\alpha_i\Phi)=\sum_as_a(\alpha_i)\,\Phi_a. \]
+Each $f_i$ is holomorphic on $\HH$, modular of weight $24d$ for a subgroup of finite index, meromorphic at the
+cusps, with $q$-expansion in $\Z[[q]]$. By (CDT) each $f_i$ is a modular form for a congruence subgroup; so is
+$\Phi=\sum_i\alpha_i^*f_i$ ($\alpha_i^*$ the dual basis for the trace form), and $G=\Phi/(\Delta^{2d}E)$ is a
+congruence function with coefficients in $K$.
+\end{proof}
+
+\begin{proof}[Proof for $r=1$]
+All orders of $g$ on $\HH$ are divisible by $\ell$, so $g=G^\ell$ with $G$ meromorphic on $\HH$, and
+$G\circ\gamma=\psi_0(\gamma)G$ on $\G(m_g)$ with kernel $\G_\psi$ of finite index. Let $S$ be the $\ell$-th root of
+$W_g$ in $1+q\Q[[q]]$; then $G=c'e^{2\pi ibz/\ell}S(q)$ with $c'^\ell=c$. For a prime $l$, with the notation of
+(c) above, $V_l$ has an $\ell$-th root $H_l\in1+q\Z_l[[q]]$ (for $l=\ell$ by \eqref{eq:hyp31}, otherwise by the
+binomial series), and by uniqueness of $\ell$-th roots with constant term $1$
+\begin{equation}\label{eq:33}
+S=\nu_l\,(P_1/P_2)\,H_l\quad\text{in }\Q_l[[q]],\qquad \nu_l=P_2(0)/P_1(0)\in\Q_l^\times.
+\end{equation}
+By Lemma~\ref{lem:disc}(d) there is a finite set $\Sigma$ of primes with $P_1=P_2=1$, hence $\nu_l=1$, for
+$l\notin\Sigma$. Define $\mu,Z,P,d$ as before, $F(q)=q^dP(j(q))$, $E(z)=P(j(z))$, $s=d+\lceil|b|\rceil+1$, and
+\[ \Phi=\Delta^sE\,G/c'=\Delta^sq^{-d}F(q)\,e^{2\pi ibz/\ell}S(q). \]
+Then $\Phi$ is holomorphic on $\HH$ ($\ord_z(G)\ge-\mu/\ell$ and $\ord_z(E)\ge2\mu$ at the zeros and poles of
+$f$), of weight $12s$ on $\G_\psi$, meromorphic at the cusps, and it is a series in $q^{1/(\ell M_0)}$ with rational
+coefficients. By \eqref{eq:33} and (W), $\Phi=\nu_l\Delta^sq^{-d}e^{2\pi ibz/\ell}(F/P_2)P_1H_l$ lies in
+$\nu_l\Z_l[[q^{1/(\ell M_0)}]]$ for every prime $l$. Hence $M\Phi\in\Z[[q^{1/(\ell M_0)}]]$ for the integer
+$M=\prod_{l\in\Sigma}l^{\max(0,-\ord_l\nu_l)}$, and by (CDT) $\Phi$ is a modular form for a congruence subgroup. So
+$G=c'\Phi/(\Delta^sE)$ is a congruence function with algebraic coefficients.
+\end{proof}
+
+\begin{remarks}\label{rem:roots}
+(1) Hypothesis \eqref{eq:hyp31} is used only at the places above $\ell$. (2) In the case $r=1$ the factor $M$ cannot
+be omitted: for $\G=\SL_2(\Z)$, $\ell=5$, $g=(2j-1)^5$ one has $\Phi=\Delta^{16}(2j-1)^{10}(j-\tfrac12)$, which is not
+integral at $2$. (3) The prime $r$ is arbitrary; it may be equal to $\ell$ and need not divide the level, and the
+level is arbitrary. In particular the lemma applies with $r=\ell=2$ to functions on $X_0(N)$ with $N$ even; this
+case is used in Sections~\ref{sec:l2c} and~\ref{sec:l2d}. (4) The function $g$ need not be invariant under $T$: if
+$g\circ T=\theta(T)g$ with $\theta(T)=e^{2\pi ib}\ne1$, the quotient $R(z)=g(z+1/r)/g(z)$ is still invariant under
+$T$, and the conjugates $s_a(R)$ in step (e) are still the expansions of the functions $R_a$, because the factor
+$q^b$ of $g$ contributes only the root of unity $e^{2\pi iab/r}$. (5) Steps (c) and (d) use
+Lemma~\ref{lem:disc}(b),(c), which hold at every level, even or odd: the points $x_\beta$ attached to the
+punctured disc at the cusp $\infty$ satisfy $|j(x_\beta)|>1$, so they are never elliptic points.
+\end{remarks}
+
+\begin{lemma}\label{lem:Z}
+Let $h\in\cL^\times$ have an expansion $c\,q^bW(q)$ with $c\in\Q^\times$, $b\in\Q$, $W\in1+q\Q[[q]]$. If
+$h=k^\ell$ with $k\in\cL$, then $W\in\Frac(\Z_\ell[[q]])$ and $\up_\ell(W)$ is an $\ell$-th power in
+$1+q\Z_\ell[[q]]$.
+\end{lemma}
+\begin{proof}
+Let $k\in\cL_m$ with $\ell\mid m$. By (BD), $k$ and $h$ lie in $\Frac(\cO_w[[x]])$, $x=q^{1/m}$, for a place $w$
+above $\ell$; hence so does $W=h/(cq^b)$, and by the remark following (BD) its decomposition has
+$P_i\in\Z_\ell[q]$ and unit part $V=\up_\ell(W)\in1+q\Z_\ell[[q]]$. As $\up_w$ is a homomorphism, $V=X^\ell$ with
+$X=\up_w(k)\in1+x\cO_w[[x]]$. $V$ has an $\ell$-th root with constant term $1$ in $\Q_\ell[[q]]$ (binomial series),
+which is the only $\ell$-th root with constant term $1$ in the fraction field of $\cO_w[[x]]$; so
+$X\in\Q_\ell[[q]]\cap\cO_w[[x]]=\Z_\ell[[q]]$.
+\end{proof}
+
+\begin{corollary}\label{cor:patzero}
+Let $g\in A^{\tw}_\ell(\G)$. Then $\pat(g)=0$ if and only if $g=c\,G^\ell$ with $c\in\Q^\times$ and $G\in\cL_\Q$.
+Assume in addition that $g$ is an eigenfunction of $\G$, that is, $g\circ\gamma/g$ is a constant for every
+$\gamma\in\G$. Then, if $\pat(g)=0$, $G\circ\gamma=\psi(\gamma)G$ for $\gamma\in\G$, with $\psi$ a character of
+finite order that is trivial on some $\G(m)$.
+\end{corollary}
+\begin{proof}
+If $\pat(g)=0$, Lemma~\ref{lem:roots} $(r=1)$ gives $g=G_0^\ell$ with $G_0\in\cL$, and
+$G_0=c'q^{b/\ell}S(q)$ with $S\in1+q\Q[[q]]$; so $G=G_0/c'\in\cL_\Q$ and $g=c'^\ell G^\ell$, $c'^\ell=c\in\Q^\times$.
+The converse is Lemma~\ref{lem:Z}. Now let $g$ be an eigenfunction of $\G$ (on this hypothesis see
+Remark~\ref{rem:eigen}). For $\gamma\in\G$,
+$(G\circ\gamma/G)^\ell$ is the constant $g\circ\gamma/g$, so $G\circ\gamma/G$ is a constant $\psi(\gamma)$, and
+$\psi$ is trivial on $\G(m)$ if $G\in\cL_m$.
+\end{proof}
+
+\begin{remark}\label{rem:eigen}
+The hypothesis that $g$ is an eigenfunction of $\G$ holds for $g\in A_\ell(\G)$, and for $g=fv$ with
+$f\in A_\ell(\G)$ and $v\in\mathcal V$ an eigenfunction of $\G$; this is the case in every application of the second
+statement of Corollary~\ref{cor:patzero} below, where $\G=\G_0(N)$ and $v$ is an eta quotient
+$\prod_{\delta\mid N}\eta(\delta z)^{c_\delta}$ with $\sum c_\delta=0$ (its $24$-th power lies in $\cF_0(N)$ by
+(Lig)). The hypothesis is not a consequence of the definition of $\mathcal V$ and cannot be omitted: for
+$\G=\SL_2(\Z)$, $f=1$ and $v=(\eta(z)/\eta(2z))^{24\ell}$ one has $\pat(v)=0$ and $G=(\eta(z)/\eta(2z))^{24}$, which is
+not an eigenfunction of $\SL_2(\Z)$. Lemma~\ref{lem:roots} and Lemma~\ref{lem:Z} do not need this hypothesis.
+\end{remark}

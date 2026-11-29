@@ -1,0 +1,19 @@
+Source: Maarten Derickx, Anastassia Etropolski, Mark van Hoeij, Jackson S. Morrow and David Zureick-Brown, “Sporadic cubic torsion,” arXiv:2007.13929v2.
+Source SHA-256 of the complete source text formerly used for these checks:
+e639b0c74d54b181eda111fe6019d919d999fe82f55e931a8071f6664215029f
+This file contains only the table rows and quoted statements used by deltaB_tables.py.
+
+21 [364]
+20 [60]
+25 [227555]
+49 [7,52367710906884085342]
+
+Remark 4.20. … the ∞-cusps on X1 (20) generate a subgroup isomorphic to [20] … J1 (20)(Q) is cuspidal and isomorphic to [60] … A similar situation occurs for X1 (21) … J1 (21)(Q) is cyclic of order 364
+Differences of the rational cusps only generate the subgroup of order 364/2
+the 6 rational cusps
+
+Theorem 4.13. Let N ≤ 55
+Conjecture 4.15. For any integer N , we have that
+Definition 4.7.
+Definition 4.8.
+Gal(Q/Q)-orbits of cusps

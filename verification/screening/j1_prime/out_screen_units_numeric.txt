@@ -1,0 +1,6 @@
+p=5 done, worst deviation so far 6.390e-12
+p=7 done, worst deviation so far 1.243e-11
+p=11 done, worst deviation so far 2.021e-10
+p=13 done, worst deviation so far 2.021e-10
+p=17 done, worst deviation so far 2.483e-09
+SCREENING RESULT: consistent (worst 2.483e-09)

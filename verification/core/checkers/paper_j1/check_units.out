@@ -1,0 +1,120 @@
+PASS N=5: every cusp is regular of width N/gcd(y,N)
+PASS N=5: eq:pporder agrees with the Siegel-function derivation at all 4 cusps, all g
+PASS N=5: eq:pporder depends only on the cusp class
+PASS N=5: sum over all cusps of ord(E_g) is 0 for every g
+PASS N=5: ord_[0,1](E_g) = 1/12 for every g (used at sec_j1pp.tex:144)
+PASS N=5: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for 0<g<N
+PASS N=5: E_{g+N} = E_{-g} = -E_g (formal products, factors up to q^15)
+PASS N=5: explicit basis of Lambda_N lies in Lambda_N and has index 12N
+PASS N=5: div(u_m), m in Lambda_N, is integral of degree 0 at every cusp
+PASS N=5: div(u_m) is constant on G_Q-orbits (G_Q-stable)
+PASS N=5: q-exponent of u_m is an integer and equals ord_oo(u_m)
+PASS N=5: m -> div(u_m) is injective on Lambda_N; rank (N-1)/2 = #orbits - 1 = 2
+PASS N=5: for 12 | sum m: (q-exponent of u_m integral) <=> (N | sum g^2 m_g), 3000 vectors
+PASS N=5: integral q-exponent alone <=> m in Lambda_N (3000 vectors + basis + 12e_1)
+PASS N=7: every cusp is regular of width N/gcd(y,N)
+PASS N=7: eq:pporder agrees with the Siegel-function derivation at all 6 cusps, all g
+PASS N=7: eq:pporder depends only on the cusp class
+PASS N=7: sum over all cusps of ord(E_g) is 0 for every g
+PASS N=7: ord_[0,1](E_g) = 1/12 for every g (used at sec_j1pp.tex:144)
+PASS N=7: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for 0<g<N
+PASS N=7: E_{g+N} = E_{-g} = -E_g (formal products, factors up to q^21)
+PASS N=7: explicit basis of Lambda_N lies in Lambda_N and has index 12N
+PASS N=7: div(u_m), m in Lambda_N, is integral of degree 0 at every cusp
+PASS N=7: div(u_m) is constant on G_Q-orbits (G_Q-stable)
+PASS N=7: q-exponent of u_m is an integer and equals ord_oo(u_m)
+PASS N=7: m -> div(u_m) is injective on Lambda_N; rank (N-1)/2 = #orbits - 1 = 3
+PASS N=7: for 12 | sum m: (q-exponent of u_m integral) <=> (N | sum g^2 m_g), 3000 vectors
+PASS N=7: integral q-exponent alone <=> m in Lambda_N (3000 vectors + basis + 12e_1)
+PASS N=11: every cusp is regular of width N/gcd(y,N)
+PASS N=11: eq:pporder agrees with the Siegel-function derivation at all 10 cusps, all g
+PASS N=11: eq:pporder depends only on the cusp class
+PASS N=11: sum over all cusps of ord(E_g) is 0 for every g
+PASS N=11: ord_[0,1](E_g) = 1/12 for every g (used at sec_j1pp.tex:144)
+PASS N=11: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for 0<g<N
+PASS N=11: E_{g+N} = E_{-g} = -E_g (formal products, factors up to q^33)
+PASS N=11: explicit basis of Lambda_N lies in Lambda_N and has index 12N
+PASS N=11: div(u_m), m in Lambda_N, is integral of degree 0 at every cusp
+PASS N=11: div(u_m) is constant on G_Q-orbits (G_Q-stable)
+PASS N=11: q-exponent of u_m is an integer and equals ord_oo(u_m)
+PASS N=11: m -> div(u_m) is injective on Lambda_N; rank (N-1)/2 = #orbits - 1 = 5
+PASS N=11: for 12 | sum m: (q-exponent of u_m integral) <=> (N | sum g^2 m_g), 3000 vectors
+PASS N=11: integral q-exponent alone <=> m in Lambda_N (3000 vectors + basis + 12e_1)
+PASS N=13: every cusp is regular of width N/gcd(y,N)
+PASS N=13: eq:pporder agrees with the Siegel-function derivation at all 12 cusps, all g
+PASS N=13: eq:pporder depends only on the cusp class
+PASS N=13: sum over all cusps of ord(E_g) is 0 for every g
+PASS N=13: ord_[0,1](E_g) = 1/12 for every g (used at sec_j1pp.tex:144)
+PASS N=13: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for 0<g<N
+PASS N=13: E_{g+N} = E_{-g} = -E_g (formal products, factors up to q^39)
+PASS N=13: explicit basis of Lambda_N lies in Lambda_N and has index 12N
+PASS N=13: div(u_m), m in Lambda_N, is integral of degree 0 at every cusp
+PASS N=13: div(u_m) is constant on G_Q-orbits (G_Q-stable)
+PASS N=13: q-exponent of u_m is an integer and equals ord_oo(u_m)
+PASS N=13: m -> div(u_m) is injective on Lambda_N; rank (N-1)/2 = #orbits - 1 = 6
+PASS N=13: for 12 | sum m: (q-exponent of u_m integral) <=> (N | sum g^2 m_g), 3000 vectors
+PASS N=13: integral q-exponent alone <=> m in Lambda_N (3000 vectors + basis + 12e_1)
+PASS N=25: every cusp is regular of width N/gcd(y,N)
+PASS N=25: eq:pporder agrees with the Siegel-function derivation at all 28 cusps, all g
+PASS N=25: eq:pporder depends only on the cusp class
+PASS N=25: sum over all cusps of ord(E_g) is 0 for every g
+PASS N=25: ord_[0,1](E_g) = 1/12 for every g (used at sec_j1pp.tex:144)
+PASS N=25: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for 0<g<N
+PASS N=25: E_{g+N} = E_{-g} = -E_g (formal products, factors up to q^75)
+PASS N=25: explicit basis of Lambda_N lies in Lambda_N and has index 12N
+PASS N=25: div(u_m), m in Lambda_N, is integral of degree 0 at every cusp
+PASS N=25: div(u_m) is constant on G_Q-orbits (G_Q-stable)
+PASS N=25: q-exponent of u_m is an integer and equals ord_oo(u_m)
+PASS N=25: m -> div(u_m) is injective on Lambda_N; rank (N-1)/2 = #orbits - 1 = 12
+PASS N=25: for 12 | sum m: (q-exponent of u_m integral) <=> (N | sum g^2 m_g), 3000 vectors
+PASS N=25: integral q-exponent alone <=> m in Lambda_N (3000 vectors + basis + 12e_1)
+PASS N=49: every cusp is regular of width N/gcd(y,N)
+PASS N=49: eq:pporder agrees with the Siegel-function derivation at all 60 cusps, all g
+PASS N=49: eq:pporder depends only on the cusp class
+PASS N=49: sum over all cusps of ord(E_g) is 0 for every g
+PASS N=49: ord_[0,1](E_g) = 1/12 for every g (used at sec_j1pp.tex:144)
+PASS N=49: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for 0<g<N
+PASS N=49: E_{g+N} = E_{-g} = -E_g (formal products, factors up to q^147)
+PASS N=49: explicit basis of Lambda_N lies in Lambda_N and has index 12N
+PASS N=49: div(u_m), m in Lambda_N, is integral of degree 0 at every cusp
+PASS N=49: div(u_m) is constant on G_Q-orbits (G_Q-stable)
+PASS N=49: q-exponent of u_m is an integer and equals ord_oo(u_m)
+PASS N=49: m -> div(u_m) is injective on Lambda_N; rank (N-1)/2 = #orbits - 1 = 24
+PASS N=49: for 12 | sum m: (q-exponent of u_m integral) <=> (N | sum g^2 m_g), 3000 vectors
+PASS N=49: integral q-exponent alone <=> m in Lambda_N (3000 vectors + basis + 12e_1)
+PASS N=121: every cusp is regular of width N/gcd(y,N)
+PASS N=121: eq:pporder agrees with the Siegel-function derivation at all 160 cusps, all g
+PASS N=121: eq:pporder depends only on the cusp class
+PASS N=121: sum over all cusps of ord(E_g) is 0 for every g
+PASS N=121: ord_[0,1](E_g) = 1/12 for every g (used at sec_j1pp.tex:144)
+PASS N=121: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for 0<g<N
+PASS N=121: E_{g+N} = E_{-g} = -E_g (formal products, factors up to q^363)
+PASS N=121: explicit basis of Lambda_N lies in Lambda_N and has index 12N
+PASS N=121: div(u_m), m in Lambda_N, is integral of degree 0 at every cusp
+PASS N=121: div(u_m) is constant on G_Q-orbits (G_Q-stable)
+PASS N=121: q-exponent of u_m is an integer and equals ord_oo(u_m)
+PASS N=121: m -> div(u_m) is injective on Lambda_N; rank (N-1)/2 = #orbits - 1 = 60
+PASS N=121: for 12 | sum m: (q-exponent of u_m integral) <=> (N | sum g^2 m_g), 3000 vectors
+PASS N=121: integral q-exponent alone <=> m in Lambda_N (3000 vectors + basis + 12e_1)
+PASS N=125: every cusp is regular of width N/gcd(y,N)
+PASS N=125: eq:pporder agrees with the Siegel-function derivation at all 180 cusps, all g
+PASS N=125: eq:pporder depends only on the cusp class
+PASS N=125: sum over all cusps of ord(E_g) is 0 for every g
+PASS N=125: ord_[0,1](E_g) = 1/12 for every g (used at sec_j1pp.tex:144)
+PASS N=125: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for 0<g<N
+PASS N=125: E_{g+N} = E_{-g} = -E_g (formal products, factors up to q^375)
+PASS N=125: explicit basis of Lambda_N lies in Lambda_N and has index 12N
+PASS N=125: div(u_m), m in Lambda_N, is integral of degree 0 at every cusp
+PASS N=125: div(u_m) is constant on G_Q-orbits (G_Q-stable)
+PASS N=125: q-exponent of u_m is an integer and equals ord_oo(u_m)
+PASS N=125: m -> div(u_m) is injective on Lambda_N; rank (N-1)/2 = #orbits - 1 = 62
+PASS N=125: for 12 | sum m: (q-exponent of u_m integral) <=> (N | sum g^2 m_g), 3000 vectors
+PASS N=125: integral q-exponent alone <=> m in Lambda_N (3000 vectors + basis + 12e_1)
+-- negative controls (each must be detected) --
+PASS NC N=25: wrong order formula (d/2)B({xg/N}) violates degree zero
+PASS NC N=25: width formula d (instead of N/d) is rejected
+PASS NC N=25: u_{e_1} has non-integral order 1/12 at [0,1]
+PASS NC N=25: m = 12 e_1 has 12 | sum m, N not | sum g^2 m, and non-integral q-exponent
+PASS NC N=25: wrong normalisation (N/d)/2 B({xg/d}) disagrees with the Siegel derivation
+PASS NC N=25: for g = N+1 the actual q-exponent differs from N B(g/N)/2
+RESULT: PASS (118 checks)

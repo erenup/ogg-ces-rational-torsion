@@ -1,0 +1,7 @@
+M1 ok
+M2 ok
+p=5: |PSL_2|=60, 61 fundamental cycles, 2-adic invariant factors [2] -> homs [2, 4, 4]
+p=7: |PSL_2|=168, 169 fundamental cycles, 2-adic invariant factors [2] -> homs [2, 4, 4]
+M3 ok
+M4 ok
+RESULT: PASS

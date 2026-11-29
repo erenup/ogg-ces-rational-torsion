@@ -1,0 +1,355 @@
+[ok  ] A1 N=5: every representative g' of +-g gives E_g' = +-E_g (same exponent, same factors)
+[ok  ] A2 N=5: for 0<g<N all factors are 1-q^n, n>=1, and E_g = q^{N B(g/N)/2}(1+...)
+[ok  ] A3 N=5: E_{g+N} = E_{-g} = -E_g as normalized products
+[ok  ] A4 N=5: for 1<=g<=(N-1)/2 the leading coefficient is +1 and the exponent is N B(g/N)/2
+[ok  ] A1 N=7: every representative g' of +-g gives E_g' = +-E_g (same exponent, same factors)
+[ok  ] A2 N=7: for 0<g<N all factors are 1-q^n, n>=1, and E_g = q^{N B(g/N)/2}(1+...)
+[ok  ] A3 N=7: E_{g+N} = E_{-g} = -E_g as normalized products
+[ok  ] A4 N=7: for 1<=g<=(N-1)/2 the leading coefficient is +1 and the exponent is N B(g/N)/2
+[ok  ] A1 N=11: every representative g' of +-g gives E_g' = +-E_g (same exponent, same factors)
+[ok  ] A2 N=11: for 0<g<N all factors are 1-q^n, n>=1, and E_g = q^{N B(g/N)/2}(1+...)
+[ok  ] A3 N=11: E_{g+N} = E_{-g} = -E_g as normalized products
+[ok  ] A4 N=11: for 1<=g<=(N-1)/2 the leading coefficient is +1 and the exponent is N B(g/N)/2
+[ok  ] A1 N=13: every representative g' of +-g gives E_g' = +-E_g (same exponent, same factors)
+[ok  ] A2 N=13: for 0<g<N all factors are 1-q^n, n>=1, and E_g = q^{N B(g/N)/2}(1+...)
+[ok  ] A3 N=13: E_{g+N} = E_{-g} = -E_g as normalized products
+[ok  ] A4 N=13: for 1<=g<=(N-1)/2 the leading coefficient is +1 and the exponent is N B(g/N)/2
+[ok  ] A1 N=25: every representative g' of +-g gives E_g' = +-E_g (same exponent, same factors)
+[ok  ] A2 N=25: for 0<g<N all factors are 1-q^n, n>=1, and E_g = q^{N B(g/N)/2}(1+...)
+[ok  ] A3 N=25: E_{g+N} = E_{-g} = -E_g as normalized products
+[ok  ] A4 N=25: for 1<=g<=(N-1)/2 the leading coefficient is +1 and the exponent is N B(g/N)/2
+[ok  ] A1 N=49: every representative g' of +-g gives E_g' = +-E_g (same exponent, same factors)
+[ok  ] A2 N=49: for 0<g<N all factors are 1-q^n, n>=1, and E_g = q^{N B(g/N)/2}(1+...)
+[ok  ] A3 N=49: E_{g+N} = E_{-g} = -E_g as normalized products
+[ok  ] A4 N=49: for 1<=g<=(N-1)/2 the leading coefficient is +1 and the exponent is N B(g/N)/2
+[ok  ] A1 N=121: every representative g' of +-g gives E_g' = +-E_g (same exponent, same factors)
+[ok  ] A2 N=121: for 0<g<N all factors are 1-q^n, n>=1, and E_g = q^{N B(g/N)/2}(1+...)
+[ok  ] A3 N=121: E_{g+N} = E_{-g} = -E_g as normalized products
+[ok  ] A4 N=121: for 1<=g<=(N-1)/2 the leading coefficient is +1 and the exponent is N B(g/N)/2
+[ok  ] A1 N=125: every representative g' of +-g gives E_g' = +-E_g (same exponent, same factors)
+[ok  ] A2 N=125: for 0<g<N all factors are 1-q^n, n>=1, and E_g = q^{N B(g/N)/2}(1+...)
+[ok  ] A3 N=125: E_{g+N} = E_{-g} = -E_g as normalized products
+[ok  ] A4 N=125: for 1<=g<=(N-1)/2 the leading coefficient is +1 and the exponent is N B(g/N)/2
+[ok  ] B1 N=5: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=5: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=5: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=5: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=5: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=5: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=5: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=7: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=7: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=7: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=7: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=7: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=7: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=7: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=11: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=11: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=11: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=11: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=11: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=11: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=11: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=13: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=13: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=13: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=13: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=13: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=13: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=13: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=17: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=17: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=17: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=17: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=17: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=17: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=17: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=19: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=19: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=19: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=19: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=19: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=19: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=19: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=23: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=23: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=23: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=23: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=23: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=23: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=23: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=25: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=25: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=25: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=25: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=25: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=25: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=25: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=29: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=29: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=29: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=29: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=29: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=29: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=29: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=31: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=31: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=31: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=31: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=31: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=31: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=31: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=37: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=37: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=37: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=37: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=37: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=37: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=37: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=41: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=41: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=41: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=41: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=41: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=41: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=41: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=43: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=43: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=43: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=43: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=43: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=43: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=43: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=47: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=47: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=47: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=47: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=47: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=47: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=47: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=49: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=49: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=49: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=49: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=49: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=49: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=49: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=121: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=121: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=121: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=121: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=121: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=121: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=121: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=125: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=125: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=125: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=125: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=125: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=125: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=125: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=169: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=169: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=169: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=169: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=169: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=169: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=169: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] B1 N=343: N B(g/N)/2 = g^2/(2N) - g/2 + N/12 for every g
+[ok  ] B2 N=343: g^2 - N g is even for every g, so (S2 - N S1)/2 is an integer
+[ok  ] B3 N=343: exponent(e_g) = ((N+1)/2) g^2/N + N/12 mod 1 for every g
+[ok  ] B4 N=343: ((N+1)/2) S2/N + N S0/12 in Z  <=>  12|S0 and N|S2 (all residues)
+[ok  ] B5 N=343: m -> (S0 mod 12, S2 mod N) is onto (e_1 -> (1,1), gcd(12,N)=1), index 12N
+[ok  ] B6 N=343: random m: exponent = K/N + N S0/12 and (exponent in Z <=> m in Lambda_N)
+[ok  ] B7 N=343: order of E_g at [0,1] is (1/2)B(0) = 1/12
+[ok  ] C1 N=5: number of cusps = (1/2) sum phi(d)phi(N/d) = 4
+[ok  ] C2 N=5: +-(x mod gcd(y,N), y mod N) is a complete invariant of the cusp
+[ok  ] C3 N=5: g_t:[x,y]->[x,y/t] is well defined on cusps
+[ok  ] C4 N=5: orbits per d: one of size phi(N)/2 (d=1), phi(d)/2 of size phi(N/d) (1<d<N), phi(N)/2 fixed (d=N)
+[ok  ] C5 N=5: for d>1 the sign identifies no two pairs with the same x (x != -x mod d)
+[ok  ] C6 N=5: number of G_Q-orbits = 1 + (N-1)/2 = 3  (14.3)
+[ok  ] C7 N=5: the rational cusps are exactly the [x,0] (above infinity of X_0(N))
+[ok  ] C8 N=5: number of non-rational orbits k = 1 + (p^(a-1)-1)/2
+[ok  ] C1 N=7: number of cusps = (1/2) sum phi(d)phi(N/d) = 6
+[ok  ] C2 N=7: +-(x mod gcd(y,N), y mod N) is a complete invariant of the cusp
+[ok  ] C3 N=7: g_t:[x,y]->[x,y/t] is well defined on cusps
+[ok  ] C4 N=7: orbits per d: one of size phi(N)/2 (d=1), phi(d)/2 of size phi(N/d) (1<d<N), phi(N)/2 fixed (d=N)
+[ok  ] C5 N=7: for d>1 the sign identifies no two pairs with the same x (x != -x mod d)
+[ok  ] C6 N=7: number of G_Q-orbits = 1 + (N-1)/2 = 4  (14.3)
+[ok  ] C7 N=7: the rational cusps are exactly the [x,0] (above infinity of X_0(N))
+[ok  ] C8 N=7: number of non-rational orbits k = 1 + (p^(a-1)-1)/2
+[ok  ] C1 N=11: number of cusps = (1/2) sum phi(d)phi(N/d) = 10
+[ok  ] C2 N=11: +-(x mod gcd(y,N), y mod N) is a complete invariant of the cusp
+[ok  ] C3 N=11: g_t:[x,y]->[x,y/t] is well defined on cusps
+[ok  ] C4 N=11: orbits per d: one of size phi(N)/2 (d=1), phi(d)/2 of size phi(N/d) (1<d<N), phi(N)/2 fixed (d=N)
+[ok  ] C5 N=11: for d>1 the sign identifies no two pairs with the same x (x != -x mod d)
+[ok  ] C6 N=11: number of G_Q-orbits = 1 + (N-1)/2 = 6  (14.3)
+[ok  ] C7 N=11: the rational cusps are exactly the [x,0] (above infinity of X_0(N))
+[ok  ] C8 N=11: number of non-rational orbits k = 1 + (p^(a-1)-1)/2
+[ok  ] C1 N=13: number of cusps = (1/2) sum phi(d)phi(N/d) = 12
+[ok  ] C2 N=13: +-(x mod gcd(y,N), y mod N) is a complete invariant of the cusp
+[ok  ] C3 N=13: g_t:[x,y]->[x,y/t] is well defined on cusps
+[ok  ] C4 N=13: orbits per d: one of size phi(N)/2 (d=1), phi(d)/2 of size phi(N/d) (1<d<N), phi(N)/2 fixed (d=N)
+[ok  ] C5 N=13: for d>1 the sign identifies no two pairs with the same x (x != -x mod d)
+[ok  ] C6 N=13: number of G_Q-orbits = 1 + (N-1)/2 = 7  (14.3)
+[ok  ] C7 N=13: the rational cusps are exactly the [x,0] (above infinity of X_0(N))
+[ok  ] C8 N=13: number of non-rational orbits k = 1 + (p^(a-1)-1)/2
+[ok  ] C1 N=25: number of cusps = (1/2) sum phi(d)phi(N/d) = 28
+[ok  ] C2 N=25: +-(x mod gcd(y,N), y mod N) is a complete invariant of the cusp
+[ok  ] C3 N=25: g_t:[x,y]->[x,y/t] is well defined on cusps
+[ok  ] C4 N=25: orbits per d: one of size phi(N)/2 (d=1), phi(d)/2 of size phi(N/d) (1<d<N), phi(N)/2 fixed (d=N)
+[ok  ] C5 N=25: for d>1 the sign identifies no two pairs with the same x (x != -x mod d)
+[ok  ] C6 N=25: number of G_Q-orbits = 1 + (N-1)/2 = 13  (14.3)
+[ok  ] C7 N=25: the rational cusps are exactly the [x,0] (above infinity of X_0(N))
+[ok  ] C8 N=25: number of non-rational orbits k = 1 + (p^(a-1)-1)/2
+[ok  ] C1 N=49: number of cusps = (1/2) sum phi(d)phi(N/d) = 60
+[ok  ] C2 N=49: +-(x mod gcd(y,N), y mod N) is a complete invariant of the cusp
+[ok  ] C3 N=49: g_t:[x,y]->[x,y/t] is well defined on cusps
+[ok  ] C4 N=49: orbits per d: one of size phi(N)/2 (d=1), phi(d)/2 of size phi(N/d) (1<d<N), phi(N)/2 fixed (d=N)
+[ok  ] C5 N=49: for d>1 the sign identifies no two pairs with the same x (x != -x mod d)
+[ok  ] C6 N=49: number of G_Q-orbits = 1 + (N-1)/2 = 25  (14.3)
+[ok  ] C7 N=49: the rational cusps are exactly the [x,0] (above infinity of X_0(N))
+[ok  ] C8 N=49: number of non-rational orbits k = 1 + (p^(a-1)-1)/2
+[ok  ] C1 N=121: number of cusps = (1/2) sum phi(d)phi(N/d) = 160
+[ok  ] C2 N=121: +-(x mod gcd(y,N), y mod N) is a complete invariant of the cusp
+[ok  ] C3 N=121: g_t:[x,y]->[x,y/t] is well defined on cusps
+[ok  ] C4 N=121: orbits per d: one of size phi(N)/2 (d=1), phi(d)/2 of size phi(N/d) (1<d<N), phi(N)/2 fixed (d=N)
+[ok  ] C5 N=121: for d>1 the sign identifies no two pairs with the same x (x != -x mod d)
+[ok  ] C6 N=121: number of G_Q-orbits = 1 + (N-1)/2 = 61  (14.3)
+[ok  ] C7 N=121: the rational cusps are exactly the [x,0] (above infinity of X_0(N))
+[ok  ] C8 N=121: number of non-rational orbits k = 1 + (p^(a-1)-1)/2
+[ok  ] C1 N=125: number of cusps = (1/2) sum phi(d)phi(N/d) = 180
+[ok  ] C2 N=125: +-(x mod gcd(y,N), y mod N) is a complete invariant of the cusp
+[ok  ] C3 N=125: g_t:[x,y]->[x,y/t] is well defined on cusps
+[ok  ] C4 N=125: orbits per d: one of size phi(N)/2 (d=1), phi(d)/2 of size phi(N/d) (1<d<N), phi(N)/2 fixed (d=N)
+[ok  ] C5 N=125: for d>1 the sign identifies no two pairs with the same x (x != -x mod d)
+[ok  ] C6 N=125: number of G_Q-orbits = 1 + (N-1)/2 = 63  (14.3)
+[ok  ] C7 N=125: the rational cusps are exactly the [x,0] (above infinity of X_0(N))
+[ok  ] C8 N=125: number of non-rational orbits k = 1 + (p^(a-1)-1)/2
+[ok  ] C1 N=169: number of cusps = (1/2) sum phi(d)phi(N/d) = 228
+[ok  ] C2 N=169: +-(x mod gcd(y,N), y mod N) is a complete invariant of the cusp
+[ok  ] C3 N=169: g_t:[x,y]->[x,y/t] is well defined on cusps
+[ok  ] C4 N=169: orbits per d: one of size phi(N)/2 (d=1), phi(d)/2 of size phi(N/d) (1<d<N), phi(N)/2 fixed (d=N)
+[ok  ] C5 N=169: for d>1 the sign identifies no two pairs with the same x (x != -x mod d)
+[ok  ] C6 N=169: number of G_Q-orbits = 1 + (N-1)/2 = 85  (14.3)
+[ok  ] C7 N=169: the rational cusps are exactly the [x,0] (above infinity of X_0(N))
+[ok  ] C8 N=169: number of non-rational orbits k = 1 + (p^(a-1)-1)/2
+[ok  ] C1 N=343: number of cusps = (1/2) sum phi(d)phi(N/d) = 546
+[ok  ] C2 N=343: +-(x mod gcd(y,N), y mod N) is a complete invariant of the cusp
+[ok  ] C3 N=343: g_t:[x,y]->[x,y/t] is well defined on cusps
+[ok  ] C4 N=343: orbits per d: one of size phi(N)/2 (d=1), phi(d)/2 of size phi(N/d) (1<d<N), phi(N)/2 fixed (d=N)
+[ok  ] C5 N=343: for d>1 the sign identifies no two pairs with the same x (x != -x mod d)
+[ok  ] C6 N=343: number of G_Q-orbits = 1 + (N-1)/2 = 172  (14.3)
+[ok  ] C7 N=343: the rational cusps are exactly the [x,0] (above infinity of X_0(N))
+[ok  ] C8 N=343: number of non-rational orbits k = 1 + (p^(a-1)-1)/2
+[ok  ] C11 N=15: cusp counts and rational-cusp counts per d agree with [DEHMZ, Lemma 2.8]
+[ok  ] C11 N=20: cusp counts and rational-cusp counts per d agree with [DEHMZ, Lemma 2.8]
+[ok  ] C13 N=20: 6 rational cusps, of which [1,10] and [3,10] are not above infinity
+[ok  ] C11 N=21: cusp counts and rational-cusp counts per d agree with [DEHMZ, Lemma 2.8]
+[ok  ] C12 N=21: exactly 6 rational cusps, all above infinity
+[ok  ] C11 N=33: cusp counts and rational-cusp counts per d agree with [DEHMZ, Lemma 2.8]
+[ok  ] C11 N=35: cusp counts and rational-cusp counts per d agree with [DEHMZ, Lemma 2.8]
+[ok  ] C11 N=39: cusp counts and rational-cusp counts per d agree with [DEHMZ, Lemma 2.8]
+[ok  ] C11 N=45: cusp counts and rational-cusp counts per d agree with [DEHMZ, Lemma 2.8]
+[ok  ] C11 N=49: cusp counts and rational-cusp counts per d agree with [DEHMZ, Lemma 2.8]
+[ok  ] C15 N=49: the cusps above infinity are the only rational cusps
+[ok  ] C11 N=25: cusp counts and rational-cusp counts per d agree with [DEHMZ, Lemma 2.8]
+[ok  ] C15 N=25: the cusps above infinity are the only rational cusps
+[ok  ] C11 N=121: cusp counts and rational-cusp counts per d agree with [DEHMZ, Lemma 2.8]
+[ok  ] C15 N=121: the cusps above infinity are the only rational cusps
+[ok  ] D1 m=(1,...,1): sum m = 24 = 0 mod 12
+[ok  ] D2 m=(1,...,1): sum g^2 = 4900 = 0 mod 49
+[ok  ] D3 sum_{g=1}^{24} 49 B(g/49)/2 = -2
+[ok  ] D4 eta(z)/eta(49z) has exponent (1-49)/24 = -2
+[ok  ] D5 the factors of prod_{g<=24} E_g up to q^700 are 1-q^n, 49 does not divide n, each once
+[ok  ] D6 q^2 u_m * prod(1-q^{49n}) = prod(1-q^n) exactly up to q^700, i.e. u_m = eta(z)/eta(49z)
+[ok  ] D10 eta(z)/eta(49z) satisfies (Lig)
+[ok  ] D11 orders of eta(z)/eta(49z) at cusps 0, 1/7, infinity of X_0(49): 2, 0, -2
+[ok  ] D13 genus of X_0(49) is 1 (mu=56, nu2=0, nu3=2, cusps=8)
+[ok  ] D14 deg pi = 21, and sum of ramification indices over each cusp of X_0(49) is 21
+[ok  ] D15 pi is unramified above 0 and infinity (e = 1), and e = 7 above the cusps 1/7
+[ok  ] D17 by (14.5), div(u_m) = 2(Z_0 - Z_inf): order 2 at the 21 cusps over 0, -2 at the 21 rational, 0 else
+[ok  ] D18 Z_0 is one G_Q-orbit of 21 cusps; every rational cusp lies above infinity (pi_* kills C^inf(49))
+[ok  ] D19 pi_*(Z_0 - Z_inf) = 21((0)-(inf)) with 21 odd
+[ok  ] E1 |C^inf(49)| = 7*26183855453442042671 = 7^3*113*2437*1940454849859
+[ok  ] E2 |C^inf(49)| is odd
+[ok  ] E3 52367710906884085342 = 2*26183855453442042671 (index 2 at 49)
+[ok  ] E4 227555 = 5*71*641 (N=25)
+[ok  ] E5 182 = 2*7*13 and 364 = 2*182 (N=21: index 2)
+[ok  ] E6 20 = 2^2*5 and 60 = 3*20 (N=20)
+[ok  ] F1 p<=113: for every representative k' of +-k, E_k' = +-E_k with the same factors and exponent (unit part, pattern, character at T independent of the sign)
+[ok  ] F2 p<=113: orders p B({a k'/p})/2 at the cusps P_a do not depend on the representative
+[ok  ] F3 p<=113: k'^2 = k^2 mod p, so the lattice Lambda does not depend on the representatives
+[ok  ] F4 p<=113: v = E_1^8 E_2^-2 has exponent (p-4)/2 (Lemma 13.4)
+[ok  ] F5 p<=113: b_mu = p/3 mod 1 for mu = x e_1 + y e_2, x+y=4, 3y=-4 mod p (Lemma 13.5)
+[ok  ] G1 a>=2: 1, 2 and g_0 = p^(a-1) are distinct indices in 1..(N-1)/2; 3 is a unit mod N
+[ok  ] negative control rejected: A5 N=5: naive exponent N B((N+1)/N)/2 equals the true exponent of E_{N+1}
+[ok  ] negative control rejected: A6 N=5: E_{N+1} = +E_1 (no sign change)
+[ok  ] negative control rejected: A5 N=7: naive exponent N B((N+1)/N)/2 equals the true exponent of E_{N+1}
+[ok  ] negative control rejected: A6 N=7: E_{N+1} = +E_1 (no sign change)
+[ok  ] negative control rejected: A5 N=11: naive exponent N B((N+1)/N)/2 equals the true exponent of E_{N+1}
+[ok  ] negative control rejected: A6 N=11: E_{N+1} = +E_1 (no sign change)
+[ok  ] negative control rejected: A5 N=13: naive exponent N B((N+1)/N)/2 equals the true exponent of E_{N+1}
+[ok  ] negative control rejected: A6 N=13: E_{N+1} = +E_1 (no sign change)
+[ok  ] negative control rejected: A5 N=25: naive exponent N B((N+1)/N)/2 equals the true exponent of E_{N+1}
+[ok  ] negative control rejected: A6 N=25: E_{N+1} = +E_1 (no sign change)
+[ok  ] negative control rejected: A5 N=49: naive exponent N B((N+1)/N)/2 equals the true exponent of E_{N+1}
+[ok  ] negative control rejected: A6 N=49: E_{N+1} = +E_1 (no sign change)
+[ok  ] negative control rejected: A5 N=121: naive exponent N B((N+1)/N)/2 equals the true exponent of E_{N+1}
+[ok  ] negative control rejected: A6 N=121: E_{N+1} = +E_1 (no sign change)
+[ok  ] negative control rejected: A5 N=125: naive exponent N B((N+1)/N)/2 equals the true exponent of E_{N+1}
+[ok  ] negative control rejected: A6 N=125: E_{N+1} = +E_1 (no sign change)
+[ok  ] negative control rejected: B8 N=5: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=7: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=11: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=13: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=17: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=19: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=23: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=25: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B9 N=25: exponent in Z <=> 12|S0 and p|S2
+[ok  ] negative control rejected: B8 N=29: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=31: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=37: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=41: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=43: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=47: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B8 N=49: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B9 N=49: exponent in Z <=> 12|S0 and p|S2
+[ok  ] negative control rejected: B8 N=121: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B9 N=121: exponent in Z <=> 12|S0 and p|S2
+[ok  ] negative control rejected: B8 N=125: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B9 N=125: exponent in Z <=> 12|S0 and p|S2
+[ok  ] negative control rejected: B8 N=169: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B9 N=169: exponent in Z <=> 12|S0 and p|S2
+[ok  ] negative control rejected: B8 N=343: exponent in Z <=> 6|S0 and N|S2
+[ok  ] negative control rejected: B9 N=343: exponent in Z <=> 12|S0 and p|S2
+[ok  ] negative control rejected: C9 N=5: cusp count without the identification by -1 equals the true count
+[ok  ] negative control rejected: C10 N=5: with g_t acting on the numerator, the rational cusps are exactly the [x,0]
+[ok  ] negative control rejected: C9 N=7: cusp count without the identification by -1 equals the true count
+[ok  ] negative control rejected: C10 N=7: with g_t acting on the numerator, the rational cusps are exactly the [x,0]
+[ok  ] negative control rejected: C9 N=11: cusp count without the identification by -1 equals the true count
+[ok  ] negative control rejected: C10 N=11: with g_t acting on the numerator, the rational cusps are exactly the [x,0]
+[ok  ] negative control rejected: C9 N=13: cusp count without the identification by -1 equals the true count
+[ok  ] negative control rejected: C10 N=13: with g_t acting on the numerator, the rational cusps are exactly the [x,0]
+[ok  ] negative control rejected: C9 N=25: cusp count without the identification by -1 equals the true count
+[ok  ] negative control rejected: C10 N=25: with g_t acting on the numerator, the rational cusps are exactly the [x,0]
+[ok  ] negative control rejected: C9 N=49: cusp count without the identification by -1 equals the true count
+[ok  ] negative control rejected: C10 N=49: with g_t acting on the numerator, the rational cusps are exactly the [x,0]
+[ok  ] negative control rejected: C9 N=121: cusp count without the identification by -1 equals the true count
+[ok  ] negative control rejected: C10 N=121: with g_t acting on the numerator, the rational cusps are exactly the [x,0]
+[ok  ] negative control rejected: C9 N=125: cusp count without the identification by -1 equals the true count
+[ok  ] negative control rejected: C10 N=125: with g_t acting on the numerator, the rational cusps are exactly the [x,0]
+[ok  ] negative control rejected: C10 N=169: with g_t acting on the numerator, the rational cusps are exactly the [x,0]
+[ok  ] negative control rejected: C10 N=343: with g_t acting on the numerator, the rational cusps are exactly the [x,0]
+[ok  ] negative control rejected: C14 N=20: the cusps above infinity are the only rational cusps
+[ok  ] negative control rejected: D7 with representative 50 instead of 1 the naive exponent formula still gives -2
+[ok  ] negative control rejected: D8 with representative 50 instead of 1 the product is +eta(z)/eta(49z)
+[ok  ] negative control rejected: D9 perturbed series equals u_m
+[ok  ] negative control rejected: D12 eta(z)/eta(7z) has order 0 at the cusps 1/7 of X_0(49)
+[ok  ] negative control rejected: D16 pi is unramified above every cusp
+[ok  ] negative control rejected: E7 52367710906884085342 = 2*26183855453442042671 + 1
+[ok  ] negative control rejected: E8 C^inf(21) and J_1(21)(Q)_tors have the same order
+[ok  ] negative control rejected: F6 p=7: E_{8} = +E_1
+RESULT: PASS (286 checks, 68 negative controls)

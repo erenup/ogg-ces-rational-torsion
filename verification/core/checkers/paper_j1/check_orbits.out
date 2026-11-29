@@ -1,0 +1,132 @@
+PASS N=5: Galois move well defined on cusp classes
+PASS N=5: number of cusps = (1/2) sum_{d|N} phi(d) phi(N/d) = 4
+PASS N=5: classes <-> +-(x mod gcd(y,N), y mod N) (sec_j1pp.tex:42)
+   N=5 observed {(d, orbit size): number of orbits} = [((1, 2), 1), ((5, 1), 2)]
+PASS N=5: orbit structure matches sec_j1pp.tex:53-55
+PASS N=5: orbits with 1<d<N are indexed by x in (Z/d)^x/{+-1}
+PASS N=5: number of orbits = 1 + sum_{i=1}^{a-1} phi(p^i)/2 + phi(p^a)/2 = 1 + (N-1)/2 = 3
+PASS N=5: rational cusps are exactly the [x,0], and there are phi(N)/2 = 2 of them
+PASS N=5: number k of non-rational orbits = 1 + (p^(a-1)-1)/2 = 1 (sec_j1pp.tex:255)
+PASS N=5: every [x,0] lies above the cusp oo of X_0(N)
+PASS N=5: each G_Q-orbit of level d maps onto the phi(gcd(d,N/d)) cusps of level d of X_0(N) (Lig)
+PASS N=5: Galois move commutes with diamond operators and fixes oo
+PASS N=7: Galois move well defined on cusp classes
+PASS N=7: number of cusps = (1/2) sum_{d|N} phi(d) phi(N/d) = 6
+PASS N=7: classes <-> +-(x mod gcd(y,N), y mod N) (sec_j1pp.tex:42)
+   N=7 observed {(d, orbit size): number of orbits} = [((1, 3), 1), ((7, 1), 3)]
+PASS N=7: orbit structure matches sec_j1pp.tex:53-55
+PASS N=7: orbits with 1<d<N are indexed by x in (Z/d)^x/{+-1}
+PASS N=7: number of orbits = 1 + sum_{i=1}^{a-1} phi(p^i)/2 + phi(p^a)/2 = 1 + (N-1)/2 = 4
+PASS N=7: rational cusps are exactly the [x,0], and there are phi(N)/2 = 3 of them
+PASS N=7: number k of non-rational orbits = 1 + (p^(a-1)-1)/2 = 1 (sec_j1pp.tex:255)
+PASS N=7: every [x,0] lies above the cusp oo of X_0(N)
+PASS N=7: each G_Q-orbit of level d maps onto the phi(gcd(d,N/d)) cusps of level d of X_0(N) (Lig)
+PASS N=7: Galois move commutes with diamond operators and fixes oo
+PASS N=11: Galois move well defined on cusp classes
+PASS N=11: number of cusps = (1/2) sum_{d|N} phi(d) phi(N/d) = 10
+PASS N=11: classes <-> +-(x mod gcd(y,N), y mod N) (sec_j1pp.tex:42)
+   N=11 observed {(d, orbit size): number of orbits} = [((1, 5), 1), ((11, 1), 5)]
+PASS N=11: orbit structure matches sec_j1pp.tex:53-55
+PASS N=11: orbits with 1<d<N are indexed by x in (Z/d)^x/{+-1}
+PASS N=11: number of orbits = 1 + sum_{i=1}^{a-1} phi(p^i)/2 + phi(p^a)/2 = 1 + (N-1)/2 = 6
+PASS N=11: rational cusps are exactly the [x,0], and there are phi(N)/2 = 5 of them
+PASS N=11: number k of non-rational orbits = 1 + (p^(a-1)-1)/2 = 1 (sec_j1pp.tex:255)
+PASS N=11: every [x,0] lies above the cusp oo of X_0(N)
+PASS N=11: each G_Q-orbit of level d maps onto the phi(gcd(d,N/d)) cusps of level d of X_0(N) (Lig)
+PASS N=11: Galois move commutes with diamond operators and fixes oo
+PASS N=13: Galois move well defined on cusp classes
+PASS N=13: number of cusps = (1/2) sum_{d|N} phi(d) phi(N/d) = 12
+PASS N=13: classes <-> +-(x mod gcd(y,N), y mod N) (sec_j1pp.tex:42)
+   N=13 observed {(d, orbit size): number of orbits} = [((1, 6), 1), ((13, 1), 6)]
+PASS N=13: orbit structure matches sec_j1pp.tex:53-55
+PASS N=13: orbits with 1<d<N are indexed by x in (Z/d)^x/{+-1}
+PASS N=13: number of orbits = 1 + sum_{i=1}^{a-1} phi(p^i)/2 + phi(p^a)/2 = 1 + (N-1)/2 = 7
+PASS N=13: rational cusps are exactly the [x,0], and there are phi(N)/2 = 6 of them
+PASS N=13: number k of non-rational orbits = 1 + (p^(a-1)-1)/2 = 1 (sec_j1pp.tex:255)
+PASS N=13: every [x,0] lies above the cusp oo of X_0(N)
+PASS N=13: each G_Q-orbit of level d maps onto the phi(gcd(d,N/d)) cusps of level d of X_0(N) (Lig)
+PASS N=13: Galois move commutes with diamond operators and fixes oo
+PASS N=25: Galois move well defined on cusp classes
+PASS N=25: number of cusps = (1/2) sum_{d|N} phi(d) phi(N/d) = 28
+PASS N=25: classes <-> +-(x mod gcd(y,N), y mod N) (sec_j1pp.tex:42)
+   N=25 observed {(d, orbit size): number of orbits} = [((1, 10), 1), ((5, 4), 2), ((25, 1), 10)]
+PASS N=25: orbit structure matches sec_j1pp.tex:53-55
+PASS N=25: orbits with 1<d<N are indexed by x in (Z/d)^x/{+-1}
+PASS N=25: number of orbits = 1 + sum_{i=1}^{a-1} phi(p^i)/2 + phi(p^a)/2 = 1 + (N-1)/2 = 13
+PASS N=25: rational cusps are exactly the [x,0], and there are phi(N)/2 = 10 of them
+PASS N=25: number k of non-rational orbits = 1 + (p^(a-1)-1)/2 = 3 (sec_j1pp.tex:255)
+PASS N=25: every [x,0] lies above the cusp oo of X_0(N)
+PASS N=25: each G_Q-orbit of level d maps onto the phi(gcd(d,N/d)) cusps of level d of X_0(N) (Lig)
+PASS N=25: Galois move commutes with diamond operators and fixes oo
+PASS N=49: Galois move well defined on cusp classes
+PASS N=49: number of cusps = (1/2) sum_{d|N} phi(d) phi(N/d) = 60
+PASS N=49: classes <-> +-(x mod gcd(y,N), y mod N) (sec_j1pp.tex:42)
+   N=49 observed {(d, orbit size): number of orbits} = [((1, 21), 1), ((7, 6), 3), ((49, 1), 21)]
+PASS N=49: orbit structure matches sec_j1pp.tex:53-55
+PASS N=49: orbits with 1<d<N are indexed by x in (Z/d)^x/{+-1}
+PASS N=49: number of orbits = 1 + sum_{i=1}^{a-1} phi(p^i)/2 + phi(p^a)/2 = 1 + (N-1)/2 = 25
+PASS N=49: rational cusps are exactly the [x,0], and there are phi(N)/2 = 21 of them
+PASS N=49: number k of non-rational orbits = 1 + (p^(a-1)-1)/2 = 4 (sec_j1pp.tex:255)
+PASS N=49: every [x,0] lies above the cusp oo of X_0(N)
+PASS N=49: each G_Q-orbit of level d maps onto the phi(gcd(d,N/d)) cusps of level d of X_0(N) (Lig)
+PASS N=49: Galois move commutes with diamond operators and fixes oo
+PASS N=121: Galois move well defined on cusp classes
+PASS N=121: number of cusps = (1/2) sum_{d|N} phi(d) phi(N/d) = 160
+PASS N=121: classes <-> +-(x mod gcd(y,N), y mod N) (sec_j1pp.tex:42)
+   N=121 observed {(d, orbit size): number of orbits} = [((1, 55), 1), ((11, 10), 5), ((121, 1), 55)]
+PASS N=121: orbit structure matches sec_j1pp.tex:53-55
+PASS N=121: orbits with 1<d<N are indexed by x in (Z/d)^x/{+-1}
+PASS N=121: number of orbits = 1 + sum_{i=1}^{a-1} phi(p^i)/2 + phi(p^a)/2 = 1 + (N-1)/2 = 61
+PASS N=121: rational cusps are exactly the [x,0], and there are phi(N)/2 = 55 of them
+PASS N=121: number k of non-rational orbits = 1 + (p^(a-1)-1)/2 = 6 (sec_j1pp.tex:255)
+PASS N=121: every [x,0] lies above the cusp oo of X_0(N)
+PASS N=121: each G_Q-orbit of level d maps onto the phi(gcd(d,N/d)) cusps of level d of X_0(N) (Lig)
+PASS N=121: Galois move commutes with diamond operators and fixes oo
+PASS N=125: Galois move well defined on cusp classes
+PASS N=125: number of cusps = (1/2) sum_{d|N} phi(d) phi(N/d) = 180
+PASS N=125: classes <-> +-(x mod gcd(y,N), y mod N) (sec_j1pp.tex:42)
+   N=125 observed {(d, orbit size): number of orbits} = [((1, 50), 1), ((5, 20), 2), ((25, 4), 10), ((125, 1), 50)]
+PASS N=125: orbit structure matches sec_j1pp.tex:53-55
+PASS N=125: orbits with 1<d<N are indexed by x in (Z/d)^x/{+-1}
+PASS N=125: number of orbits = 1 + sum_{i=1}^{a-1} phi(p^i)/2 + phi(p^a)/2 = 1 + (N-1)/2 = 63
+PASS N=125: rational cusps are exactly the [x,0], and there are phi(N)/2 = 50 of them
+PASS N=125: number k of non-rational orbits = 1 + (p^(a-1)-1)/2 = 13 (sec_j1pp.tex:255)
+PASS N=125: every [x,0] lies above the cusp oo of X_0(N)
+PASS N=125: each G_Q-orbit of level d maps onto the phi(gcd(d,N/d)) cusps of level d of X_0(N) (Lig)
+PASS N=125: Galois move commutes with diamond operators and fixes oo
+PASS N=169: Galois move well defined on cusp classes
+PASS N=169: number of cusps = (1/2) sum_{d|N} phi(d) phi(N/d) = 228
+PASS N=169: classes <-> +-(x mod gcd(y,N), y mod N) (sec_j1pp.tex:42)
+   N=169 observed {(d, orbit size): number of orbits} = [((1, 78), 1), ((13, 12), 6), ((169, 1), 78)]
+PASS N=169: orbit structure matches sec_j1pp.tex:53-55
+PASS N=169: orbits with 1<d<N are indexed by x in (Z/d)^x/{+-1}
+PASS N=169: number of orbits = 1 + sum_{i=1}^{a-1} phi(p^i)/2 + phi(p^a)/2 = 1 + (N-1)/2 = 85
+PASS N=169: rational cusps are exactly the [x,0], and there are phi(N)/2 = 78 of them
+PASS N=169: number k of non-rational orbits = 1 + (p^(a-1)-1)/2 = 7 (sec_j1pp.tex:255)
+PASS N=169: every [x,0] lies above the cusp oo of X_0(N)
+PASS N=169: each G_Q-orbit of level d maps onto the phi(gcd(d,N/d)) cusps of level d of X_0(N) (Lig)
+PASS N=169: Galois move commutes with diamond operators and fixes oo
+PASS N=343: Galois move well defined on cusp classes
+PASS N=343: number of cusps = (1/2) sum_{d|N} phi(d) phi(N/d) = 546
+PASS N=343: classes <-> +-(x mod gcd(y,N), y mod N) (sec_j1pp.tex:42)
+   N=343 observed {(d, orbit size): number of orbits} = [((1, 147), 1), ((7, 42), 3), ((49, 6), 21), ((343, 1), 147)]
+PASS N=343: orbit structure matches sec_j1pp.tex:53-55
+PASS N=343: orbits with 1<d<N are indexed by x in (Z/d)^x/{+-1}
+PASS N=343: number of orbits = 1 + sum_{i=1}^{a-1} phi(p^i)/2 + phi(p^a)/2 = 1 + (N-1)/2 = 172
+PASS N=343: rational cusps are exactly the [x,0], and there are phi(N)/2 = 147 of them
+PASS N=343: number k of non-rational orbits = 1 + (p^(a-1)-1)/2 = 25 (sec_j1pp.tex:255)
+PASS N=343: every [x,0] lies above the cusp oo of X_0(N)
+PASS N=343: each G_Q-orbit of level d maps onto the phi(gcd(d,N/d)) cusps of level d of X_0(N) (Lig)
+PASS N=343: Galois move commutes with diamond operators and fixes oo
+-- negative controls (each must be detected) --
+PASS NC N=25: wrong orbit sizes phi(N/d)/2 are rejected
+PASS NC N=25: wrong total 1+(N+1)/2 is rejected
+PASS NC N=25: dropping the sign identification changes the cusp count
+PASS NC N=25: Galois action on the numerator (other model) makes [x,0] non-rational
+PASS NC N=25: Gamma_0(N) classes do not reproduce the Gamma_1(N) cusp count
+PASS NC N=49: wrong orbit sizes phi(N/d)/2 are rejected
+PASS NC N=49: wrong total 1+(N+1)/2 is rejected
+PASS NC N=49: dropping the sign identification changes the cusp count
+PASS NC N=49: Galois action on the numerator (other model) makes [x,0] non-rational
+PASS NC N=49: Gamma_0(N) classes do not reproduce the Gamma_1(N) cusp count
+RESULT: PASS (120 checks)

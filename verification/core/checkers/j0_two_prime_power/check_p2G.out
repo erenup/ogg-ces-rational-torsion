@@ -1,0 +1,32 @@
+K1  ok: numbers of homomorphisms to Z/2: SL_2(Z/8): 2; SL_2(Z/9): 1; SL_2(Z/5): 1; SL_2(Z/7): 1; Borel mod 3: 2; Borel mod 5: 2; Borel mod 7: 2; Borel mod 13: 2; Borel mod 25: 2; control Gamma_0(4) mod 8: 8
+K1  ok: SL_2(Z/4): commutator subgroup of index 4 not containing T^2 (a character with value i at T exists); control: index 2 for SL_2(Z/2)
+K2  ok: gamma_3 has character sgn (985 elements of SL_2(Z)); (eta/eta_r)^6 has sgn for r = 3 mod 4 and v_r has sgn^eps_r chi_r for r = 1 mod 4 (2870 elements of Gamma_0(r) in total); controls passed
+K2  ok: nu_6 (eta^6) is trivial on 315 elements of Gamma(4), control: value -1 at 144 elements of Gamma(2); v_r(8z) transforms by chi_r(d) at 152 elements of Gamma_0(64 r) (r = 5, 13, 17), value -1 at 76
+K3  ok: w_r (all odd r < 200), u_r (r = 1 mod 4), u_0: Ligozat's conditions and patterns; controls passed
+K4  ok: (r-1)/8 is not a multiple of n_r for the 556 primes r = 1 mod 8 below 20000; controls: (r-1)/4 is a multiple of n_r for all of them; with gcd(r-1, 24) in place of gcd(r-1, 12) the statement fails for all of them
+K5  ok: binom(1/2,k) 4^k = (-1)^(k-1) 2 C_(k-1) (k <= 60); sqrt(1 + 4W) integral (5 samples); control sqrt(1 + 2q); 1 - 2q has product exponents e_1 = 2, e_2 = 1
+K6  ok: patterns modulo 2 killed by U_r (r = 3, 5, 7, 11): 0 and [r^2 does not divide n]; depletion; control
+K7  ok: x^2 = -1 modulo r^a: two solutions x, -x for r = 1 mod 4, none for r = 3 mod 4 (24 levels); control: 4 solutions modulo 65
+     prime levels (K(N) versus the 2-part of Mazur's group; '=' equal, '>' larger): 11:= 17:= 19:= 23:= 29:= 31:= 37:= 41:= 43:= 47:= 53:= 59:= 61:= 67:= 71:= 73:= 97:= 113:= 193:= 257:=
+     N=    9 genus=  0 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=   25 genus=  0 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=   27 genus=  1 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=   49 genus=  1 C(N)[2^inf]=[1] K(N)=[1] CONFIRMED
+     N=   81 genus=  4 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=  121 genus=  6 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=  125 genus=  8 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=  169 genus=  8 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=  243 genus= 19 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=  289 genus= 17 C(N)[2^inf]=[2, 2] K(N)=[1, 2, 2] inconclusive
+     N=  343 genus= 26 C(N)[2^inf]=[1, 1] K(N)=[1, 1] CONFIRMED
+     N=  361 genus= 22 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=  529 genus= 35 C(N)[2^inf]=[1] K(N)=[1] CONFIRMED
+     N=  625 genus= 48 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=  729 genus= 64 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=  841 genus= 58 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N=  961 genus= 67 C(N)[2^inf]=[3] K(N)=[3] CONFIRMED
+     N= 1331 genus=111 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     N= 1369 genus= 98 C(N)[2^inf]=[] K(N)=[] CONFIRMED
+     sign of iota: K-(N) (defined with iota x = -x) has the same invariants as K(N) at 37 of the 37 levels of positive genus above; different at []
+K8  ok: odd prime powers r^a <= 1400, a >= 2: ord_2 #C(N) <= ord_2 #K(N) at all of them; equality (CONFIRMED) at 18 levels [9, 25, 27, 49, 81, 121, 125, 169, 243, 343, 361, 529, 625, 729, 841, 961, 1331, 1369]; strict inequality (inconclusive) at 1 levels [289]; controls passed
+RESULT: PASS

@@ -1,0 +1,6 @@
+T1 ok
+p=5: 3-adic invariant factors [1] -> homs [3, 3]
+p=7: 3-adic invariant factors [1] -> homs [3, 3]
+T2 ok
+T3, T4 ok
+RESULT: PASS

@@ -1,0 +1,83 @@
+validation: prime levels [7, 13, 19, 31, 37, 43, 61, 67, 73, 109, 163] (elliptic points of order 3 present) agree with Mazur's theorem
+negative controls passed (T_l - l at N = 19; planted inflation of ord_3 #C(N) at N = 19, 57, 219)
+N=   7 genus=  0  R-fixed symbols=0  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (0 primes)  CONFIRMED
+N=  13 genus=  0  R-fixed symbols=0  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (0 primes)  CONFIRMED
+N=  19 genus=  1  R-fixed symbols=2  exponents of C(N)[3^inf]=[1]  exponents of E+=[1]  of E-=[1] (6 primes)  CONFIRMED
+N=  21 genus=  1  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N=  31 genus=  2  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N=  37 genus=  2  R-fixed symbols=2  exponents of C(N)[3^inf]=[1]  exponents of E+=[1]  of E-=[1] (6 primes)  CONFIRMED
+N=  39 genus=  3  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N=  43 genus=  3  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N=  49 genus=  1  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N=  57 genus=  5  R-fixed symbols=2  exponents of C(N)[3^inf]=[1, 1]  exponents of E+=[1, 1]  of E-=[1, 1] (6 primes)  CONFIRMED
+N=  61 genus=  4  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N=  67 genus=  5  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N=  73 genus=  5  R-fixed symbols=2  exponents of C(N)[3^inf]=[1]  exponents of E+=[1]  of E-=[1] (6 primes)  CONFIRMED
+N=  79 genus=  6  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N=  91 genus=  7  R-fixed symbols=4  exponents of C(N)[3^inf]=[1]  exponents of E+=[1]  of E-=[1] (6 primes)  CONFIRMED
+N=  93 genus=  9  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N=  97 genus=  7  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 103 genus=  8  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 109 genus=  8  R-fixed symbols=2  exponents of C(N)[3^inf]=[2]  exponents of E+=[2]  of E-=[2] (6 primes)  CONFIRMED
+N= 111 genus= 11  R-fixed symbols=2  exponents of C(N)[3^inf]=[1, 1]  exponents of E+=[1, 1]  of E-=[1, 1] (6 primes)  CONFIRMED
+N= 127 genus= 10  R-fixed symbols=2  exponents of C(N)[3^inf]=[1]  exponents of E+=[1]  of E-=[1] (6 primes)  CONFIRMED
+N= 129 genus= 13  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 133 genus= 11  R-fixed symbols=4  exponents of C(N)[3^inf]=[1, 2]  exponents of E+=[1, 2]  of E-=[1, 2] (6 primes)  CONFIRMED
+N= 139 genus= 11  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 147 genus= 11  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 151 genus= 12  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 157 genus= 12  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 163 genus= 13  R-fixed symbols=2  exponents of C(N)[3^inf]=[3]  exponents of E+=[3]  of E-=[3] (6 primes)  CONFIRMED
+N= 169 genus=  8  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 181 genus= 14  R-fixed symbols=2  exponents of C(N)[3^inf]=[1]  exponents of E+=[1]  of E-=[1] (6 primes)  CONFIRMED
+N= 183 genus= 19  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 193 genus= 15  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 199 genus= 16  R-fixed symbols=2  exponents of C(N)[3^inf]=[1]  exponents of E+=[1]  of E-=[1] (6 primes)  CONFIRMED
+N= 201 genus= 21  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 211 genus= 17  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 217 genus= 19  R-fixed symbols=4  exponents of C(N)[3^inf]=[1]  exponents of E+=[1]  of E-=[1] (6 primes)  CONFIRMED
+N= 219 genus= 23  R-fixed symbols=2  exponents of C(N)[3^inf]=[1, 1]  exponents of E+=[1, 1]  of E-=[1, 1] (6 primes)  CONFIRMED
+N= 223 genus= 18  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 229 genus= 18  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 237 genus= 25  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 241 genus= 19  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 247 genus= 21  R-fixed symbols=4  exponents of C(N)[3^inf]=[1, 2]  exponents of E+=[1, 2]  of E-=[1, 2] (6 primes)  CONFIRMED
+N= 259 genus= 23  R-fixed symbols=4  exponents of C(N)[3^inf]=[1, 2]  exponents of E+=[1, 2]  of E-=[1, 2] (6 primes)  CONFIRMED
+N= 271 genus= 22  R-fixed symbols=2  exponents of C(N)[3^inf]=[2]  exponents of E+=[2]  of E-=[2] (6 primes)  CONFIRMED
+N= 273 genus= 33  R-fixed symbols=4  exponents of C(N)[3^inf]=[1, 1]  exponents of E+=[1, 1]  of E-=[1, 1] (6 primes)  CONFIRMED
+N= 277 genus= 22  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 283 genus= 23  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 291 genus= 31  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 301 genus= 27  R-fixed symbols=4  exponents of C(N)[3^inf]=[1]  exponents of E+=[1]  of E-=[1] (6 primes)  CONFIRMED
+N= 307 genus= 25  R-fixed symbols=2  exponents of C(N)[3^inf]=[1]  exponents of E+=[1]  of E-=[1] (6 primes)  CONFIRMED
+N= 309 genus= 33  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 313 genus= 25  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 327 genus= 35  R-fixed symbols=2  exponents of C(N)[3^inf]=[2, 2]  exponents of E+=[2, 2]  of E-=[2, 2] (6 primes)  CONFIRMED
+N= 331 genus= 27  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 381 genus= 41  R-fixed symbols=2  exponents of C(N)[3^inf]=[1, 1]  exponents of E+=[1, 1]  of E-=[1, 1] (6 primes)  CONFIRMED
+N= 399 genus= 49  R-fixed symbols=4  exponents of C(N)[3^inf]=[1, 1, 2, 2]  exponents of E+=[1, 1, 2, 2]  of E-=[1, 1, 2, 2] (6 primes)  CONFIRMED
+N= 417 genus= 45  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 453 genus= 49  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 471 genus= 51  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 489 genus= 53  R-fixed symbols=2  exponents of C(N)[3^inf]=[3, 3]  exponents of E+=[3, 3]  of E-=[3, 3] (6 primes)  CONFIRMED
+N= 507 genus= 47  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 543 genus= 59  R-fixed symbols=2  exponents of C(N)[3^inf]=[1, 1]  exponents of E+=[1, 1]  of E-=[1, 1] (6 primes)  CONFIRMED
+N= 579 genus= 63  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 597 genus= 65  R-fixed symbols=2  exponents of C(N)[3^inf]=[1, 1]  exponents of E+=[1, 1]  of E-=[1, 1] (6 primes)  CONFIRMED
+N= 633 genus= 69  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 651 genus= 81  R-fixed symbols=4  exponents of C(N)[3^inf]=[1, 1]  exponents of E+=[1, 1]  of E-=[1, 1] (6 primes)  CONFIRMED
+N= 669 genus= 73  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 687 genus= 75  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 723 genus= 79  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 741 genus= 89  R-fixed symbols=4  exponents of C(N)[3^inf]=[1, 1, 2, 2]  exponents of E+=[1, 1, 2, 2]  of E-=[1, 1, 2, 2] (6 primes)  CONFIRMED
+N= 777 genus= 97  R-fixed symbols=4  exponents of C(N)[3^inf]=[1, 1, 2, 2]  exponents of E+=[1, 1, 2, 2]  of E-=[1, 1, 2, 2] (6 primes)  CONFIRMED
+N= 813 genus= 89  R-fixed symbols=2  exponents of C(N)[3^inf]=[2, 2]  exponents of E+=[2, 2]  of E-=[2, 2] (6 primes)  CONFIRMED
+N= 831 genus= 91  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 849 genus= 93  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 903 genus=113  R-fixed symbols=4  exponents of C(N)[3^inf]=[1, 1]  exponents of E+=[1, 1]  of E-=[1, 1] (6 primes)  CONFIRMED
+N= 921 genus=101  R-fixed symbols=2  exponents of C(N)[3^inf]=[1, 1]  exponents of E+=[1, 1]  of E-=[1, 1] (6 primes)  CONFIRMED
+N= 939 genus=103  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+N= 993 genus=109  R-fixed symbols=2  exponents of C(N)[3^inf]=[]  exponents of E+=[]  of E-=[] (6 primes)  CONFIRMED
+summary: 78 levels; confirmed: [7, 13, 19, 21, 31, 37, 39, 43, 49, 57, 61, 67, 73, 79, 91, 93, 97, 103, 109, 111, 127, 129, 133, 139, 147, 151, 157, 163, 169, 181, 183, 193, 199, 201, 211, 217, 219, 223, 229, 237, 241, 247, 259, 271, 273, 277, 283, 291, 301, 307, 309, 313, 327, 331, 381, 399, 417, 453, 471, 489, 507, 543, 579, 597, 633, 651, 669, 687, 723, 741, 777, 813, 831, 849, 903, 921, 939, 993]; inconclusive: []
+plus and minus kernels differ at: []  (where they agree, the result does not depend on the sign convention for complex conjugation)
+RESULT: PASS

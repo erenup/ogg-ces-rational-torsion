@@ -1,0 +1,7 @@
+statements v1: 116 v2: 116
+CHANGED: sec_roots lemma lem:roots
+CHANGED: sec_roots corollary cor:patzero
+CHANGED: sec_hecke lemma lem:H
+CHANGED: sec_l3b lemma lem:charGp
+CHANGED: sec_l2a lemma lem:K2
+changed statements: 5

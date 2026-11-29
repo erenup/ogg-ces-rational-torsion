@@ -1,0 +1,7 @@
+PASS mutant of check_orbits.py exits 1: RESULT: FAIL (6 failures)
+PASS mutant of check_orbits.py exits 1: RESULT: FAIL (36 failures)
+PASS mutant of check_units.py exits 1: RESULT: FAIL (20 failures)
+PASS mutant of check_units.py exits 1: RESULT: FAIL (32 failures)
+PASS mutant of check_x1_49.py exits 1: RESULT: FAIL (1 failures)
+PASS mutant of check_x1_49.py exits 1: RESULT: FAIL (exception RuntimeError: injected)
+RESULT: PASS

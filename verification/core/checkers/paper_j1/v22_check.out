@@ -1,0 +1,97 @@
+[ok  ] N1 nu as printed has 81 digits
+[ok  ] S1 N=25: n=(N-1)/2=12, k=(p+1)/2=3, n-k=9
+[ok  ] L1 N=25: e_1 -> (1,1) has order 12N in Z/12 x Z/N, so [Z^n:Lambda_N] = 12N
+[ok  ] L2 N=25: every b_i lies in Lambda_N; c_g in [0,12N), c_g=1 mod 12, c_g=g^2 mod N
+[ok  ] L3 N=25: det(b_1,...,b_n) = 12N, so the b_i form a basis of Lambda_N
+[ok  ] O1 N=25: n+1 orbits: Z_0 of p(p-1)/2 cusps, Z_1..Z_{k-1} of p-1 cusps, p(p-1)/2 rational [x,0]
+[ok  ] O2 N=25: Z_x = cusps [x',y], gcd(y,N)=p, x'=+-x mod p; Z_0 = cusps with p not dividing y
+[ok  ] A1 N=25: (14.5) is constant on each orbit (all cusps and all class representatives), integral, and equal to the closed forms of (A.1)
+[ok  ] A2 N=25: row of b_1: N at Z_0, p(6x^2-6px+p^2) at Z_x, 6x^2-6Nx+N^2 at [x,0]
+[ok  ] A3 N=25: D_N is n x (n+1) and every row has degree 0
+[ok  ] C1 N=25: rank D_N = n and the first k columns have rank k  (check (1))
+[ok  ] G1 N=25: unimodular row operations give (H *; 0 R') with H nonsingular of size k
+[ok  ] G2 N=25: |det M| = |det H| |det R|
+[ok  ] T1 N=25: invariant factors of M_N = table
+[ok  ] T2 N=25: invariant factors of H_N = table
+[ok  ] T3 N=25: invariant factors of R_N = table
+[ok  ] G3 N=25: [Z^k : pr(P)] computed without the row reduction equals |det H_N|
+[ok  ] G4 N=25: another basis of Lambda_N gives the same invariant factors and |det|
+[ok  ] C4 N=25: pr(P) = Z^3
+[ok  ] C5 N=25: m=(1..1) in Lambda_N, exponent (1-N)/24, div(u_m) = ((N-1)/24)(Z_0 - Z_inf)
+[ok  ] Y1 N=25: p^(p-2) prod_{chi even, non-principal} B_{2,chi}/4 = |det R_N| [Yang2, Thm A]
+[ok  ] S1 N=49: n=(N-1)/2=24, k=(p+1)/2=4, n-k=20
+[ok  ] L1 N=49: e_1 -> (1,1) has order 12N in Z/12 x Z/N, so [Z^n:Lambda_N] = 12N
+[ok  ] L2 N=49: every b_i lies in Lambda_N; c_g in [0,12N), c_g=1 mod 12, c_g=g^2 mod N
+[ok  ] L3 N=49: det(b_1,...,b_n) = 12N, so the b_i form a basis of Lambda_N
+[ok  ] O1 N=49: n+1 orbits: Z_0 of p(p-1)/2 cusps, Z_1..Z_{k-1} of p-1 cusps, p(p-1)/2 rational [x,0]
+[ok  ] O2 N=49: Z_x = cusps [x',y], gcd(y,N)=p, x'=+-x mod p; Z_0 = cusps with p not dividing y
+[ok  ] A1 N=49: (14.5) is constant on each orbit (all cusps and all class representatives), integral, and equal to the closed forms of (A.1)
+[ok  ] A2 N=49: row of b_1: N at Z_0, p(6x^2-6px+p^2) at Z_x, 6x^2-6Nx+N^2 at [x,0]
+[ok  ] A3 N=49: D_N is n x (n+1) and every row has degree 0
+[ok  ] C1 N=49: rank D_N = n and the first k columns have rank k  (check (1))
+[ok  ] G1 N=49: unimodular row operations give (H *; 0 R') with H nonsingular of size k
+[ok  ] G2 N=49: |det M| = |det H| |det R|
+[ok  ] T1 N=49: invariant factors of M_N = table
+[ok  ] T2 N=49: invariant factors of H_N = table
+[ok  ] T3 N=49: invariant factors of R_N = table
+[ok  ] G3 N=49: [Z^k : pr(P)] computed without the row reduction equals |det H_N|
+[ok  ] G4 N=49: another basis of Lambda_N gives the same invariant factors and |det|
+[ok  ] C4 N=49: pr(P) = {v : v0+v1+v2+v3 = 0 mod 2}
+[ok  ] C5 N=49: m=(1..1) in Lambda_N, exponent (1-N)/24, div(u_m) = ((N-1)/24)(Z_0 - Z_inf)
+[ok  ] Y1 N=49: p^(p-2) prod_{chi even, non-principal} B_{2,chi}/4 = |det R_N| [Yang2, Thm A]
+[ok  ] S1 N=121: n=(N-1)/2=60, k=(p+1)/2=6, n-k=54
+[ok  ] L1 N=121: e_1 -> (1,1) has order 12N in Z/12 x Z/N, so [Z^n:Lambda_N] = 12N
+[ok  ] L2 N=121: every b_i lies in Lambda_N; c_g in [0,12N), c_g=1 mod 12, c_g=g^2 mod N
+[ok  ] L3 N=121: det(b_1,...,b_n) = 12N, so the b_i form a basis of Lambda_N
+[ok  ] O1 N=121: n+1 orbits: Z_0 of p(p-1)/2 cusps, Z_1..Z_{k-1} of p-1 cusps, p(p-1)/2 rational [x,0]
+[ok  ] O2 N=121: Z_x = cusps [x',y], gcd(y,N)=p, x'=+-x mod p; Z_0 = cusps with p not dividing y
+[ok  ] A1 N=121: (14.5) is constant on each orbit (all cusps and all class representatives), integral, and equal to the closed forms of (A.1)
+[ok  ] A2 N=121: row of b_1: N at Z_0, p(6x^2-6px+p^2) at Z_x, 6x^2-6Nx+N^2 at [x,0]
+[ok  ] A3 N=121: D_N is n x (n+1) and every row has degree 0
+[ok  ] C1 N=121: rank D_N = n and the first k columns have rank k  (check (1))
+[ok  ] G1 N=121: unimodular row operations give (H *; 0 R') with H nonsingular of size k
+[ok  ] G2 N=121: |det M| = |det H| |det R|
+[ok  ] T1 N=121: invariant factors of M_N = table
+[ok  ] T2 N=121: invariant factors of H_N = table
+[ok  ] T3 N=121: invariant factors of R_N = table
+[ok  ] G3 N=121: [Z^k : pr(P)] computed without the row reduction equals |det H_N|
+[ok  ] G4 N=121: another basis of Lambda_N gives the same invariant factors and |det|
+[ok  ] C4 N=121: pr(P) = {v : 20v0+16v1+6v2+11v3+21v4+v5 = 0 mod 25} (index 25, lambda_5 = 1)
+[ok  ] C4b N=121: Z_0 - Z_inf has coordinates e_0 (degree 55-55=0), order 5 in Z^6/pr(P)
+[ok  ] C4c N=121: for 1<=x<=5, Z_x - 10[1,0] (degree 0) generates Z^6/pr(P) = Z/25
+[ok  ] C5 N=121: m=(1..1) in Lambda_N, exponent (1-N)/24, div(u_m) = ((N-1)/24)(Z_0 - Z_inf)
+[ok  ] Y1 N=121: p^(p-2) prod_{chi even, non-principal} B_{2,chi}/4 = |det R_N| [Yang2, Thm A]
+[ok  ] D1 |det M_25| = |det R_25| = 227555 = 5*71*641, |det H_25| = 1
+[ok  ] D2 |det R_49| = 183286988174094298697 = 7^3*113*2437*1940454849859, |det H_49| = 2
+[ok  ] D3 |det R_121| = 11^5 nu, |det H_121| = 25
+[ok  ] D4 exact powers of 5: 5^1 in |det R_121|, 5^3 in |det M_121|
+[ok  ] D5 |det M_49| = 7 * 52367710906884085342 and C^rat(49)/C^inf(49) = Z/2
+[ok  ] P1 5, 71, 641, 7, 113, 2437 and 1940454849859 are prime (trial division)
+[ok  ] P3 table entries: 52367710906884085342 = 2*26183855453442042671; 7*26183855453442042671 = det R_49
+[ok  ] Q1 N=11: same method at prime level: |C^rat| = |det M| = 5, H trivial, Yang's formula agrees
+[ok  ] Q1 N=13: same method at prime level: |C^rat| = |det M| = 19, H trivial, Yang's formula agrees
+[ok  ] Q1 N=17: same method at prime level: |C^rat| = |det M| = 584, H trivial, Yang's formula agrees
+[ok  ] Q1 N=19: same method at prime level: |C^rat| = |det M| = 4383, H trivial, Yang's formula agrees
+[ok  ] Q1 N=23: same method at prime level: |C^rat| = |det M| = 408991, H trivial, Yang's formula agrees
+[ok  ] R1 121 > 100 (beyond [Yang2, Table 1])
+[ok  ] negative control rejected: Y1n N=25: the same with p^(p-1)
+[ok  ] negative control rejected: Y2n N=25: the same product including the principal character
+[ok  ] negative control rejected: X1n N=25: with c_g = g (not g^2) mod N all b_g lie in Lambda_N
+[ok  ] negative control rejected: X2n N=25: the orders at Z_x are given by the formula with d = N instead of d = p
+[ok  ] negative control rejected: X3n N=25: deleting the column of Z_0 instead of the last rational cusp gives |C^rat|
+[ok  ] negative control rejected: C4n N=49: pr(P) = {v : v0+v1 = 0 mod 2}
+[ok  ] negative control rejected: Y1n N=49: the same with p^(p-1)
+[ok  ] negative control rejected: Y2n N=49: the same product including the principal character
+[ok  ] negative control rejected: X1n N=49: with c_g = g (not g^2) mod N all b_g lie in Lambda_N
+[ok  ] negative control rejected: X2n N=49: the orders at Z_x are given by the formula with d = N instead of d = p
+[ok  ] negative control rejected: X3n N=49: deleting the column of Z_0 instead of the last rational cusp gives |C^rat|
+[ok  ] negative control rejected: C4n N=121: the same with 19 in place of 20
+[ok  ] negative control rejected: Y1n N=121: the same with p^(p-1)
+[ok  ] negative control rejected: Y2n N=121: the same product including the principal character
+[ok  ] negative control rejected: X1n N=121: with c_g = g (not g^2) mod N all b_g lie in Lambda_N
+[ok  ] negative control rejected: X2n N=121: the orders at Z_x are given by the formula with d = N instead of d = p
+[ok  ] negative control rejected: X3n N=121: deleting the column of Z_0 instead of the last rational cusp gives |C^rat|
+[ok  ] negative control rejected: D6 |det H_121| = 5
+[ok  ] negative control rejected: D7 nu+1 is the last invariant factor of R_121
+[ok  ] negative control rejected: P2 1940454849859 is composite
+RESULT: PASS (76 checks, 20 negative controls)

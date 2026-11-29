@@ -1,0 +1,9 @@
+P1 ok
+N=25: |Lam/K|=625 |Gamma'/K|=25 index 25
+N=49: |Lam/K|=2401 |Gamma'/K|=49 index 49
+P2 ok
+P3 ok
+C^rat(25) = [227555]
+C^rat(49) = [7, 52367710906884085342]
+P4 ok
+RESULT: PASS

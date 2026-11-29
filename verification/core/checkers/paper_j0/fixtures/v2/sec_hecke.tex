@@ -1,0 +1,230 @@
+\section{The Hecke relation}\label{sec:hecke}
+
+In this section $\G$ is $\G_0(N)$, $N\ge1$ arbitrary, or $\G_1(p)$ with $p\ge5$ a prime. The modifications for
+$\G_1(p^a)$, $a\ge2$, are given in Section~\ref{ss:ppcusps}.
+
+\subsection{Diamond operators and cusps}\label{ss:diamond}
+For $\G=\G_0(N)$ put $\langle d\rangle=1$ for all $d$. For $\G=\G_1(p)$ and $d\in(\Z/p)^\times$ choose
+$\sigma_d\in\SL_2(\Z)$ with $\sigma_d\equiv\mat{d^{-1}}{*}0d\bmod p$. It normalises $\G_1(p)$, its class modulo
+$\G_1(p)$ depends only on $\pm d$, and it normalises $H_1$ in $\GL_2(\Z/p)/\{\pm1\}$. So
+\[ \langle d\rangle f=f\circ\sigma_d\quad(f\in\cF_1(p)),\qquad \langle d\rangle_*\colon X_1(p)\to X_1(p)\ \
+\text{induced by } z\mapsto\sigma_dz, \]
+define an action of $\Delta=(\Z/p)^\times/\{\pm1\}$ on $\cF_1(p)$ over $\Q(j)$ and on $X_1(p)$ over $\Q$, with
+$\divv(\langle d\rangle f)=\langle d\rangle_*^{-1}\divv(f)$. In the moduli description,
+$\langle d\rangle_*(E,\varphi)=(E,\varphi\circ[d])$. The covering $\pi\colon X_1(p)\to X_0(p)$ is Galois with group
+$\Delta$, and for $f\in\cF_1(p)^\times$ the norm $\mathrm N f=\prod_{d\in\Delta}\langle d\rangle f$ lies in $\cF_0(p)$,
+with $\divv(\mathrm Nf)=\pi_*\divv(f)$.
+
+A cusp of $\G_1(p)$ is the class of a reduced fraction $x/y$. The classes are: $P_a$ $(a\in\Delta)$, the fractions
+with $p\mid y$ and $x\equiv\pm a$; and $Q_c$ $(c\in\Delta)$, the fractions with $y\equiv\pm c\bmod p$. So
+$\infty=P_1$ and $0=Q_1$; the $P_a$ have width $1$, the $Q_c$ width $p$, and
+\begin{equation}\label{eq:diamcusp}
+\langle d\rangle_*P_a=P_{a/d},\qquad\langle d\rangle_*Q_c=Q_{dc}.
+\end{equation}
+All $P_a=\langle a^{-1}\rangle_*(\infty)$ are $\Q$-rational points. The $Q_c$ form one $G_\Q$-orbit: for $f\in\cF_1(p)$
+and $\sigma\in G_\Q$ with $\eps(\sigma)\equiv d$, \eqref{eq:recip} gives
+$\sigma(f\circ S)=f\circ S'$ with $S'\equiv\alpha_d^{-1}S\alpha_d=\mat0{-d}{d^{-1}}0$, so $\sigma$ maps the expansion
+of $f$ at the cusp $0=S(\infty)$ to its expansion at $S'(\infty)=Q_{1/d}$. Hence the $G_\Q$-stable cuspidal divisors
+on $X_1(p)$ are the divisors
+\begin{equation}\label{eq:ratcusp}
+\textstyle\sum_{a\in\Delta}n_aP_a+n\,Z_0,\qquad Z_0=\sum_{c\in\Delta}Q_c .
+\end{equation}
+
+\subsection{Hecke correspondences}\label{ss:heckecorr}
+Let $r$ be a prime not dividing the level of $\G$. The double coset $\G\mat100r\G$ is the disjoint union of the
+cosets $\G\beta$, $\beta\in R_r$,
+\[ R_r=\bigl\{\mat1j0r:0\le j<r\bigr\}\cup\bigl\{\sigma_r\mat r001\bigr\} \]
+(with $\sigma_r=1$ for $\G_0(N)$; see \cite[\S3.3]{Shi}). $T_r$ is the correspondence $z\mapsto\sum_{\beta\in R_r}(\beta z)$ on $X_\G$; it is
+defined over $\Q$ and commutes with the $\langle d\rangle_*$. For $f\in\cF_\G^\times$ put
+\[ (T_rf)(z)=\prod_{\beta\in R_r}f(\beta z)=\prod_{j\bmod r}f\bigl(\tfrac{z+j}r\bigr)\cdot(\langle r\rangle f)(rz). \]
+It is $\G$-invariant because right multiplication by $\G$ permutes the cosets, and its $q$-expansion is rational
+because $\Gal(\Q(\zeta_r)/\Q)$ permutes the factors $f(\zeta_r^jq^{1/r})$; so $T_rf\in\cF_\G^\times$. Let
+\[ \Theta_r=\langle r\rangle_*^{-1}T_r-1-r\langle r\rangle_*^{-1} \]
+as an operator on divisors (for $\G_0(N)$: $\Theta_r=T_r-1-r$).
+
+\begin{lemma}\label{lem:hecke1}
+{\rm(a)} $\divv(T_rf)=\langle r\rangle_*^{-1}T_r(\divv f)$.
+
+{\rm(b)} $\Theta_r$ annihilates every $G_\Q$-stable cuspidal divisor.
+
+{\rm(c)} The function $\kappa_r(f)=T_rf/\bigl(f\cdot(\langle r\rangle f)^r\bigr)$ has divisor $\Theta_r(\divv f)$.
+
+{\rm(d)} If $f\in A_\ell(\G)$, then $T_rf$ and $\langle r\rangle f$ lie in $A_\ell(\G)$, and
+$\pat(T_rf)=U_r\pat(f)+B_r\pat(\langle r\rangle f)$.
+\end{lemma}
+\begin{proof}
+(a) Let $\alpha=\mat100r$, $\G'=\G\cap\alpha^{-1}\G\alpha$, and $\pi_1,\pi_2\colon\G'\backslash\HH^*\to X_\G$ the maps
+induced by $z\mapsto z$ and $z\mapsto\alpha z$. If the $\gamma_i$ represent $\G'\backslash\G$, the
+$\alpha\gamma_i$ represent the cosets $\G\beta$; so $T_r=\pi_{2*}\pi_1^*$ on divisors (also at the cusps), and
+$T_rf$ is the norm along $\pi_1$ of $\pi_2^*f$. Hence $\divv(T_rf)=\pi_{1*}\pi_2^*\divv(f)$, the image of
+$\divv(f)$ under the transposed correspondence, which belongs to the double coset
+$\G\alpha^{-1}\G=\G\mat r001\G$. As $\sigma_r\mat r001\in\G\alpha\G$ (it is the last element of $R_r$) and
+$\sigma_r$ normalises $\G$,
+$\G\mat r001\G=\sigma_r^{-1}\G\alpha\G$ is the union of the cosets $\G\sigma_r^{-1}\beta$, $\beta\in R_r$; so the
+transposed correspondence is $x\mapsto\sum_\beta(\sigma_r^{-1}\beta x)=\langle r\rangle_*^{-1}T_r(x)$.
+
+(b) For $\G_0(N)$: the cusp represented by a reduced fraction $a/c$ has level $\gcd(c,N)$, and $T_r$ sends it to
+the sum of the cusps $ra/c$ and $(a+jc)/(rc)$, whose reduced denominators are $c/\gcd(c,r)$, $rc$ or $c$; as
+$r\nmid N$ these have the same level. The set of cusps of level $d$ is one $G_\Q$-orbit (Lig), and $T_r$ commutes
+with $G_\Q$, preserves effectivity and multiplies degrees by $r+1$; hence $T_r$ multiplies the orbit sum by
+$r+1$. For $\G_1(p)$: $T_r$ commutes with the $\langle d\rangle_*$, so by \eqref{eq:diamcusp} it suffices to treat
+$\infty$ and $0$. For $\infty$: $\beta(\infty)=\infty$ for the $r$ elements $\beta=\mat1j0r$, and
+$\sigma_r\mat r001(\infty)=\langle r\rangle_*\infty$. For $0$: the points $j/r$ are the cusp $Q_1$ for $j=0$ and the
+cusp $Q_r=\langle r\rangle_*Q_1$ for $j=1,\dots,r-1$, and $\sigma_r(0)$ has denominator $\pm r$ modulo $p$. So
+\[ T_rP_a=rP_a+\langle r\rangle_*P_a,\qquad T_rQ_c=Q_c+r\langle r\rangle_*Q_c , \]
+and $\Theta_r=\langle r\rangle_*^{-1}(T_r-\langle r\rangle_*-r)$ kills the $P_a$ and $Z_0$; conclude by
+\eqref{eq:ratcusp}.
+
+(c) follows from (a) and $\divv(\langle r\rangle f)=\langle r\rangle_*^{-1}\divv(f)$. (d) The orders of $T_rf$ and
+$\langle r\rangle f$ on $\HH$ are sums of orders of $f$, and the pattern is given by Lemma~\ref{lem:formal}.
+\end{proof}
+
+\subsection{The Eichler--Shimura relation}\label{ss:ES}
+\textbf{(ES)} \cite[\S7.4]{Shi}, \cite[\S8.7]{DS}, \cite{DR}, \cite{KM}. Let $r$ be a prime not dividing the level.
+$X_\G$ has a smooth proper model over $\Z_{(r)}$ with geometrically connected fibres, on which the cusp $\infty$ is a
+section along which the formal completion is $\mathrm{Spf}\,\Z_{(r)}[[q]]$, compatibly with $q$-expansions. $J_\G$
+extends to an abelian scheme, on which $T_r$ and the $\langle d\rangle_*$ act, and on its special fibre
+\[ T_r=\langle r\rangle_*\Frob+\Ver,\qquad\Ver\circ\Frob=r . \]
+Consequently $T_r$ acts on $J_\G(\F_r)$ as $\langle r\rangle_*+r$. Reduction modulo $r$ is injective on torsion of
+$J_\G(\Q)$ of order prime to $r$, and on all torsion if $r$ is odd.
+
+For $\G_1(p)$ the smooth model is the moduli scheme of pairs $(E,\varphi\colon\mu_p\to E)$ over $\Z[1/p]$, in the
+model fixed in Section~\ref{ss:curves}, and the place of the diamond operator in the relation is seen on moduli
+(compare \cite[(1.2.7)]{Oh1}): $T_r(E,\varphi)=\sum_C(E/C,\varphi\bmod C)$, the sum over the subgroups $C$ of order
+$r$. In characteristic $r$ let $E$ be ordinary, $\mathrm{Fr}\colon E\to E^{(r)}$ the Frobenius isogeny and
+$\mathrm V\colon E\to E^{(1/r)}$ the isogeny dual to the Frobenius of $E^{(1/r)}$. For $C=\ker(\mathrm{Fr})$ the
+quotient is $(E^{(r)},\mathrm{Fr}\circ\varphi)$, and $\mathrm{Fr}\circ\varphi=\varphi^{(r)}\circ[r]$ because
+Frobenius is the $r$-th power map on $\mu_p$; so this term is $\langle r\rangle_*\Frob(E,\varphi)$. Over an
+algebraically closed field of characteristic $r$ the only other subgroup scheme of order $r$ of $E$ is the
+\'etale subgroup $\ker(\mathrm V)$, and it is counted $r$ times in $T_r$. Its quotient is
+$(E^{(1/r)},\mathrm V\circ\varphi)$, which is the point mapped to
+$(E,[r]\circ\varphi\circ[r]^{-1})=(E,\varphi)$ by $\Frob$; so this term, with its multiplicity $r$, is
+$\Ver(E,\varphi)$. This is consistent with the identity $T_rP_a=rP_a+\langle r\rangle_*P_a$ of
+Lemma~\ref{lem:hecke1}.
+
+\begin{lemma}[Hecke relation]\label{lem:H}
+Let $f\in A'_\ell(\G)$ and let $r$ be a prime not dividing the level of $\G$ $($so the level is odd if $r=2$; for
+odd $r$ the level of $\G_0(N)$ may be even$)$. Then
+\[ \pat(f)_{nr}=\pat(\langle r\rangle f)_n\qquad\text{for all }n\ge1. \]
+For $\G=\G_0(N)$: $\pat(f)_{nr}=\pat(f)_n$, so $\pat(f)_n$ depends only on the largest divisor of $n$ all of whose
+prime factors divide $N$. For $\G=\G_1(p)$: there is a function $c_f\colon\Delta\to\F_\ell$,
+$c_f(d)=\pat(\langle d\rangle f)_1$, with $\pat(f)_n=c_f(n\bmod p)$ for all $n$ prime to $p$.
+\end{lemma}
+\begin{proof}[Proof for $(\ell,r)\ne(2,2)$]
+(1) Write $\divv(f)=\ell D+E$ with $D$ a divisor on $Y_\G$ and $E$ cuspidal, both $G_\Q$-stable, and
+$D_0=D-\deg(D)(\infty)$. Then $\ell[D_0]=-[E+\ell\deg(D)(\infty)]$ is a cuspidal class, so $P=[D_0]$ is a torsion
+point of $J_\G(\Q)$ by (MD). Replacing $f$ by $f^{m'}$, $m'$ the prime-to-$\ell$ part of the order of $P$,
+multiplies both patterns by the unit $m'$; so we may assume that $P$ has $\ell$-power order.
+
+(2) By (ES) the point $(T_r-\langle r\rangle_*-r)P\in J_\G(\Q)$ has $\ell$-power order and reduces to $0$ modulo
+$r$. If $r\ne\ell$ its order is prime to $r$; if $r=\ell$, then $r$ is odd. So it is $0$, and $\Theta_rP=0$.
+
+(3) By Lemma~\ref{lem:hecke1}(b), $\Theta_r(\infty)=0$ and $\Theta_rE=0$. So $\Theta_r(D)=\Theta_r(D_0)$ is a
+principal divisor defined over $\Q$, equal to $\divv(g_r)$ with $g_r\in\cF_\G^\times$ by (K), and by
+Lemma~\ref{lem:hecke1}(c)
+\[ T_rf=c\cdot f\cdot(\langle r\rangle f)^r\cdot g_r^\ell,\qquad c\in\Q^\times. \]
+
+(4) Let $e=\pat(f)$, $e'=\pat(\langle r\rangle f)$. By Lemma~\ref{lem:hecke1}(d),
+\[ r\,e_{nr}+[r\nmid n]\,e_n+e'_{n/r}=e_n+r\,e'_n\quad\text{in }\F_\ell\ \text{for all }n\ge1 \]
+($e'_{n/r}=0$ if $r\nmid n$). If $r\ne\ell$: for $r\nmid n$ this gives $e_{nr}=e'_n$; for $n=rn'$, induction on
+$\ord_r(n)$ gives $e_n=e'_{n'}$ and then $re_{nr}=re'_n$. If $r=\ell$: for $r\mid n$ the relation reads
+$e'_{n/r}=e_n$. The consequences follow by induction on the number of prime factors, since
+$\langle r\rangle f\in A'_\ell(\G)$.
+\end{proof}
+
+\subsection{The case \texorpdfstring{$\ell=r=2$}{l = r = 2}}\label{ss:H2}
+Let the level be odd, $X$ the smooth proper model of $X_\G$ over $\Z_2$ and $J=\Pic^0_{X/\Z_2}$. We use two
+standard facts.
+\begin{itemize}
+\item[(FG)] If $Q\in J(\Q_2)$ is a torsion point reducing to $0$ in $J(\F_2)$, then $2Q=0$ (the kernel of
+reduction is the group of points of a formal group over $\Z_2$, whose torsion is killed by $2$:
+\cite[IV.3.2(b), IV.6.1]{Sil} in the one-dimensional case, \cite[Appendix]{Katz} in general). If moreover
+$Q\ne0$, let $G$ be the scheme-theoretic closure in $J[2]$ of the subgroup $\{0,Q\}$ of the generic fibre of
+$J[2]$. The group scheme $J[2]$ is finite and flat over $\Z_2$, and $G$ is a closed subgroup scheme of $J[2]$,
+finite and flat of order $2$ over $\Z_2$ (\cite[\S2.1]{Ray}: the closure of a closed subscheme of the generic
+fibre is flat over $\Z_2$, and the closure of a product is the product of the closures, so the group law of
+$J[2]$ preserves $G$). $G$ is not \'etale over $\Z_2$: otherwise its two sections $0$ and $Q$ would be disjoint,
+but they have the same reduction. By \cite{OT} the group schemes of order $2$ over $\Z_2$ are, up to
+isomorphism, $\Z/2$ and $\mu_2$ (they are the $G_{a,b}$ with $ab=2$, up to units). So $G$ is isomorphic to
+$\mu_2$.
+\item[(DU)] If $G\subseteq J$ is a closed subgroup scheme isomorphic to $\mu_2$, generated by $Q=[D']$ with
+$2D'=\divv(\kappa)$, $\kappa\in\Q_2(X)^\times$, then for a suitable $c_0\in\Q_2^\times$ the normalisation of $X$
+in $\Q_2(X)(\sqrt{c_0\kappa})$ is finite \'etale over $X$. This follows from three standard facts.
+
+(i) \emph{Duality of isogenies.} The quotient $\phi\colon J\to J'=J/G$ is an isogeny of abelian schemes over
+$\Z_2$ with kernel $G$, and the dual isogeny $\hat\phi\colon\hat J'\to\hat J$ has kernel the Cartier dual of $G$
+(\cite[Corollary 1.3]{Oda}, for abelian schemes over any base; over an algebraically closed field also
+\cite[\S15, Theorem 1]{Mum}). The Cartier dual of $\mu_2$ is the constant group $\Z/2$. So $\hat\phi$ is finite
+\'etale of degree $2$. (It suffices to know this on the geometric special fibre: a finite flat group scheme over
+$\Z_2$ whose geometric special fibre is \'etale is \'etale.)
+
+(ii) Let $\lambda\colon J\to\hat J$ be the canonical principal polarisation and $\alpha\colon X\to J$ the map
+$x\mapsto[(x)-(\infty)]$ ($\infty$ is a section of $X$ over $\Z_2$). The pull-back of $\hat\phi$ along
+$\lambda\circ\alpha$ is a finite \'etale cover $Y\to X$ of degree $2$.
+
+(iii) \emph{The generic fibre of $Y$.} Over $\Q_2$, $\hat\phi$ is the quotient of $\hat J'$ by the constant group
+$\Z/2$. The line bundle of order $2$ on $\hat J$ that becomes trivial on $\hat J'$ is the non-zero element of the
+kernel of $\hat\phi^*$ on $\Pic^0(\hat J)=J$; this kernel is the kernel of the dual of $\hat\phi$, which is
+$\phi$; so the line bundle is the point $Q$. The map $\lambda^*\colon\Pic^0(\hat J)=J\to\Pic^0(J)=\hat J$ is
+$\lambda$ (a polarisation is symmetric), and $\alpha^*\colon\Pic^0(J)=\hat J\to\Pic^0(X)=J$ is $-\lambda^{-1}$
+\cite[Lemma 6.9]{Mil}. Hence the line bundle of order $2$ on $X_{\Q_2}$ that becomes trivial on $Y_{\Q_2}$ is
+$(\lambda\circ\alpha)^*Q=-Q=Q$, the class of $D'$. The \'etale double cover of $X_{\Q_2}$ with function field
+$\Q_2(X)(\sqrt\kappa)$ has the same line bundle, and two \'etale double covers of $X_{\Q_2}$ with the same line
+bundle of order $2$ differ by a twist by an element of $\Q_2^\times/\Q_2^{\times2}$ (Kummer sequence on
+$X_{\Q_2}$; $H^0(X_{\Q_2},\mathbf G_m)=\Q_2^\times$ because $X_{\Q_2}$ is proper and geometrically integral). So
+the function field of $Y$ is $\Q_2(X)(\sqrt{c_0\kappa})$ for some $c_0\in\Q_2^\times$. Finally $Y$ is \'etale over
+the regular scheme $X$, hence normal; it is integral, because it is flat over $X$ and its generic fibre is the
+spectrum of a field; and it is finite over $X$. So $Y$ is the normalisation of $X$ in this field.
+\end{itemize}
+
+\begin{lemma}\label{lem:L1}
+Let $\cO$ be a discrete valuation ring with uniformiser $2$ and fraction field $K$ of characteristic $0$, and
+$u\in\cO^\times$. If the integral closure of $\cO$ in $K(\sqrt u)$ is \'etale over $\cO$, then $u=s^2(1+4w)$ with
+$s\in\cO^\times$, $w\in\cO$.
+\end{lemma}
+\begin{proof}
+If $u$ is a square in $K$ it is the square of a unit. Otherwise the integral closure $\cO'$ is finite \'etale of
+rank $2$ over $\cO$; so $\cO'=\cO[t]/(t^2+\alpha t+\beta)$ with separable reduction (an \'etale algebra of rank $2$
+over a field is generated by one element; the residue field of $\cO$ need not be perfect), which in
+characteristic $2$ means that $\alpha$ is a unit. Replacing $t$ by $t/\alpha$ (and $\beta$ by $\beta/\alpha^2$) we
+may assume $\alpha=1$, and then $K(\sqrt u)=K(t)=K(\sqrt{1-4\beta})$. So $u=s^2(1-4\beta)$ with $s\in K^\times$,
+and $s$ is a unit because $u$ and $1-4\beta$ are.
+\end{proof}
+
+\begin{lemma}\label{lem:L2}
+Let $\xi\in\Frac(\Z_2[[q]])^\times$ with decomposition $\xi=c\,q^b(\pi_1/\pi_2)^2V$ $(\pi_i$ distinguished$)$, and
+suppose $\xi=1+4w$ with $w$ in the localisation $\cO_q$ of $\Z_2[[q]]$ at the prime ideal $(2)$. Then $V$ is a
+square in $1+q\Z_2[[q]]$.
+\end{lemma}
+\begin{proof}
+$q$ is a unit of $\cO_q$. Write $\pi_i=q^{d_i}\omega_i$; then $\omega_i\in1+2\cO_q$ (the lower coefficients of a
+distinguished polynomial are even) and $\omega_i^2\in1+4\cO_q$.
+Hence $c\,q^{b'}V=\xi(\omega_2/\omega_1)^2\in1+4\cO_q$, $b'=b+2d_1-2d_2$. The valuation of $\cO_q$ restricted to
+$\Z_2((q))$ is the minimum of the valuations of the coefficients; so $c\,q^{b'}V-1$ has all coefficients divisible
+by $4$, which forces $b'=0$, $c\equiv1\bmod4$ and $V\in1+4q\Z_2[[q]]$. Finally
+$(1+4W)^{1/2}=\sum_k\binom{1/2}k4^kW^k$ has integral coefficients ($\binom{1/2}k4^k=(-1)^{k-1}2C_{k-1}$ with the
+Catalan numbers $C_i$) and converges for $W\in q\Z_2[[q]]$.
+\end{proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:H} for $\ell=r=2$]
+Step (1) above and the divisor computation of Step (3) are unchanged: $\divv(f)=2D+E$, $P=[D_0]$ of $2$-power
+order, and
+$\kappa=\kappa_2(f)$ has divisor $\Theta_2(\divv f)=2D'$, $D'=\Theta_2(D)$, with $[D']=\Theta_2P=:Q$ a torsion point
+of $J_\G(\Q)$ that reduces to $0$ in $J(\F_2)$ by (ES).
+
+Claim: $\up_2(\kappa)$ is a square. If $Q=0$, then $D'=\divv(h)$, $\kappa=c\,h^2$. Let $Q\ne0$. By (FG) and (DU)
+there is $c_0\in\Q_2^\times$ such that $\Q_2(X)(\sqrt{c_0\kappa})$ is the function field of a finite \'etale double
+cover $Y$ of $X$. Let $\cO$ be the local ring of $X$ at the generic point $\eta$ of the special fibre, a discrete
+valuation ring with uniformiser $2$ (the special fibre is smooth and geometrically connected, hence integral).
+The integral closure of $\cO$ in $\Q_2(X)(\sqrt{c_0\kappa})$ is the semilocal ring of $Y$ at the points above
+$\eta$ ($Y$ is normal and finite over $X$); so it is finite \'etale over $\cO$. The valuation of $c_0\kappa$ is
+even (otherwise the extension would be ramified); after dividing by a power of $4$,
+$\kappa_1=4^{-i}c_0\kappa\in\cO^\times$, and by Lemma~\ref{lem:L1}, $\kappa_1=s^2(1+4w)$. The $q$-expansion gives a
+local homomorphism $\cO\to\cO_q$. Put $\xi=\kappa_1/s^2=1+4w$. The distinguished polynomials in the decompositions
+of $\kappa$ (which lies in $A_2(\G)$; Lemma~\ref{lem:disc}(c)) and of $s^2$ are squares; so
+$\xi=c\,q^b(\pi_1/\pi_2)^2V_\xi$, and $V_\xi$ is a square by Lemma~\ref{lem:L2}. Hence
+$\up_2(\kappa)=\up_2(s)^2V_\xi$ is a square.
+
+So $\pat(\kappa)=0$, that is $U_2e+B_2e'=e+2e'=e$ with $e=\pat(f)$, $e'=\pat(\langle2\rangle f)$. As
+$(U_2e)_n=[2\nmid n]e_n$ in $\F_2$, this reads $e'_{n/2}=e_n$ for all even $n$.
+\end{proof}

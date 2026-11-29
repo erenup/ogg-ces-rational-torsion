@@ -1,0 +1,485 @@
+\section{\texorpdfstring{$J_0(N)$ at $\ell=2$: levels divisible by $4$, and all levels}{J0(N) at l = 2: levels divisible by 4, and all levels}}\label{sec:l2d}
+
+\begin{theorem}\label{thm:l2four}
+For every $N$ divisible by $4$:
+\[ A(N)=A'(N)=\Q^\times\,U(N)\,\cF_0(N)^{\times2}. \]
+\end{theorem}
+
+\begin{corollary}[The $2$-primary part for all $N$]\label{cor:l2all}
+For every $N\ge1$ and every $k\ge1$, a function in $\cF_0(N)^\times$ whose divisor on $Y_0(N)$ is divisible by
+$2^k$ lies in $\Q^\times U(N)\cF_0(N)^{\times2^k}$. Hence
+\[ J_0(N)(\Q)_{\tors}[2^\infty]=C_N(\Q)[2^\infty]=C(N)[2^\infty], \]
+and $C(N)$ is $2$-saturated in $J_0(N)(\Q)$.
+\end{corollary}
+
+With Theorems~\ref{thm:l5} and~\ref{thm:l3} this gives $J_0(N)(\Q)_{\tors}=C_N(\Q)=C(N)$ for every $N\ge1$
+(Theorem~A; see Section~\ref{sec:final}).
+
+The proof of Theorem~\ref{thm:l2four} uses Sections~\ref{sec:l2b} and~\ref{sec:l2c} in full: the statements
+$S(N')$ for odd $N'$ (Proposition~\ref{prop:ind2}) and for $N'\equiv2\bmod4$ (Proposition~\ref{prop:ind2M}) are
+the bases of the induction, and Lemma~\ref{lem:rateig2M} is used in Lemma~\ref{lem:idx2}. Through these it uses
+(CDT) (Lemma~\ref{lem:roots}), the Hecke relation at odd primes, and the Hecke relation at the prime $2$ at odd
+levels only. It does not use (Maz). New in this section are the $2$-primary characters of $\G_0(2^a)$
+(Lemma~\ref{lem:char2a}); the descent along $z\mapsto2z$ of index $2$ for functions that are depleted at an odd
+prime (Lemma~\ref{lem:idx2}); the observation that this is the only case in which the descent of index $2$ is
+needed (Proposition~\ref{prop:ind4}); and the exclusion of constant patterns (Lemma~\ref{lem:noconst}).
+
+\subsection{Conventions and what carries over}\label{ss:carry4}
+The notation $\mathcal E(N)$, $\mathcal E_3(N)$, $A^{\tw}(N)$, $\pat$ is that of Section~\ref{sec:l2b}; the
+definitions make sense for every $N$.
+
+(1) \emph{Galois compatibility} is used in the form \eqref{eq:GC}, with $d=\eps(\sigma)\in\hat\Z^\times$; it does
+not depend on the modulus $m$. Components of Galois-compatible characters are Galois-compatible, and $\psi_2$ is
+Galois-compatible (Lemma~\ref{lem:psi2}). For a function $f$ such that $\mathbf q(f)/f$ is a constant for all
+$\mathbf q$ in a subgroup of $\SL_2(\Z/m)/\{\pm1\}$ we write $\chi_f(\mathbf q)=\mathbf q(f)/f$ (left action, as in
+Section~\ref{ss:fields}(b)); so $\chi_f(\mathbf q)=\theta(\gamma)^{-1}$ if $f\circ\gamma=\theta(\gamma)f$ and $\gamma$
+lifts $\mathbf q$. A character satisfies \eqref{eq:GC} if and only if its inverse does, so \eqref{eq:GC} can be
+tested on $\chi_f$.
+
+(2) The following hold for every level, with the same proofs: (BD), Lemma~\ref{lem:Z}; Lemma~\ref{lem:C} for every
+divisor $M_1$ of $m_0$, $4\mid m_0$ (Section~\ref{ss:carry2M}(2)); the definition of $A^{\tw}(N)$ and of $\pat$;
+Lemma~\ref{lem:opstw} (odd primes $r$); Lemma~\ref{lem:roots} for $r=1$ and for every prime $r$, including $r=2$,
+at every level (Remarks~\ref{rem:roots}(3)--(5)); Corollary~\ref{cor:patzero}; Lemma~\ref{lem:GC};
+Lemma~\ref{lem:epsl} (the functions $\epsilon_s=(\eta(z)/\eta(sz))^3$, $s$ an odd prime, with character
+$\psi_2^{(1-s)/2}\chi_s$); Lemma~\ref{lem:etapat} (eta patterns).
+
+(3) \emph{Hecke relation at odd primes} (Lemma~\ref{lem:H}; Section~\ref{ss:carry2M}(6)): if $F\in A'(N)$ and $s$
+is an odd prime not dividing $N$, then $\pat(F)_{ns}=\pat(F)_n$ for all $n$. The same holds for
+$g=Fv\in A^{\tw}(N)$ with $F\in A'(N)$, because $\pat(v)_n$ depends only on $\gcd(n,N)$.
+
+(4) \emph{Elliptic points.} If $4\mid N$, $\G_0(N)$ has no elliptic element of order $4$
+\cite[Proposition 1.43]{Shi}; so $A(N)=A'(N)$.
+
+\smallskip
+Notation: $\zeta_8=e^{2\pi i/8}$; $\chi_{-4}$ and $\chi_8$ are the Dirichlet characters modulo $4$ and $8$ with
+$\chi_{-4}(d)=(-1)^{(d-1)/2}$ and $\chi_8(d)=1$ for $d\equiv\pm1$, $=-1$ for $d\equiv\pm3\bmod8$.
+
+\subsection{Characters of \texorpdfstring{$\G_0(2^a)$, $a\ge2$}{Gamma0(2\textasciicircum a), a >= 2}}
+Fix $a\ge2$. For $f\ge a+3$ let $G$ be the image of $\G_0(2^a)$ in $\SL_2(\Z/2^f)$. Let $\Lambda^{(y)}=\mat10y1$,
+$\Lambda_a=\Lambda^{(2^a)}$, $T^x=\mat1x01$, and for an odd integer $t$ (or a unit $t$ modulo $2^f$) let $D_t$ be an
+element of $\G_0(2^a)$ congruent to $\mat t00{t^{-1}}$ modulo $2^f$. Let $W$ be the map $z\mapsto-1/(2^az)$ of
+$\HH$.
+
+\begin{lemma}\label{lem:char2a}
+Let $\chi$ be a $2$-primary character of $\G_0(2^a)$.
+\begin{enumerate}
+\item[(a)] $\chi$ factors through $G$ for all sufficiently large $f$; we fix such an $f\ge a+3$. Every element of
+$G$ is uniquely $\Lambda^{(y)}D_tT^x$ with $x\in\Z/2^f$,
+$t\in(\Z/2^f)^\times$, $y\in2^a\Z/2^f$. $\chi(T)^8=\chi(\Lambda_a)^8=1$. If $a\ge3$, $\chi(D_t)=1$ for
+$t\equiv1\bmod2^a$. If $a=2$, $\chi(D_t)=1$ for $t\equiv1\bmod4$ whenever $\chi(T)=\chi(\Lambda_2)=1$.
+\item[(b)] For $v=\prod_{i=0}^a\eta(2^iz)^{3c_i}\in\mathcal E_3(2^a)$ $(\sum c_i=0)$, the character $\theta_v$
+$(v\circ\gamma=\theta_v(\gamma)v)$ is a $2$-primary congruence character, and
+\[ \theta_v(T)=\zeta_8^{\,\sum_i2^ic_i},\qquad\theta_v(\Lambda_a)=\zeta_8^{-\sum_i2^{a-i}c_i}. \]
+The map $\mathcal E_3(2^a)\to\mu_8\times\mu_8$, $v\mapsto(\theta_v(T),\theta_v(\Lambda_a))$, is surjective.
+\item[(c)] There are $v\in\mathcal E_3(2^a)$ and a character $\varphi$ of $(\Z/2^a)^\times$ with
+$\chi(\gamma)=\varphi(d)\theta_v(\gamma)$ for all $\gamma=\mat{a'}bcd\in\G_0(2^a)$.
+\item[(d)] Let $v_8=\bigl(\eta(z)^2\eta(2z)/(\eta(4z)\eta(8z)^2)\bigr)^3\in\mathcal E_3(8)$. Its character on
+$\G_0(8)$ is $\gamma\mapsto\chi_8(d)$.
+\item[(e)] $\chi$ is Galois-compatible and trivial on $-1$ if and only if $\chi=\theta_v$ for some
+$v\in\mathcal E_3(2^a)$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) $\chi$ is trivial on some $\G(m)$; the image of $\G_0(2^a)$ in $\SL_2(\Z/m)$ is the product of its components
+at the primes dividing $m$, the components at odd primes $s$ are the groups $\SL_2(\Z/s^e)$, and these have no
+non-trivial homomorphism to a $2$-group (proof of Lemma~\ref{lem:C}, (1)(i)). So $\chi$ factors through the
+component at $2$. For $\mat{\alpha}{\beta}{\gamma}{\delta}\in G$ the entry $\alpha$ is a unit, and
+$\mat10y1\mat t00{t^{-1}}\mat1x01=\mat t{tx}{yt}{ytx+t^{-1}}$; so $t=\alpha$, $x=\beta/\alpha$,
+$y=\gamma/\alpha$. Relations in $G$:
+\[ D_tT^xD_t^{-1}=T^{t^2x},\qquad D_t^{-1}\Lambda^{(y)}D_t=\Lambda^{(t^2y)},\qquad
+T\Lambda^{(y)}=\Lambda^{(y/t)}D_tT^{1/t}\ \text{ with }t=1+y. \]
+(The last one: $T\Lambda^{(y)}=\mat{1+y}1y1$, and
+$\mat10{y/t}1\mat t00{1/t}\mat1{1/t}01=\mat t1y{y/t+1/t}$ with $y/t+1/t=1$.) The first two with $t=3$ give
+$\chi(T)^8=1$ and $\chi(\Lambda_a)^8=1$. Write $y=2^ay_0$. Since $x\mapsto\chi(T^x)$ and
+$y_0\mapsto\chi(\Lambda^{(2^ay_0)})$ are homomorphisms, $\chi(T^x)=\chi(T)^x$ and
+$\chi(\Lambda^{(y)})=\chi(\Lambda_a)^{y_0}$, and the third relation gives, for $t=1+2^ay_0$,
+\begin{equation}\label{eq:Dt}
+\chi(D_t)=\chi(T)^{1-1/t}\chi(\Lambda_a)^{y_0-y_0/t}=\chi(T)^{2^ay_0/t}\chi(\Lambda_a)^{2^ay_0^2/t}.
+\end{equation}
+If $a\ge3$ the exponents are divisible by $8$, so $\chi(D_t)=1$. If $a=2$ the right side is $1$ when
+$\chi(T)=\chi(\Lambda_2)=1$.
+
+(b) $v^8\in\cF_0(2^a)$ by (Lig), so $\theta_v$ is $2$-primary, and it is a congruence character because $v$ is a
+modular function for a congruence subgroup (Remark~\ref{rem:etaunits}). $v=c\,q^b(1+\dots)$ with
+$b=\sum2^i3c_i/24$; this gives $\theta_v(T)$. From $\eta(-1/w)=(w/i)^{1/2}\eta(w)$ with $w=2^{a-i}z$:
+$\eta(2^iWz)=(2^{a-i}z/i)^{1/2}\eta(2^{a-i}z)$; as $\sum c_i=0$, $v\circ W=c'v^*$ with
+$v^*=\prod\eta(2^{a-i}z)^{3c_i}$ and a constant $c'$. As maps of $\HH$, $W\circ W=\mathrm{id}$ and
+$\Lambda_a=W\circ T^{-1}\circ W$. Hence
+\[ v\circ\Lambda_a=c'\,v^*\circ T^{-1}\circ W=c'\,\theta_{v^*}(T)^{-1}\,v^*\circ W=\theta_{v^*}(T)^{-1}\,v\circ W\circ W
+=\theta_{v^*}(T)^{-1}\,v, \]
+and $\theta_{v^*}(T)=\zeta_8^{\sum2^{a-i}c_i}$. Surjectivity: the exponent pairs
+$(\sum2^ic_i,-\sum2^{a-i}c_i)$ modulo $8$ of the vectors $c=e_0-e_1$, $e_0-e_a$, $e_{a-1}-e_a$ are
+$(-1,-2^{a-1})$, $(1-2^a,1-2^a)$, $(-2^{a-1},-1)$. For $a\ge4$ these are $(-1,0)$, $(1,1)$, $(0,-1)$; for $a=3$:
+$(-1,4)$, $(1,1)$, $(4,-1)$, and $(-1,4)+(1,1)=(0,5)$; for $a=2$: $(-1,-2)$, $(-3,-3)$, $(-2,-1)$, and $(-1,-2)$,
+$(-2,-1)$ have determinant $-3$, a unit modulo $8$. In all cases they generate $(\Z/8)^2$.
+
+(c) By (a) and (b) there is $v\in\mathcal E_3(2^a)$ with $\theta_v(T)=\chi(T)$ and
+$\theta_v(\Lambda_a)=\chi(\Lambda_a)$; by (b), $\theta_v$ is a $2$-primary congruence character, so it factors
+through $G$ for large $f$. The character
+$\chi'=\chi/\theta_v$ is trivial on all $T^x$ and $\Lambda^{(y)}$, and by (a) on $D_t$ for $t\equiv1\bmod2^a$. So for
+$\gamma=\Lambda^{(y)}D_tT^x$: $\chi'(\gamma)=\chi'(D_t)$, and this depends only on $t$ modulo $2^a$; $t$ is the
+upper left entry of $\gamma$, and $td\equiv1\bmod2^a$. So $\chi'(\gamma)=\varphi(d)$ with $\varphi$ a character of
+$(\Z/2^a)^\times$.
+
+(d) The exponents are $c=(2,1,-1,-2)$: $\sum2^ic_i=-16$ and $\sum2^{3-i}c_i=16$. So $\theta_{v_8}$ is trivial on $T$
+and $\Lambda_3$, and by the proof of (c), $\theta_{v_8}(\gamma)=\varphi(d)$ with $\varphi$ a character of
+$(\Z/8)^\times$. As $v_8\in\cL_\Q$, $\theta_{v_8}$ is Galois-compatible (Lemma~\ref{lem:GC}); conjugation by
+$\alpha_{d'}$ does not change $d$, so $\varphi^{d'}=\varphi$ for all odd $d'$, that is $\varphi^2=1$. Also
+$\varphi(-1)=\theta_{v_8}(-1)=1$. So $\varphi$ is $1$ or $\chi_8$. If $\varphi=1$, then $v_8$ is invariant under
+$\G_0(8)$ with rational coefficients, so $v_8\in\cF_0(8)$ by (S2), and so is $v_8\circ W$ (the map
+$f\mapsto f\circ W$ preserves $\cF_0(8)=\Q(j(z),j(8z))$). But by the computation in (b),
+$v_8\circ W=c'v_8^*=c'/v_8$ with
+\[ c'=\prod_i(2^{3-i})^{3c_i/2}=2^{(3/2)(6+2-1)}=2^{10}\sqrt2, \]
+which is irrational, whereas the leading coefficient of a function in $\cF_0(8)$ is rational. So
+$\varphi=\chi_8$.
+
+(e) $\theta_v$ is Galois-compatible (Lemma~\ref{lem:GC}) and trivial on $-1$ for $v\in\mathcal E_3(2^a)$.
+Conversely let $\chi$ be Galois-compatible and trivial on $-1$, and $\chi=\varphi(d)\theta_v$ as in (c). Then
+$\gamma\mapsto\varphi(d)$ is Galois-compatible and trivial on $-1$; as in (d), $\varphi^2=1$ and $\varphi(-1)=1$.
+The group $(\Z/2^a)^\times$ is generated by $-1$ and $5$; so $\varphi$ is trivial, or $a\ge3$ and
+$\varphi=\chi_8$. In the second case $\chi=\theta_{v_8v}$ by (d) (restricted to $\G_0(2^a)\subseteq\G_0(8)$), and
+$v_8v\in\mathcal E_3(2^a)$.
+\end{proof}
+
+\begin{remarks}\label{rem:char2a}
+(1) For $a=2$ the lemma says that the $2$-primary characters of $\G_0(4)$ that are trivial on $-1$ are exactly the
+$64$ characters $\theta_v$, $v\in\mathcal E_3(4)$. For example, $\sgn$ restricted to $\G_0(4)$ is the character of
+$(\eta(z)/\eta(2z))^{12}$, and $\psi_2\chi_{-4}$ is the character of $(\eta(z)^6\eta(4z)^4/\eta(2z)^{10})^3$.
+
+(2) For $a\le3$ every $2$-primary character of $\G_0(2^a)$ that is trivial on $-1$ is Galois-compatible: the group
+$(\Z/2^a)^\times$ has exponent $2$ for $a\le3$, so in (c) every $\varphi$ satisfies $\varphi^2=1$, and
+$\gamma\mapsto\varphi(d)$ and $\theta_v$ are Galois-compatible. For $a\ge4$ the condition \eqref{eq:GC} is a
+genuine restriction: $(\Z/2^a)^\times$ has characters $\varphi$ of order $4$ with $\varphi(-1)=1$.
+
+(3) The relations in the proof of (a) hold for $a=1$ as well, with $y\in2\Z/2^f$ and
+$\chi(\Lambda^{(y)})=\chi(\Lambda_1)^{y/2}$: they give $\chi(T)^8=\chi(\Lambda_1)^8=1$ and, for $t=1+y$,
+$\chi(D_t)=\chi(T)^{y/t}\chi(\Lambda_1)^{y^2/(2t)}$. An element of the image of $\G(16)$ is $\Lambda^{(y)}D_tT^x$
+with $x\equiv y\equiv0$ and $t\equiv1$ modulo $16$; then $\chi(T^x)=1$, $\chi(\Lambda^{(y)})=1$, and
+$\chi(D_t)=1$ by the formula applied to $y=t-1\equiv0\bmod16$. So every $2$-primary character of $\G_0(2)$ is
+trivial on $\G(16)$ (Remark~\ref{rem:theta2}). This is not used.
+\end{remarks}
+
+\begin{lemma}[Classification and realisation]\label{lem:class4}
+Let $N=2^aM$ with $a\ge2$ and $M$ odd. A $2$-primary character of $\G_0(N)$ is Galois-compatible and trivial on
+$-1$ if and only if it is the character $\theta_v$ of some $v\in\mathcal E_3(N)$.
+\end{lemma}
+\begin{proof}
+Characters of elements of $\mathcal E_3(N)$ are $2$-primary, Galois-compatible (Lemma~\ref{lem:GC}) and trivial on
+$-1$. Conversely let $\theta$ be $2$-primary, Galois-compatible and trivial on $-1$. As in
+Lemma~\ref{lem:class2}, $\theta$ is the product of its components at the primes dividing $m$; the components at
+odd primes $s$ not dividing $N$ are trivial, those at $s\mid M$ are $\gamma\mapsto\varphi_s(d\bmod s)$, and each
+component is Galois-compatible (conjugation by $\alpha_d$ preserves each factor of the image of $\G_0(N)$); so
+$\varphi_s=\chi_s^{\delta_s}$ with $\delta_s\in\{0,1\}$. Let $w=\prod_{s\mid M}\epsilon_s^{\delta_s}$, an element of
+$\mathcal E_3(N)$; by Lemma~\ref{lem:epsl}, $\theta_w=\psi_2^{k'}\prod\chi_s^{\delta_s}$. The character
+$\theta/\theta_w$ is $2$-primary, Galois-compatible and trivial on $-1$, and its components at all odd primes are
+trivial; so it is a character of $\G_0(2^a)$ restricted to $\G_0(N)$ (it factors through the component at $2$,
+which is the image of $\G_0(2^a)$), again Galois-compatible and trivial on $-1$. By Lemma~\ref{lem:char2a}(e) it is
+$\theta_{v_2}$ with $v_2\in\mathcal E_3(2^a)$. So $\theta=\theta_{wv_2}$.
+\end{proof}
+
+\begin{lemma}[Rational eigenfunctions]\label{lem:rateig4}
+Let $4\mid N$ and $g_1\in\cL_\Q^\times$ with $g_1\circ\gamma=\theta_1(\gamma)g_1$ for $\gamma\in\G_0(N)$, $\theta_1$ a
+$2$-primary character, and all orders of $g_1$ on $\HH$ even. Then $g_1=F_1v_1$ with $F_1\in A(N)$ and
+$v_1\in\mathcal E_3(N)$; that is, $g_1\in A^{\tw}(N)$.
+\end{lemma}
+\begin{proof}
+$\theta_1$ is Galois-compatible (Lemma~\ref{lem:GC}) and trivial on $-1$. By Lemma~\ref{lem:class4},
+$\theta_1=\theta_{v_1}$ with $v_1\in\mathcal E_3(N)$. Then $F_1=g_1/v_1$ is invariant under $\G_0(N)$ and lies in
+$\cL_\Q$; so it is in $\cF_0(N)$ by (S2), and its orders on $\HH$ are those of $g_1$.
+\end{proof}
+
+So for $4\mid N$ no factor $\gamma_3$ is needed: by Remark~\ref{rem:char2a}(1), $\gamma_3/(\eta(z)/\eta(2z))^{12}$
+lies in $\cF_0(4)$, and $j-1728=\gamma_3^2$ lies in $U(4)\cF_0(4)^{\times2}$.
+
+\subsection{Descent lemmas}
+\begin{lemma}[Descent at an odd prime $r\,\|\,N$]\label{lem:D2four}
+Let $N=rM_1$ with $r$ an odd prime not dividing $M_1$ and $4\mid M_1$. Let $g\in A^{\tw}(N)$ with $\pat(g)_n=0$ for
+all $n$ not divisible by $r$. Then $g(z)=g_1(rz)k(z)^2$ with $g_1\in A^{\tw}(M_1)$ and $k\in\cL$, and
+$\pat(g)=B_r\pat(g_1)$.
+\end{lemma}
+\begin{proof}
+The proof of Lemma~\ref{lem:D2} applies with $M=M_1$. Steps 1, 2, 3, 4 and 6 do not use that $M$ is odd (see the
+proof of Lemma~\ref{lem:D2'} for the list of what each step uses; Lemma~\ref{lem:C} holds by
+Section~\ref{ss:carry4}(2)). Step 5 uses Lemma~\ref{lem:rateig4} in place of Lemma~\ref{lem:rateig}.
+\end{proof}
+
+\begin{lemma}[The component at $r$]\label{lem:compr}
+Let $N=rM_1$ with $r$ an odd prime not dividing $M_1$ $(M_1$ arbitrary$)$. Let $g\in A^{\tw}(N)$ with $\pat(g)_n=0$
+for all $n$ not divisible by $r$, and $\theta$ its character on $\G_0(N)$. Then the component of $\theta$ at $r$ is
+trivial: $\theta(\gamma)=1$ for every $\gamma\in\G_0(N)$ with $\gamma\equiv1$ modulo $m/r^e$ $(r^e\,\|\,m$,
+$\theta$ trivial on $\G(m))$.
+\end{lemma}
+\begin{proof}
+Steps 1 to 4(iii) of the proof of Lemma~\ref{lem:D2} apply with $M=M_1$, for every $M_1$. They use only the
+following, none of which depends on the parity of $M_1$: Lemma~\ref{lem:roots} and Step~0 of the proof of
+Lemma~\ref{lem:D} ($B$ is the full preimage in $\SL_2(\Z/r^e)$ of a maximal subgroup of $\SL_2(\F_r)$, hence a
+maximal subgroup, and it does not contain the image of $T$; so $Q$ is generated by $Q'$ and $T$);
+Lemma~\ref{lem:C}, whose hypothesis holds with the restriction of $\psi_2$ to $\mathcal H$ for every $M_1$, and
+whose splitting $\widetilde Q=\SL_2(\Z/r^e)\times\mathcal H$ needs only $r\nmid m_0$; the vanishing of
+$\Hom(\SL_2(\Z/r^e),\mu)$; the normalisation $\kappa_{\mathcal H}\in\{1,\psi_2|_{\mathcal H}\}$; the fact that
+$\psi_2^2=\sgn$ is Galois-compatible; Lemma~\ref{lem:GC}; (H90); and the fact that conjugation by $\alpha_d$ does
+not change the diagonal entries. They give $\theta'_B=1$, where $\theta'(\gamma')=\theta(\delta^{-1}\gamma'\delta)$
+$(\delta=\mat r001)$ is the character of $g(z/r)$ on $\G_0(M_1)\cap\G^0(r)$ and $\theta'_B$ is its component at $r$.
+For $\gamma'=\mat abcd$: $\delta^{-1}\gamma'\delta=\mat a{b/r}{rc}d$. The component of $\theta$ at $r$ is of the form
+$\varphi(d\bmod r)$ (as in Lemma~\ref{lem:class2}); so $\theta'_B(\gamma')=\varphi(d\bmod r)$, and $\varphi=1$.
+\end{proof}
+
+\begin{lemma}[No constant pattern]\label{lem:noconst}
+Let $L\ge1$ and $g\in A^{\tw}(L)$ with $\pat(g)_n=t$ for all $n\ge1$, $t\in\F_2$. Then $t=0$.
+\end{lemma}
+\begin{proof}
+Let $p$ be an odd prime not dividing $L$, and regard $t$ as an integer in $\{0,1\}$. Then
+$g\,\epsilon_p^{-t}\in A^{\tw}(pL)$, and its pattern is $t-t[p\nmid n]=t[p\mid n]$. By Lemma~\ref{lem:compr}
+$(N=pL$, $r=p$, $M_1=L)$ the component at $p$ of its character is trivial. The character of $g$ on $\G_0(pL)$ is
+the restriction of a character of $\G_0(L)$; its component at $p$ is the restriction of a homomorphism
+$\SL_2(\Z/p^e)\to\mu$, hence trivial. The character of $\epsilon_p$ is $\psi_2^{(1-p)/2}\chi_p$
+(Lemma~\ref{lem:epsl}), with component $\chi_p(d\bmod p)$ at $p$. So $\chi_p^t=1$; as $\chi_p\ne1$ and
+$t\in\{0,1\}$, this means $t=0$.
+\end{proof}
+
+Lemma~\ref{lem:compr} uses no statement $S(\cdot)$; so there is no circularity in the use of
+Lemma~\ref{lem:noconst} in the induction below.
+
+\begin{lemma}[The operator $U_2$]\label{lem:U2}
+Let $4\mid L$ and $g=Fv\in A^{\tw}(L)$. Then $U_2g(z):=g(z/2)\,g((z+1)/2)$ is a constant times an element of
+$A^{\tw}(L/2)$, and $\pat(U_2g)_n=[n\text{ odd}]\pat(g)_n$.
+\end{lemma}
+\begin{proof}
+$U_2F$ is the norm of $F(z/2)$ from $\G_0(L/2)\cap\G^0(2)$ to $\G_0(L/2)$ (index $2$, coset representatives $1$
+and $T$, because $L/2$ is even: Step~0 of the proof of Lemma~\ref{lem:D}); its $q$-expansion
+$F(q^{1/2})F(-q^{1/2})$ has rational coefficients, and its orders on $\HH$ are sums of orders of $F$. So
+$U_2F\in A(L/2)$. Its unit part is given by the third identity of Lemma~\ref{lem:formal} with $r=2$; that lemma is
+a formal identity for series, valid for every prime $r$, so it applies although $2$ divides the level. The
+exponents are $(U_2e)_n=2e_{2n}+[n\text{ odd}]e_n$. For $\eta$: $\eta(w)\eta(w+\frac12)=c\,\eta(2w)^3/\eta(4w)$
+(from $\prod(1-(-q)^n)=(q^2;q^2)_\infty^3/((q;q)_\infty(q^4;q^4)_\infty)$); so for odd $\delta$,
+$\eta(\delta z/2)\eta(\delta(z+1)/2)=c\,\eta(\delta z)^3/\eta(2\delta z)$, and for even $\delta$,
+$\eta(\delta z/2)\eta(\delta(z+1)/2)=c\,\eta((\delta/2)z)^2$. As $4\mid L$, $\delta\mid L$ implies
+$2\delta\mid L/2$ ($\delta$ odd) and $\delta/2\mid L/2$ ($\delta$ even). So $U_2v$ is a constant times an eta
+quotient of level $L/2$ whose exponents are divisible by $3$ and have sum $0$, with product exponents $U_2$
+applied to those of $v$.
+\end{proof}
+
+\begin{lemma}[Descent along $z\mapsto2z$, index $2$, for depleted functions]\label{lem:idx2}
+Let $L=2L'$ with $L'$ even, and $r$ an odd prime with $r^2\mid L$. Let $g\in A^{\tw}(L)$ with
+\[ \pat(g)_n=0\ \text{ for all odd }n,\qquad U_r\pat(g)=0. \]
+Then $g(z)=g_1(2z)k(z)^2$ with $g_1\in A^{\tw}(L')$ and $k\in\cL$, and $\pat(g)=B_2\pat(g_1)$.
+\end{lemma}
+\begin{proof}
+Notation: $\delta=\mat2001$, $g'(z)=g(z/2)$, $\G'=\G_0(L')\cap\G^0(2)=\delta\G_0(L)\delta^{-1}$. As $L'$ is even,
+$\gamma\mapsto b\bmod2$ is a homomorphism on $\G_0(L')$ with kernel $\G'$; so $\G'$ is normal of index $2$ in
+$\G_0(L')$, and $\G_0(L')$ is generated by $\G'$ and $T$. The function $g'$ lies in $\cL_\Q$ and is an
+eigenfunction of $\G'$ with a $2$-primary character. For $m$ divisible by $4L$ let $\mathcal K=\cL_m$, $Q'\subseteq Q$
+the images of $\G'\subseteq\G_0(L')$ in $\SL_2(\Z/m)/\{\pm1\}$, $\mathcal K_1=\mathcal K^{Q'}$,
+$\mathcal K_0=\mathcal K^Q=\Qbar\cF_0(L')$. Then $\mathcal K_1/\mathcal K_0$ is a quadratic extension with group
+generated by $T$. For a character $\chi$ of $Q'$ put $\chi^T(\mathbf q)=\chi(T^{-1}\mathbf qT)$; if $f$ is an
+eigenfunction of $Q'$, so is $T(f)$, and $\chi_{T(f)}=\chi_f^T$. Whenever $m$ is enlarged below, $Q'$, $Q$ and
+the characters considered are replaced by their inflations to the new modulus.
+
+\emph{Step 1 $($the function $k_T)$.} By Lemma~\ref{lem:roots} with $r=2$ (hypothesis \eqref{eq:hyp31} holds
+because $\pat(g)$ vanishes at the odd $n$), $g(z+\frac12)/g(z)=G(z)^2$ with $G\in\cL$. Hence
+\[ T(g')/g'=g'(z-1)/g'(z)=k_T^2,\qquad k_T(z):=1/G((z-1)/2). \]
+Choose $m$ such that $g'$ and $k_T$ are in $\mathcal K$. For $\mathbf q\in Q'$:
+$\mathbf q(k_T)^2=(\mathbf qT)(g')/\mathbf q(g')=T((T^{-1}\mathbf qT)(g'))/\mathbf q(g')$ is a constant multiple of
+$T(g')/g'=k_T^2$. So $k_T$ is an eigenfunction of $Q'$; its character $\phi:=\chi_{k_T}$ satisfies
+$\phi^2=\chi_{g'}^T/\chi_{g'}$, so it is $2$-primary.
+
+\emph{Step 2 $($the twist-norm$)$.} Let $\tau_x=\mat1{x/r}01$ and $K=\prod_{j=0}^{r-1}k_T\circ\tau_{2j}$ (enlarge $m$
+so that $K\in\mathcal K$). We claim
+\begin{equation}\label{eq:twK}
+\chi_K=\phi^r\qquad\text{on }Q'.
+\end{equation}
+It is enough to show $K\circ\gamma=\phi^R(\gamma)^rK$ for $\gamma\in\G'$, where $k_T\circ\gamma=\phi^R(\gamma)k_T$ (so
+$\phi^R(\gamma)=\phi(\mathbf q)^{-1}$ for the class $\mathbf q$ of $\gamma$). Let $\gamma=\mat abcd\in\G'$, and for
+$0\le j<r$ let $j'\in\{0,\dots,r-1\}$ with $j'\equiv jd/a\bmod r$ ($a$ is a unit modulo $r$ because $r\mid c$);
+$j\mapsto j'$ is a bijection. The matrix $\gamma_j=\tau_{2j}\gamma\tau_{2j'}^{-1}$ has entries
+\[ a+2jc/r,\qquad b+2(jd-j'a)/r-4jj'c/r^2,\qquad c,\qquad d-2j'c/r. \]
+It is integral, because $r^2\mid L'\mid c$ and $r\mid jd-j'a$; its lower left entry is $c$, and its upper right
+entry is congruent to $b$ modulo $2$, hence even. So $\gamma_j\in\G'$, and
+\[ K\circ\gamma=\prod_jk_T\circ\gamma_j\circ\tau_{2j'}=\Bigl(\prod_j\phi^R(\gamma_j)\Bigr)K. \]
+The character $\phi^R$ is evaluated here only on the integral matrices $\gamma_j\in\G'$. It is the product of its
+components at the primes dividing $m$. (i) For an odd prime $s\mid L'$ the component is of the form
+$\phi_s(d\bmod s)$ (the kernel of $d\bmod s$ in the component of $\G'$ at $s$ is an $s$-group), and the lower right
+entry $d-2j'c/r$ of $\gamma_j$ is congruent to $d$ modulo $s$ (if $s\ne r$ because $s\mid c$; if $s=r$ because
+$r^2\mid c$). For odd $s\nmid L'$ the component is trivial. (ii) The component $\phi_2$ at $2$ factors through
+the image of $\G'$ in $\SL_2(\Z/2^f)$. The matrices $\tau_{2j}$ have entries in $\Z[1/r]\subseteq\Z_{(2)}$; let $r'$
+be an integer with $rr'\equiv1\bmod2^f$. Under the reduction $\Z_{(2)}\to\Z/2^f$, $\tau_{2j}$ maps to $T^{2jr'}$; so
+in $\SL_2(\Z/2^f)$, $\gamma_j=T^{2jr'}\gamma T^{-2j'r'}$. As $T^2\in\G'$, the elements $T^{2jr'}$ and $T^{-2j'r'}$ lie
+in the image of $\G'$, and $\phi_2(\gamma_j)=\phi_2(\gamma)\phi_2(T^2)^{(j-j')r'}$. As $\sum_j(j-j')=0$, the product
+over $j$ is $\phi_2(\gamma)^r$. Together: $\prod_j\phi^R(\gamma_j)=\phi^R(\gamma)^r$. This proves \eqref{eq:twK}.
+
+\emph{Step 3 $($depletion$)$.} By Lemma~\ref{lem:opstw}(b) ($r^2\mid L$),
+$g^{(r)}(z)=\prod_{j=0}^{r-1}g(z+j/r)$ is a constant times an element of $A^{\tw}(L)$ with pattern
+$B_rU_r\pat(g)=0$. By Corollary~\ref{cor:patzero}, $g^{(r)}=c\,G_r^2$ with $G_r\in\cL_\Q$ an eigenfunction of
+$\G_0(L)$. Put $G'(z)=G_r(z/2)$; it is in $\cL_\Q$ and an eigenfunction of $\G'$ (enlarge $m$ so that
+$G'\in\mathcal K$), with character $\psi':=\chi_{G'}$. Now $g^{(r)}(z/2)=\prod_jg'(z+2j/r)$; so, as $T$ commutes
+with the $\tau_x$,
+\[ K^2=\prod_j\bigl(T(g')/g'\bigr)\circ\tau_{2j}=T\bigl(g^{(r)}(z/2)\bigr)/g^{(r)}(z/2)=\bigl(T(G')/G'\bigr)^2, \]
+hence $K=\pm T(G')/G'$ and $\chi_K=\psi'^T/\psi'$. With \eqref{eq:twK}: $\phi^r=\psi'^T/\psi'$. Let $2^\nu$ be the
+order of $\phi$ and $r^*$ a positive integer with $rr^*\equiv1\bmod2^\nu$. Put
+\[ E=G'^{\,r^*}\in\cL_\Q^\times,\qquad\kappa=\chi_E=\psi'^{\,r^*};\qquad\text{then}\quad
+\phi=\phi^{rr^*}=\kappa^T/\kappa=\chi_{T(E)/E}. \]
+
+\emph{Step 4 $($Hilbert $90)$.} Put $g''=g'/E^2$ and $y_T=k_TE/T(E)$. Then $T(g'')/g''=y_T^2$, and $\chi_{y_T}=1$;
+so $y_T\in\mathcal K_1$. The element $y_T\,T(y_T)$ of $\mathcal K_0$ has square $T^2(g'')/g''$, which is a constant
+($T^2\in Q'$ and $g''$ is an eigenfunction of $Q'$); as $\Qbar$ is algebraically closed in $\mathcal K_0$,
+$y_T\,T(y_T)=c_1$ is a constant. Let $\lambda\in\Qbar$ with $\lambda^2=1/c_1$. Then $\lambda y_T$ has norm $1$ in
+$\mathcal K_1/\mathcal K_0$, and by (H90) there is $k_0\in\mathcal K_1^\times$ with $\lambda y_T=T(k_0)/k_0$. Put
+\[ k_1=Ek_0,\qquad g_1^0=g'/k_1^2=g''/k_0^2. \]
+Then $T(g_1^0)/g_1^0=y_T^2/(\lambda y_T)^2=c_1$, and for $\mathbf q\in Q'$,
+$\mathbf q(g_1^0)/g_1^0=\chi_{g''}(\mathbf q)$. So $g_1^0$ is an eigenfunction of $Q$ (generated by $Q'$ and $T$);
+let $\theta_1:=\chi_{g_1^0}$ be its character on $Q$ for the left action. $\theta_1$ is $2$-primary, because its
+restriction to $Q'$ is $\chi_{g'}\kappa^{-2}$ and $\theta_1(T)^2=\theta_1(T^2)$.
+
+\emph{Step 5 $($Galois$)$.} Let $\sigma\in G_\Q$, $d=\eps(\sigma)$, and $t=\sigma(k_1)/k_1$. The group $\G'$ is
+diagonal-stable in the sense of Section~\ref{sec:l5}, so $G_\Q$ normalises $Q'$ and $\sigma$ preserves
+$\mathcal K_1$; as $\sigma(E)=E$, $t=\sigma(k_0)/k_0\in\mathcal K_1$. As $\sigma(g')=g'$:
+$t^2=g_1^0/\sigma(g_1^0)$. Now
+\[ T(\sigma(g_1^0))=\sigma\bigl((\sigma^{-1}T\sigma)(g_1^0)\bigr)=\sigma\bigl(T^{d'}(g_1^0)\bigr)
+=\sigma(c_1^{d'})\,\sigma(g_1^0)=c_1\,\sigma(g_1^0), \]
+where $dd'\equiv1\bmod m$ (by \eqref{eq:recip}, $\sigma^{-1}T\sigma=\alpha_dT\alpha_d^{-1}=T^{d'}$; $c_1=\theta_1(T)$
+is an $m$-th root of unity and $\sigma$ raises it to the $d$-th power). So $T(t^2)=t^2$ and $T(t)=\pm t$. The
+expansion of $k_1$ at $\infty$ is $\sum_{n\ge n_0}a_nq^{n/m}$ with $a_{n_0}\ne0$, that of $\sigma(k_1)$ is
+$\sum\sigma(a_n)q^{n/m}$; so $t$ has an expansion in non-negative powers of $q^{1/m}$ with constant term
+$\sigma(a_{n_0})/a_{n_0}\ne0$. $T$ multiplies the coefficient of $q^{n/m}$ by $e^{-2\pi in/m}$ and fixes the
+constant term. Hence $T(t)=t$, and $t\in\mathcal K_0$. Consequences: (i) $\sigma(g_1^0)=t^{-2}g_1^0$ has the same
+character $\theta_1$ on $Q$ as $g_1^0$; since also
+$\mathbf q(\sigma(g_1^0))=\sigma((\sigma^{-1}\mathbf q\sigma)(g_1^0))=
+\theta_1(\alpha_d\mathbf q\alpha_d^{-1})^d\,\sigma(g_1^0)$, we get
+$\theta_1(\alpha_d^{-1}\mathbf q\alpha_d)=\theta_1(\mathbf q)^d$: the character $\theta_1$ is Galois-compatible.
+(ii) $\sigma(g_1^0)/g_1^0\in\mathcal K_0^{\times2}$ for every $\sigma$.
+
+\emph{Step 6 $($a rational representative$)$.} As in Step 4(ii) of the proof of Lemma~\ref{lem:D2}: the set of
+$s\in\mathcal K$ with $\mathbf q(s)=\theta_1(\mathbf q)s$ for all $\mathbf q\in Q$ is a one-dimensional
+$\mathcal K_0$-vector space, stable under $G_\Q$ by (i); with $s=g_1^0$, and (H90) for the extension of
+$\cF_0(L')$ generated by a finite Galois extension of $\Q$ containing the coefficients of $g_1^0$ (the extension
+$K_1\cF_0(M)/\cF_0(M)$ of Step 4(ii) of the proof of Lemma~\ref{lem:D2}, with $L'$ in place of $M$), one finds
+$u\in\mathcal K_0^\times$ such that $s_1=u\,g_1^0\in\cL_\Q$. Put $g_0=g_1^0/s_1=u^{-1}\in\mathcal K_0^\times$. By (ii),
+$\sigma(g_0)/g_0\in\mathcal K_0^{\times2}$ for all $\sigma$; as in Step 5 of the proof of Lemma~\ref{lem:D} (with
+$\ell=2$), $g_0=g_1^1k'^2$ with $g_1^1\in\cF_0(L')^\times$ and $k'\in\mathcal K_0^\times$. Put
+\[ g_1=s_1g_1^1,\qquad k_2=k'k_1;\qquad\text{then}\quad g'=g_1k_2^2. \]
+$g_1$ lies in $\cL_\Q$; it is an eigenfunction of $\G_0(L')$ whose character $\chi_{g_1}=\theta_1$ (for the left
+action; for the right action $g_1\circ\gamma=\theta_1(\mathbf q)^{-1}g_1$, $\mathbf q$ the class of $\gamma$) is
+$2$-primary; and $\ord_w(g_1)=\ord_w(g')-2\ord_w(k_2)$ is even for all $w\in\HH$. So $g_1\in A^{\tw}(L')$: by
+Lemma~\ref{lem:rateig4} if $4\mid L'$, and by Lemma~\ref{lem:rateig2M} if $L'\equiv2\bmod4$. With
+$k(z)=k_2(2z)$: $g(z)=g_1(2z)k(z)^2$. Finally, as in Step 6 of the proof of Lemma~\ref{lem:D2} and in
+Lemma~\ref{lem:N2}: $g(z)/g_1(2z)=k^2$ has an expansion $c\,q^bW$ with $c\in\Q^\times$ and
+$W=W_g(q)/W_{g_1}(q^2)$; by Lemma~\ref{lem:Z}, $\up_2(W)$ is a square; and
+$\up_2(W_{g_1}(q^2))=\up_2(W_{g_1})(q^2)$ (if $P$ is a distinguished polynomial, so is $P(q^2)$). So
+$\pat(g)=B_2\pat(g_1)$.
+\end{proof}
+
+\begin{remark}\label{rem:idx2}
+For an odd index the norm gives the descent for free (Lemma~\ref{lem:N2}); for index $2$ the norm of $g'$ is
+$g'^2k_T^2$, which carries no information. Without the depletion hypothesis the class of $\phi$ in
+$\widehat H^{-1}(\langle T\rangle,\Hom(Q',\mu))$ (characters $\phi$ with $\phi\phi^T=1$, modulo the characters
+$\kappa^T/\kappa$) is the obstruction to the conclusion of Steps 3 and 4; the quadratic Dirichlet characters
+modulo the odd primes dividing $L$ are $T$-invariant and can give non-trivial elements of this group. Depletion
+removes the obstruction: the twist-norm multiplies the class of $\phi$ by the odd number $r$ and at the same time
+makes it trivial. Lemma~\ref{lem:idx2} is not claimed without the hypothesis $U_r\pat(g)=0$; it is not needed
+(Proposition~\ref{prop:ind4}).
+\end{remark}
+
+\subsection{The induction}
+Recall the statement $S(N')$ of Proposition~\ref{prop:ind2}: for every finite set $I$ of odd primes not dividing
+$N'$, every $L\in\Lev(I;N')$ $(L=N'\prod_{r\in I}r^{w_r}$, $w_r\ge2)$ and every $I$-depleted $g\in A^{\tw}(L)$
+$(U_r\pat(g)=0$ for $r\in I)$, there is $v'\in\mathcal E_3(L)$ with $\pat(g)=\pat(v')$. It holds for odd $N'$
+(Proposition~\ref{prop:ind2}) and for $N'=2M'$, $M'$ odd (Proposition~\ref{prop:ind2M}).
+
+\begin{proposition}\label{prop:ind4}
+$S(N')$ holds for every $N'$ divisible by $4$.
+\end{proposition}
+\begin{proof}
+Strong induction on $N'$ (over all positive integers; the cases $4\nmid N'$ are known). Let $N'=2^aM'$ with $a\ge2$
+and $M'$ odd, and let $I,L,g=Fv$ be as in $S(N')$, $e=\pat(g)$.
+
+\emph{Case A: $M'>1$.} Let $r'$ be a prime divisor of $M'$, $w=\ord_{r'}(N')$, $N''=N'/r'^w$, $L_0=L/r'^w$. Steps
+(a), (b), (c) of Step~2 of the proof of Proposition~\ref{prop:ind2} apply verbatim: (a) $g^\flat=g/g^{(r')}$ is, up
+to a constant, an $(I\cup\{r'\})$-depleted element of $A^{\tw}(\lcm(L,r'^2))$, and
+$\lcm(L,r'^2)\in\Lev(I\cup\{r'\};N'')$; by $S(N'')$ its pattern is an eta pattern, so
+$e_n=\epsilon_0(\gcd(n,L_0))$ for $n$ prime to $r'$. (b) There is $v_0\in\mathcal E_3(L)$ with
+$\pat(v_0)_n=[r'\nmid n]e_n$, and $g_2=g/v_0$ is $I$-depleted with pattern supported on the multiples of $r'$.
+(c) If $r'\,\|\,L$, Lemma~\ref{lem:D2four} gives $g_1\in A^{\tw}(L/r')$ with $\pat(g_2)=B_{r'}\pat(g_1)$; if
+$r'^2\mid L$, $g_1=U_{r'}g_2$ (Lemma~\ref{lem:opstw}(c)) has the same property. $g_1$ is $I$-depleted,
+$L/r'\in\Lev(I;N'/r')$, and $S(N'/r')$ gives $\pat(g_1)=\pat(v_1')$. So $e=\pat(v_0(z)v_1'(r'z))$.
+
+\emph{Case B1: $M'=1$ and $I\ne\emptyset$.} So $L=2^aL_I$ with $L_I=\prod_{r\in I}r^{w_r}$, and $4\mid L$. By
+Lemma~\ref{lem:U2}, $U_2g$ is a constant times an element of $A^{\tw}(L/2)$ with pattern
+$([n\text{ odd}]e_n)_n$; it is $I$-depleted, because $U_r$ commutes with $U_2$. As $L/2\in\Lev(I;2^{a-1})$,
+$S(2^{a-1})$ gives $v_1\in\mathcal E_3(L/2)\subseteq\mathcal E_3(L)$ with $\pat(v_1)_n=[n\text{ odd}]e_n$. Put
+$g_2=g/v_1\in A^{\tw}(L)$: $\pat(g_2)_n=[n\text{ even}]e_n$, and $U_r\pat(g_2)=0$ for $r\in I$ ($U_r$ commutes with
+the multiplication by $[n\text{ even}]$). Fix $r\in I$; then $r^2\mid L$, and Lemma~\ref{lem:idx2} gives
+$g_2(z)=g_1(2z)k(z)^2$ with $g_1\in A^{\tw}(L/2)$ and $\pat(g_2)=B_2\pat(g_1)$. As $B_2$ is injective and commutes
+with $U_r$, $g_1$ is $I$-depleted; by $S(2^{a-1})$ there is $v_1'\in\mathcal E_3(L/2)$ with
+$\pat(g_1)=\pat(v_1')$. So $e=\pat(v_1(z)v_1'(2z))$, and $v_1(z)v_1'(2z)\in\mathcal E_3(L)$.
+
+\emph{Case B2: $M'=1$ and $I=\emptyset$.} So $L=2^a$ and $g=Fv$ with $F\in A(2^a)=A'(2^a)$
+(Section~\ref{ss:carry4}(4)), $v\in\mathcal E_3(2^a)$.
+
+(i) $g\in A^{\tw}(3\cdot2^a)$, and by Lemma~\ref{lem:opstw}(b), $g^\flat=g/g^{(3)}$ is, up to a constant, a
+$\{3\}$-depleted element of $A^{\tw}(9\cdot2^a)$, with $\pat(g^\flat)_n=e_n$ for $n$ prime to $3$. Since
+$9\cdot2^a\in\Lev(\{3\};2^a)$, Case B1 (which uses only $S(2^{a-1})$) gives
+$\pat(g^\flat)_n=\epsilon^\flat(\gcd(n,9\cdot2^a))$ for a function $\epsilon^\flat$ on the divisors of $9\cdot2^a$. So
+for $n$ prime to $3$: $e_n=\epsilon(\gcd(n,2^a))$, where $\epsilon$ is the restriction of $\epsilon^\flat$ to the
+divisors of $2^a$.
+
+(ii) By the Hecke relation at the prime $3$ (Section~\ref{ss:carry4}(3)), $e_{3n}=e_n$ for all $n$. Hence
+$e_n=\epsilon(\gcd(n,2^a))$ for all $n$.
+
+(iii) $\epsilon(2^a)=0$. Indeed, the function $d\mapsto\epsilon(d)-\epsilon(2^a)$ on the divisors of $2^a$
+vanishes at $2^a$; by Lemma~\ref{lem:etapat} there is $v''\in\mathcal E_3(2^a)$ with
+$\pat(v'')_n=\epsilon(\gcd(n,2^a))-\epsilon(2^a)$. So $g/v''\in A^{\tw}(2^a)$ has the constant pattern
+$\epsilon(2^a)$. By Lemma~\ref{lem:noconst}, $\epsilon(2^a)=0$.
+
+By (ii), (iii) and Lemma~\ref{lem:etapat}, $e=\pat(v')$ with $v'\in\mathcal E_3(2^a)$.
+\end{proof}
+
+The induction is well founded: Case A calls $S(N'')$ and $S(N'/r')$ at smaller levels; Case B1 calls only
+$S(2^{a-1})$ and Lemmas~\ref{lem:U2}, \ref{lem:idx2}; Case B2 calls Case B1 at the same $2^a$ (with $I=\{3\}$ and
+the level $9\cdot2^a$), the Hecke relation at $3$ and Lemma~\ref{lem:noconst}. The bases $S(1)$ and $S(2)$ come
+from Sections~\ref{sec:l2b} and~\ref{sec:l2c}.
+
+\begin{remarks}\label{rem:ind4}
+(1) The descent of index $2$ (Lemma~\ref{lem:idx2}) is used only in Case B1, where a depleted prime is available.
+(2) Hecke relations are used only in the base cases $N'=1$ and $N'=2$ and in Case B2 (at the prime $3$).
+(3) The Hecke relation at the prime $2$ (Section~\ref{ss:H2}) is used only at odd levels.
+\end{remarks}
+
+\subsection{Proofs}
+\begin{proof}[Proof of Theorem~\ref{thm:l2four}]
+$A(N)=A'(N)$ by Section~\ref{ss:carry4}(4), and the inclusion $\supseteq$ is clear. Let $F\in A(N)$. By $S(N)$
+($I$ empty, $L=N$) there is $v\in\mathcal E_3(N)$ with $\pat(F/v)=0$. By Corollary~\ref{cor:patzero},
+$F=c\,v\,G^2$ with $c\in\Q^\times$ and $G\in\cL_\Q$ an eigenfunction of $\G_0(N)$ with a character $\psi$ of finite
+order; $\psi^2=\theta_v^{-1}$ is $2$-primary, so $\psi$ is $2$-primary; it is Galois-compatible
+(Lemma~\ref{lem:GC}) and trivial on $-1$. By Lemma~\ref{lem:class4}, $\psi=\theta_s$ for some
+$s\in\mathcal E_3(N)$. Then $h=G/s$ is invariant under $\G_0(N)$ and lies in $\cL_\Q$, so $h\in\cF_0(N)$ by (S2), and
+$F=c\,u\,h^2$ with $u=vs^2\in\mathcal E_3(N)$. As $u=F/(c\,h^2)$ is in $\cF_0(N)$ and has no zeros or poles on
+$\HH$, $u\in U(N)$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:l2all}]
+For every $N$, $A'(N)=\Q^\times U(N)\cF_0(N)^{\times2}$: by Theorem~\ref{thm:l2O} for odd $N$, by
+Theorem~\ref{thm:l2M} for $N\equiv2\bmod4$, and by Theorem~\ref{thm:l2four} for $4\mid N$. The statements follow
+by Lemma~\ref{lem:kummer} and $C(N)\subseteq C_N(\Q)\subseteq J_0(N)(\Q)_{\tors}$.
+\end{proof}
+
+\begin{remarks}\label{rem:l2four}
+(1) \emph{Levels $2^a$.} For $a\le4$ the curve $X_0(2^a)$ has genus $0$ and Theorem~\ref{thm:l2four} is
+elementary. For $a\ge5$ the proof passes through the level $9\cdot2^a$: a function at level $2^a$ is compared with
+its $3$-depletion.
+
+(2) A posteriori the conclusion of Lemma~\ref{lem:idx2} holds without the depletion hypothesis: if
+$g\in A^{\tw}(L)$ has a pattern supported on the even $n$, then by Proposition~\ref{prop:ind4} and
+Corollary~\ref{cor:patzero}, $g=c\,v'G^2$ with $v'=\prod_{\delta\mid L}\eta(\delta z)^{3c_\delta}\in\mathcal E_3(L)$,
+and the exponents $c_\delta$ at the odd divisors $\delta$ of $L$ are even. Let $s=\sum_{\delta\text{ odd}}c_\delta$,
+an even integer. Then $v'=v_1(2z)\,w(z)^2$ with
+\[ v_1=\eta(z)^{3s}\prod_{\delta'\mid L/2}\eta(\delta'z)^{3c_{2\delta'}}\in\mathcal E_3(L/2),\qquad
+w=\eta(2z)^{-3s/2}\prod_{\delta\text{ odd}}\eta(\delta z)^{3c_\delta/2}, \]
+where the factors $\eta(z)^{3s}$ and $\eta(2z)^{-3s/2}$ make $v_1$ and $w$ of weight $0$. The proof does not use
+this.
+
+(3) \emph{The odd primes at levels divisible by $4$.} For $4\mid N$ and $\ell=3$, Theorem~\ref{thm:l3} rests on
+Theorem~\ref{thm:l3D} if $9\mid N$, and on (Yoo) if $9\nmid N$: the hypothesis of (Yoo) holds because the prime
+$2\equiv2\bmod3$ divides $N$. If $9\mid N$, the proof of Theorem~\ref{thm:l3D} uses (Yoo) as well, because $N$ has
+the prime divisor $2\equiv2\bmod3$ (Remark~\ref{rem:l3dep}(2)). So for even $N$ the $3$-primary part of Theorem~A
+depends on (Yoo) in both cases.
+\end{remarks}

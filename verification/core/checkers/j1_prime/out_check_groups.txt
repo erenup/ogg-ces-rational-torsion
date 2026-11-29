@@ -1,0 +1,13 @@
+p=5: |PSL_2|=60  dim H^1=11  dim invariants=1  (control: <r>-invariants 3)
+p=7: |PSL_2|=168  dim H^1=29  dim invariants=1  (control: <r>-invariants 9)
+p=11: |PSL_2|=660  dim H^1=111  dim invariants=1  (control: <r>-invariants 35)
+p=13: |PSL_2|=1092  dim H^1=183  dim invariants=1  (control: <r>-invariants 59)
+M=2: |SL_2(Z/M)|=6  #Hom(.,Z/2)=2
+M=3: |SL_2(Z/M)|=24  #Hom(.,Z/2)=1
+M=4: |SL_2(Z/M)|=48  #Hom(.,Z/2)=2
+M=5: |SL_2(Z/M)|=120  #Hom(.,Z/2)=1
+M=7: |SL_2(Z/M)|=336  #Hom(.,Z/2)=1
+M=8: |SL_2(Z/M)|=384  #Hom(.,Z/2)=2
+M=9: |SL_2(Z/M)|=648  #Hom(.,Z/2)=1
+M=4: #Hom(.,Z/4)=4 ; M=3: #Hom(.,Z/3)=3
+RESULT: PASS

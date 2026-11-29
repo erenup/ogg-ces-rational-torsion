@@ -1,0 +1,19 @@
+[ok  ] Y1 [Yang2, Table 1] row 21: class number 2 . 7 . 13, cyclic
+[ok  ] Y2 [Yang2, Table 1] row 20: class number 2^2 . 5 (printed 22 . 5), cyclic
+[ok  ] Y3 [Yang2, Table 1] row 25: 5 . 71 . 641, cyclic
+[ok  ] Y4 [Yang2, Table 1] row 49: 7^3 . 113 . 2437 . 1940454849859, [7, 26183855453442042671]
+[ok  ] Y5 [Yang2, Section 1] question (1) as quoted
+[ok  ] Y6 [Yang2, Proposition 3] = [Yang, Lemma 2]: order (c,N) B2(ag/(c,N))/2 at a cusp a/c
+[ok  ] Y7 [Yang2, Proposition 2] = [Yang, Corollary 3]; odd N reduction to sum g^2 e_g = 0 mod N
+[ok  ] Y8 [Yang2, Proposition 1] = [Yang, Corollary 2]: E_{g+N} = E_{-g} = -E_g
+[ok  ] Z1 [DEHMZ, Table 2]: 21 -> [364]
+[ok  ] Z2 [DEHMZ, Table 2]: 20 -> [60]
+[ok  ] Z3 [DEHMZ, Table 2]: 25 -> [227555]
+[ok  ] Z4 [DEHMZ, Table 2]: 49 -> [7,52367710906884085342]
+[ok  ] Z5 [DEHMZ, Remark 4.20]: X1(20): infinity-cusps give [20], J1(20)(Q) = [60]; similar for X1(21)
+[ok  ] Z6 [DEHMZ, 6.2]: J1(21)(Q) cyclic of order 364; rational cusps generate the subgroup of order 364/2; 6 rational cusps
+[ok  ] Z7 [DEHMZ, Theorem 4.13] for N <= 55, N != 54; [DEHMZ, Conjecture 4.15] for every N
+[ok  ] Z8 [DEHMZ, Definitions 4.7, 4.8]: Cl^c_Q = Div^{0,c}_Q / principal
+[ok  ] negative control rejected: Z9 [DEHMZ, Table 2]: 21 -> [182]
+[ok  ] negative control rejected: Y9 [Yang2, Table 1] row 21 has class number 364
+RESULT: PASS (16 checks, 2 negative controls)

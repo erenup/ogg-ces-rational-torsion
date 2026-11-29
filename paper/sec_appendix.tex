@@ -1,0 +1,107 @@
+\section{The computation behind \texorpdfstring{Proposition~\ref{prop:ppindex}}{Proposition 14.9}}\label{app:ppindex}
+
+This appendix describes the computation of the groups of Proposition~\ref{prop:ppindex} in a form in which it
+can be repeated with any computer algebra system. The notation is that of Section~\ref{sec:j1pp}. Let $N=p^2$
+with a prime $p\ge5$, and put $n=(N-1)/2$ and $k=(p+1)/2$.
+
+\emph{Generators.} Let $e_g$ be the $g$-th basis vector of $\Z^n$. The lattice $\Lambda_N$ of
+\eqref{eq:ppLambda} is the kernel of the homomorphism $\Z^n\to\Z/12\times\Z/N$,
+$m\mapsto(\sum_gm_g,\sum_gg^2m_g)$. The image $(1,1)$ of $e_1$ has order $12N$; so this homomorphism is
+surjective, and $\Lambda_N$ has index $12N$ in $\Z^n$. Hence the vectors
+\[ b_1=12N\,e_1,\qquad b_g=e_g-c_g\,e_1\quad(2\le g\le n), \]
+where $c_g$ is the integer with $0\le c_g<12N$, $c_g\equiv1\bmod12$ and $c_g\equiv g^2\bmod N$, form a basis of
+$\Lambda_N$: they lie in $\Lambda_N$, and they span a lattice of index $12N$ in $\Z^n$. By
+Lemma~\ref{lem:ppunits} the divisors of the functions
+\[ u_{b_1}=E_1^{12N},\qquad u_{b_g}=E_g\,E_1^{-c_g}\quad(2\le g\le n), \]
+with the functions $E_g$ for the representatives $1\le g\le n$ fixed in Section~\ref{ss:ppunits}, form a basis of
+the group $\mathcal P$ of principal $G_\Q$-stable cuspidal divisors. Any other basis of $\Lambda_N$ can be used
+instead: the groups below, and the absolute values of the determinants, do not depend on the basis.
+
+\emph{The divisor map.} By Section~\ref{ss:ppcusps} the $G_\Q$-orbits of cusps of $X_1(N)$ are the following
+$n+1$ sets: the set $Z_0$ of the $p(p-1)/2$ cusps $[x,y]$ with $p\nmid y$; for $1\le x\le k-1$ the set $Z_x$ of
+the $p-1$ cusps $[x',y]$ with $\gcd(y,N)=p$ and $x'\equiv\pm x\bmod p$; and the $p(p-1)/2$ rational cusps
+$[x,0]$, $1\le x\le n$, $p\nmid x$. The orbits $Z_0,\dots,Z_{k-1}$ are the orbits $O_1,\dots,O_k$ of
+Section~\ref{ss:ppindex}. We write $Z_0$, $Z_x$ also for the sum of the cusps of the orbit, and $Z_\infty$ for
+the sum of the rational cusps. As $B(1-t)=B(t)$, the order \eqref{eq:pporder} of $E_g$ is the same at all cusps
+of an orbit, and for $m\in\Lambda_N$
+\begin{equation}\label{eq:appdiv}
+\divv(u_m)=\ord_{Z_0}(u_m)\,Z_0+\sum_{x=1}^{k-1}\ord_{Z_x}(u_m)\,Z_x+\sum_x\ord_{[x,0]}(u_m)\,[x,0],
+\end{equation}
+\begin{gather*}
+\ord_{Z_0}(u_m)=\frac1{12}\sum_gm_g,\qquad\ord_{Z_x}(u_m)=\frac p2\sum_gm_g\,B(\{xg/p\}),\\
+\ord_{[x,0]}(u_m)=\frac N2\sum_gm_g\,B(\{xg/N\}),
+\end{gather*}
+where $g$ runs over $1\le g\le n$. For example, the coefficients of $\divv(u_{b_1})$ are $N$ at $Z_0$,
+$p\,(6x^2-6px+p^2)$ at $Z_x$, and $6x^2-6Nx+N^2$ at $[x,0]$.
+
+\emph{The matrices.} Let $D_N$ be the integer matrix with $n$ rows and $n+1$ columns whose $i$-th row consists
+of the coefficients of $\divv(u_{b_i})$ in \eqref{eq:appdiv}; the columns belong to $Z_0,Z_1,\dots,Z_{k-1}$,
+followed by the rational cusps $[x,0]$ in increasing order of $x$. Every row has degree $0$: its scalar product
+with the vector of the numbers of elements of the orbits vanishes. Three square matrices are derived from $D_N$.
+The matrix $M_N$, of size $n$, is $D_N$ without its last column. Unimodular row operations transform $D_N$ into a
+matrix of the form
+\[ \begin{pmatrix}H_N&*\\0&R'_N\end{pmatrix}, \]
+in which $H_N$ is a nonsingular square matrix of size $k$; this is possible because the first $k$ columns of
+$D_N$ have rank $k$. The matrix $R_N$, of size $n-k$, is $R'_N$ without its last column.
+
+\emph{The groups.} A $G_\Q$-stable cuspidal divisor of degree $0$ is determined by its coefficients at the
+orbits other than the last rational cusp, and these coefficients are arbitrary. Hence
+\[ C^{\rat}(N)\isom\Z^n/\Z^nM_N, \]
+where $\Z^nM_N$ is the lattice spanned by the rows of $M_N$. The lattice $\mathrm{pr}(\mathcal P)$ of
+\eqref{eq:ppindex} is spanned by the rows of the first $k$ columns of $D_N$, hence by the rows of $H_N$; so
+\[ C^{\rat}(N)/C^\infty(N)\isom\Z^k/\Z^kH_N. \]
+As $H_N$ is nonsingular, the rows of $(0\ \ R'_N)$ form a basis of the group of principal divisors supported on the
+rational cusps, and a divisor of degree $0$ supported on the rational cusps is determined by its coefficients at
+the rational cusps other than the last one; so
+\[ C^\infty(N)\isom\Z^{n-k}/\Z^{n-k}R_N. \]
+The invariant factors of the three groups are the diagonal entries different from $1$ of the Smith normal forms
+of $M_N$, $H_N$ and $R_N$. In particular
+\begin{gather*}
+|C^{\rat}(N)|=|\det M_N|=|\det H_N|\cdot|\det R_N|,\\
+[C^{\rat}(N):C^\infty(N)]=|\det H_N|,\qquad|C^\infty(N)|=|\det R_N|.
+\end{gather*}
+
+\emph{Results.} The sizes $n$, $k$, $n-k$ of the three matrices and the invariant factors are as follows.
+\[ \renewcommand{\arraystretch}{1.15}
+\begin{array}{r|rrr|l|c|l}
+N&n&k&n-k&M_N&H_N&R_N\\\hline
+25&12&3&9&227555&\text{none}&227555\\
+49&24&4&20&7,\ 52367710906884085342&2&7,\ 26183855453442042671\\
+121&60&6&54&11,\ 121,\ 605,\ 5\nu&25&11,\ 121,\ 121,\ \nu
+\end{array} \]
+Here $\nu$ is the integer with $81$ digits
+\begin{align*}
+\nu={}&16124250474926726768381671787269819982773\\
+&2769529077149551713640748318220623184795.
+\end{align*}
+So $C^{\rat}(121)\isom\Z/11\times\Z/121\times\Z/605\times\Z/5\nu$ and
+$C^\infty(121)\isom\Z/11\times\Z/121\times\Z/121\times\Z/\nu$, and the quotient is cyclic of order $25$.
+
+\emph{Checks.} The following facts can be used to check an independent computation.
+
+(1) The matrix $D_N$ has rank $n$, and its first $k$ columns have rank $k$.
+
+(2) $|\det M_{25}|=|\det R_{25}|=227555=5\cdot71\cdot641$ and $|\det H_{25}|=1$;
+$|\det R_{49}|=183286988174094298697=7^3\cdot113\cdot2437\cdot1940454849859$ and $|\det H_{49}|=2$;
+$|\det R_{121}|=11^5\,\nu$ and $|\det H_{121}|=25$. The exact powers of $5$ dividing $|\det R_{121}|$ and
+$|\det M_{121}|$ are $5$ and $5^3$.
+
+(3) For $N=25$, $49$, $121$ the number $|\det R_N|$ agrees with the class number formula
+\cite[Theorem A]{Yang2}, which for $N=p^2$ gives
+\[ |C^\infty(N)|=p^{\,p-2}\prod_\chi\tfrac14B_{2,\chi},\qquad B_{2,\chi}=N\sum_{a=1}^{N-1}\chi(a)\,B(a/N), \]
+the product being taken over the even non-principal Dirichlet characters $\chi$ modulo $N$. The level $N=121$
+is beyond the range $N\le100$ of \cite[Table 1]{Yang2}.
+
+(4) In the coordinates $(v_0,\dots,v_{k-1})$ belonging to $Z_0,\dots,Z_{k-1}$, the lattice
+$\mathrm{pr}(\mathcal P)=\Z^kH_N$ is $\Z^3$ for $N=25$; it consists of the $v$ with
+$v_0+v_1+v_2+v_3\equiv0\bmod2$ for $N=49$; and for $N=121$ it consists of the $v$ with
+\[ 20v_0+16v_1+6v_2+11v_3+21v_4+v_5\equiv0\bmod25. \]
+So for $N=121$ the class of $Z_0-Z_\infty$ has order $5$ in $C^{\rat}(N)/C^\infty(N)$, and for $1\le x\le5$ the
+class of $Z_x-10\,[1,0]$ generates this group.
+
+(5) The vector $m=(1,\dots,1)$ lies in $\Lambda_N$, $u_m=\eta(z)/\eta(Nz)$, and \eqref{eq:appdiv} gives
+$\divv(u_m)=\tfrac{N-1}{24}\,(Z_0-Z_\infty)$; the factor $(N-1)/24$ is $1$, $2$, $5$ for $N=25$, $49$, $121$.
+
+The Smith normal forms of $M_N$, $H_N$ and $R_N$ for $N=25$, $49$, $121$ are computed in exact integer
+arithmetic by the script \verb|check_ppower_index.py|. The exact verification scripts accompany this paper in its
+repository.

@@ -1,0 +1,40 @@
+   X_0(49): mu=56 nu2=0 nu3=2 nu_inf=8 genus=1
+PASS X_0(49) has index 56 and genus 1
+PASS eta(z)/eta(49z): sum r=0, sum d r = 0 mod 24, sum (N/d) r = 0 mod 24, prod d^r a rational square
+   order of eta(z)/eta(49z) at the cusps of level 1, 7, 49: ['2', '0', '-2']
+PASS div(eta(z)/eta(49z)) = 2(0) - 2(oo) on X_0(49) (level-7 cusps: order 0)
+PASS [SL2(Z): +-Gamma_1(49)] = 1176, [SL2(Z): Gamma_0(49)] = 56, degree 21
+PASS X_1(49) has 60 cusps, X_0(49) has 8
+PASS projection to X_0(49) well defined; sum of ramification indices over each cusp of X_0(49) is 21
+PASS unramified over 0 and oo: 21 cusps of width 49 over 0, 21 of width 1 over oo
+PASS Z_0 is one G_Q-orbit (gcd(y,49)=1); Z_oo is the set of the 21 rational cusps [x,0]
+PASS over each of the 6 level-7 cusps of X_0(49): 3 cusps of X_1(49), each with e = 7
+PASS m = (1,...,1) lies in Lambda_49 and the q-exponent of u_m is -2 = (1-49)/24
+PASS prod_g E_g = q^-2 prod_{49 not | n}(1-q^n) = eta(z)/eta(49z) up to q^400 (exact)
+PASS div(u_m) = 2(Z_0 - Z_oo) on X_1(49) by eq:pporder (= pi^* div(eta(z)/eta(49z)))
+PASS pi_*(Z_0 - Z_oo) = 21((0) - (oo)); gcd(21, 2) = 1
+   N=49: C^rat = [7, 52367710906884085342]  C^oo = [7, 26183855453442042671]  Z^k/pr(P) = [2]
+PASS N=49: C^rat(49) = Z/7 x Z/52367710906884085342 and |C^rat| = |det|
+PASS N=49: C^oo(49) = Z/7 x Z/26183855453442042671 (kernel of pr computed exactly)
+PASS N=49: Z^4/pr(P) = Z/2 and |C^rat| = |C^oo| * |Z^4/pr(P)|
+PASS N=49: 7^3*113*2437*1940454849859 = 7*26183855453442042671 = |C^oo(49)|, odd
+PASS N=49: pr(Z_0 - Z_oo) = (1,0,0,0) is not in pr(P), and (2,0,0,0) is
+   N=49: parity functionals vanishing on pr(P) (coordinates: O_1, O_{7,1}, O_{7,2}, O_{7,3}): [[1, 1, 1, 1]]
+PASS N=49: exactly one nonzero parity functional vanishes on pr(P), and it is odd on (1,0,0,0)
+PASS N=49: on Lambda_49, sum of orders at the non-rational orbits = 2 sum_{7|g} m_g - 2 (sum m)/12 (even)
+PASS N=49: every rational cusp of X_1(49) maps to oo of X_0(49) (pi_* kills C^oo(49))
+   N=25: C^rat = [227555]  C^oo = [227555]  Z^k/pr(P) = []
+PASS N=25: C^rat(25) = C^oo(25) = Z/227555, pr(P) = Z^3
+   N=121: |C^rat| = 649206665809356068193659155752897944511404756635685100311325838903934943739613360488625  Z^k/pr(P) = [25]
+   N=121: C^rat = [11, 121, 605, 806212523746336338419083589363490999138663847645385747758568203741591103115923975]
+   N=121: C^oo  = [11, 121, 121, 161242504749267267683816717872698199827732769529077149551713640748318220623184795]
+PASS N=121: C^rat(121)/C^oo(121) = Z/25 (cyclic), |C^rat| = 25 |C^oo|
+-- negative controls (each must be detected) --
+PASS NC: eta(z)/eta(7z) fails the (Lig) condition sum d r = 0 mod 24
+PASS NC: a claimed even order 2*|C^oo(49)| is rejected
+PASS NC: invariant factors of diag(2,3,4,0) are [2, 12, 0]; of [[2,4],[6,8]] are [2, 4]
+PASS NC: lattice membership: (1,1) not in span{(2,0),(0,2)}, (2,2) is
+PASS NC: N=25: (1,0,0) lies in pr(P) (no 2-torsion obstruction there)
+PASS NC: m = e_1 gives a non-integral divisor (order 1/12 on Z_0)
+PASS NC: a series identity with one factor removed fails
+RESULT: PASS (30 checks)

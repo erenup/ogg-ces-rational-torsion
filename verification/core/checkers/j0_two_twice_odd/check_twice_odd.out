@@ -1,0 +1,10 @@
+PASS C8 Gamma_0(2): 400 elements reduced to ±T^k by T and L = (1 0; 2 1); eps = L T^-1 = (1 -1; 2 -1), eps^2 = -1
+PASS C8 G_2 = {c = 0 mod 2} in SL_2(Z/16): order 1024, [D_3, T] = T^8, abelianisation of order 32 = Z/8 (T) x Z/4 (eps)
+PASS C8 G_2 = {c = 0 mod 2} in SL_2(Z/32): order 8192, [D_3, T] = T^8, abelianisation of order 32 = Z/8 (T) x Z/4 (eps)
+PASS C8 character of (eta(z)/eta(2z))^3 on Gamma_0(2): multiplicative on 1600 products, value zeta_8^-1 at T, +1 at eps; psi_2(eps) = i^1
+PASS C8 the characters of (eta(z)/eta(2z))^3 and psi_2 generate all of mu_8 x mu_4 (32 elements)
+PASS C8 pattern of prod_S (eta(m_S z)/eta(2 m_S z))^(3(-1)^|S|) is [n odd] prod [r^2 does not divide n]
+PASS C8 SL_2(F_2): the lower triangular subgroup has index 3 and generates the group together with T
+PASS C8-control SL_2(Z/16) has abelianisation of order 4 (not 32)
+PASS C8-control on 394 elements of Gamma(4): psi_2 is trivial, the character of (eta(z)/eta(2z))^3 is non-trivial on 294
+ALL PASS
