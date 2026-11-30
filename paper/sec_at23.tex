@@ -1,0 +1,124 @@
+\section{Two and three dividing a composite level}\label{dm:sec:factor}
+
+\begin{theorem}\label{dm:thm:factor}
+Let $\ell\in\{2,3\}$ divide $N$, and suppose $N$ is not a power of $\ell$. Then
+\[
+ A^1_\ell(N)=\Q^\times\,U^1(N)\,\cF_1(N)^{\times\ell}.
+\]
+\end{theorem}
+
+We first keep an auxiliary prime $m\ge5$ in the level and call it the marker. It has two roles: every lower
+curve still has first level at least five, and none of the indices used to specify a signed pattern lies in the zero
+class. Two fresh marker primes will remove this auxiliary restriction at the end.
+
+Fix $h=\ell^v$, $v\ge1$. Write $B=hD$ with $(\ell,D)=1$. For a set $I$ of prime divisors of $D$ put
+$d_I=\prod_{r\in I}r$, $\alpha_I=d_I\bmod\ell$ and $M=Bd_I$. Call a pattern $I$-depleted if $U_r e=0$ for each $r\in I$;
+call $n$ free of $I$ if $(n,d_I)=1$. We use $D_I$ for successive normalized depletions of a function
+and $P_I=\prod_{r\in I}(r-B_rU_r)$ for their action on patterns. By Lemma~\ref{mx:lem:depletion},
+$(P_I e)_n=\alpha_I e_n$ on free indices. Conversely, if $U_r e=0$ and $r\nmid k$, then
+$e_{rk}=-e_k/r$ and $e_{r^a k}=0$ for $a\ge2$. Thus free indices determine an $I$-depleted pattern.
+
+Call the indices with exact $\ell$-adic valuation $j$, $0\le j<v$, the $j$th $\ell$-adic layer; the multiples
+of $h$ form the terminal layer.
+
+On $\G_1(B)$ the signed columns of Lemma~\ref{mx:lem:yang} realise any table of exponents in
+$\F_\ell$ on the nonzero signed classes modulo $B$, extended by zero at the zero class. Take integral
+lifts of the entries and use the unsquared eta quotient at $B/2$ when $B$ is even. The character of
+the resulting product has finite order. Raising it to an integer congruent to one modulo $\ell$ and
+divisible by the prime-to-$\ell$ part of that order leaves the pattern unchanged and makes the character
+$\ell$-primary. For such a product $Y$ and nonempty $I$, $D_IY$ is an invariant rational unit on
+$\GBM{B}{Bd_I}$: the very first depletion kills the character by Lemma~\ref{mx:lem:depletion}.
+
+\begin{proposition}\label{dm:prop:marked}
+Suppose $I$ contains a prime $m\ge5$. For every $g\in A_\ell(\GBM BM)$ with $I$-depleted pattern
+there is a signed column product $Y$ of $\ell$-primary character at level $B$ such that
+\[
+ \pat(g)=P_I\pat(Y).
+\]
+\end{proposition}
+When every prime of $D$ has been depleted, we compare the successive $\ell$-adic layers and apply the terminal
+jump to the last layer. Otherwise we isolate indices with a prescribed set of prime divisors and apply the descent of
+Proposition~\ref{ds:prop:away} only to those primes; the marker remains in the level throughout.
+\begin{proof}
+Induct on $\prod_{r\mid D,\ r\notin I}r^{\ord_r B}$. Suppose first that this product is one, so
+$M=B\operatorname{rad}(D)$. At depth $j<v$ let $b$ be the invariant residual function and suppose
+$e=\pat(b)$ is supported on multiples of $t=\ell^j$; start with $b=g$, $j=0$. The free indices at
+exactly this depth are $tk$ with $(k,M)=1$. Here $\ell^v$ exactly divides both levels; since $m\mid B$,
+the invariant residual and all its diamond translates have divisible coarse orders and satisfy
+Lemma~\ref{tl:lem:hecke}. Lemma~\ref{tl:lem:layer} therefore shows that $e_{tk}$ depends only on
+$\pm k\bmod B/t$. Place $e_{tk}/\alpha_I$ on the corresponding signed classes of $tk\bmod B$, and zero
+elsewhere. Divide $b$ by $D_I$ of a level-$B$ product with this table. This removes exactly the specified
+layer on free indices. Stripping primes of $I$ preserves $\ell$-adic depth, so the residual is supported
+on multiples of $\ell^{j+1}$ everywhere. It is still invariant and $I$-depleted.
+
+Put $C=D\operatorname{rad}(D)$. At depth $v$, this is the terminal layer. Apply Proposition~\ref{cy:prop:jump}(1): up to a rational
+constant and an $\ell$th power on the source, the residual is $(w_\ell^{i_\ell} f_*)(hz)$ with
+$f_*\in A_\ell(\GBM DC)$. Lemma~\ref{cy:lem:obstruction} supplies the continuous and finite-level
+cohomology input, including the order-four mixed character at $\ell=2$. Lemmas~\ref{mx:lem:operators}
+and~\ref{lem:Z} give the residual pattern as $B_h\pat(w_\ell^{i_\ell} f_*)$.
+Since $B_h$ is injective and commutes with $U_r$ for $r\in I$, it is the \emph{product}
+$w_\ell^{i_\ell} f_*$ that is depleted on the target.
+
+For $(k,D)=1$, Lemma~\ref{tl:lem:hecke} on $\GBM DC$ expresses $\pat(f_*)_k$ as the first entry of
+$\pat(\langle k\rangle f_*)$. The diamond depends only on the signed class of $k\bmod D$. The target
+has no elliptic stabilizers since $m\mid D$, and every prime dividing $k$ is prime to the target level $DC$,
+including $\ell$, so the Hecke relation applies at each such prime.
+The column $w_\ell$ has the same signed dependence. Thus the remaining free entries at $hk$, divided
+by $\alpha_I$, specify a table on signed classes modulo $B$; none is the zero class since $m\nmid k$.
+Lift it at level $B$, extending by zero elsewhere, and deplete at $I$. Equality on free indices gives
+equality everywhere. Multiplying the column products proves the base case.
+
+Now let $J$ be the nonempty set of prime divisors of $D$ outside $I$. Use the exact-support induction
+of the proof of Lemma~\ref{aw:lem:blocks}, with $h$ fixed; call the primes in $J$ active for this induction,
+and process no prime equal to $\ell$.
+For clarity, let $S\subseteq J$ be the exact support to be treated among indices free of $I$, processing
+subsets in increasing cardinality. Write $Q=J\setminus S$, $I'=I\cup Q$, $R=\prod_{r\in S}r$.
+For the current parent function $b$, $D_Q b$ at $\GBM{B}{Bd_{I'}}$ has $I'$-depleted pattern equal
+to $\alpha_Q\pat(b)_n$ on indices free of $I'$. If such an index misses a prime of $S$, its strict-subset
+support has already been removed. Stripping primes of $I'$ preserves divisibility by $R$, so
+$\pat(D_Q b)$ is supported on $R\Z$ globally.
+
+Apply Proposition~\ref{ds:prop:away} once for each $r\in S$. At each step $r$ has the same exact
+exponent in both levels and the target first level is still divisible by $hm$. The proposition gives
+an invariant function at the lower level and an invariant rational root at the current level. Use the
+lower function at the next step: its shift is the preceding pattern, so it retains depletion at $I'$
+and support on multiples of all remaining primes of $S$. We obtain a function at the pair
+$(B/R,(B/R)d_{I'})$ whose pattern shifts by $B_R$ to $\pat(D_Q b)$. Its induction measure is
+$\prod_{r\in S}r^{\ord_r B-1}$, strictly smaller even when $S$ or $Q$ is empty.
+
+Let $Y'$ be the column product supplied there by induction. For any free parent index $n$ of exact
+support $S$, both $n$ and $n/R$ are free of $I'$. Hence
+\[
+ \alpha_Q\pat(b)_n=\alpha_{I'}\pat(Y')_{n/R},\qquad \pat(b)_n/\alpha_I=\pat(Y')_{n/R}.
+\]
+The signed class of $n\bmod B$ determines that of $n/R\bmod B/R$, however many additional factors
+from $S$ divide $n$. It also determines its exact support and is nonzero because $m\nmid n$. Lift the
+last table at the original level $B$, extending by zero outside this support. Divide the parent $b$ by
+the $I$-depletion of this lift, an invariant unit. No other free support changes. After the last subset,
+the residual is zero on all free indices, hence everywhere. The product of the parent lifts gives $Y$.
+\end{proof}
+
+Two fresh marker primes compare any pair of signed-congruent indices. This gives periodicity but does
+not determine the entry on the zero class; for that we use dilation by the entire level.
+\begin{proof}[Proof of Theorem~\ref{dm:thm:factor}]
+Let $f\in A^1_\ell(N)$ and $e=\pat(f)$. For each prime $m\ge5$ with $m\nmid N$, first restrict $f$
+to $\G_1(Nm)$, without changing its Fourier expansion. Then $D_m f$ is invariant on
+$\GBM{Nm}{Nm^2}$. Apply Proposition~\ref{dm:prop:marked} with $I=\{m\}$. On $m\nmid n$ both
+depletions multiply by $m$, so $e_n$ there depends only on $\pm n\bmod Nm$.
+
+Take $n_1\equiv\sigma n_2\pmod N$, $\sigma\in\{1,-1\}$. Choose distinct primes $m_1,m_2\ge5$ with
+$m_i\nmid Nn_i$. Since $\gcd(Nm_1,Nm_2)=N$, there exists a positive integer $n_0$ satisfying
+\[
+ n_0\equiv n_1\pmod{Nm_1},\qquad n_0\equiv\sigma n_2\pmod{Nm_2}.
+\]
+Neither marker divides $n_0$, so $e_{n_1}=e_{n_0}=e_{n_2}$. This comparison also allows the $n_i$
+to be multiples of $N$. The zero-class value remains free: the formal sequence $[N\mid n]$ passes every marked
+comparison. At level $Nm$ it is realised on $m$-free indices and is zero elsewhere, including at the zero class.
+
+Choose a signed product $Y$ of primary character matching $e$ on the nonzero classes modulo $N$.
+The pattern of $f/Y$ is supported on multiples of the whole level $N$.
+Proposition~\ref{cy:prop:jump}(2), with denominator $N$, gives $f=cY\kappa^\ell$ on $\G_1(N)$.
+Its character correction matches the character of $\kappa$ itself by an eigen-unit $u$ on this group;
+the resulting factors are $Yu^\ell\in U^1(N)$ and $(\kappa/u)^\ell\in\cF_1(N)^{\times\ell}$.
+This gives the required factorization; the reverse inclusion follows from the open orders of units and powers.
+\end{proof}

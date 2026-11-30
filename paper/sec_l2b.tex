@@ -41,9 +41,13 @@ not change exponents modulo $2$. We write $A'^{\tw}(N)$ for the $fv$ with $f\in 
 Let $g=fv\in A^{\tw}(N)$ and $r$ an odd prime.
 \begin{enumerate}
 \item[(a)] $g(rz)\in A^{\tw}(rN)$, and $\pat(g(rz))=B_r\pat(g)$.
-\item[(b)] If $r\mid N$: $g^{(r)}(z)=\prod_{j\bmod r}g(z+j/r)$ is a constant times an element of
-$A^{\tw}(\lcm(N,r^2))$ with pattern $B_rU_r\pat(g)$; and $g^\flat=g/g^{(r)}$ has pattern $(1-B_rU_r)\pat(g)$, which
-is killed by $U_r$ and agrees with $\pat(g)$ on the $n$ prime to $r$.
+\item[(b)] If $r\mid N$, then
+\[
+g^{(r)}(z)=\prod_{j\bmod r}g(z+j/r)
+\]
+is a constant times an element of $A^{\tw}(\lcm(N,r^2))$ with pattern $B_rU_r\pat(g)$. The quotient
+$g^\flat=g/g^{(r)}$ has pattern $(1-B_rU_r)\pat(g)$; this pattern is killed by $U_r$ and agrees with
+$\pat(g)$ at indices $n$ prime to $r$.
 \item[(c)] If $r^2\mid N$: $U_rg(z)=\prod_{j\bmod r}g((z+j)/r)$ is a constant times an element of $A^{\tw}(N/r)$,
 with pattern $U_r\pat(g)$, and $g^{(r)}(z)=(U_rg)(rz)$.
 \end{enumerate}
@@ -179,7 +183,7 @@ $\epsilon_s^8\in\cF_0(s)$, and $\epsilon_s\in\cL_\Q$; so $\theta_s$ is $2$-prima
 $-1$: $\theta_s=\psi_2^k\chi_s^\delta$, and $k\equiv(1-s)/2\bmod4$ from $\epsilon_s(z+1)=e^{2\pi i(1-s)/8}\epsilon_s(z)$.
 It remains to show $\delta=1$. If $s\equiv3\bmod4$: $\theta_s(-1)=1$ gives $(-1)^{(1-s)/2}\chi_s(-1)^\delta=1$, so
 $\delta=1$. If $s\equiv5\bmod8$ and $\delta=0$: $\theta_s=\psi_2^{(1-s)/2}=\sgn$, and $\epsilon_s/\gamma_3$ is
-$\G_0(s)$-invariant ($\gamma_3$ has the character $\sgn$, Lemma~\ref{lem:char2}(a)); but $\G_0(s)$ has an elliptic
+$\G_0(s)$-invariant ($\gamma_3$ has the character $\sgn$, Lemma~\ref{lem:char2}); but $\G_0(s)$ has an elliptic
 element of order $2$ fixing a point $z_0\in\SL_2(\Z)i$ \cite[Proposition 1.43]{Shi}, an invariant function has even
 order at $z_0$ (Lemma~\ref{lem:ell62}), and $\ord_{z_0}(\epsilon_s/\gamma_3)=-1$. If $s\equiv1\bmod8$ and
 $\delta=0$: $\theta_s=1$, so $\epsilon_s$ is invariant under $\G_0(s)$ with rational coefficients, and
@@ -380,8 +384,7 @@ $\pat(g)=\pat(v')$.
 Strong induction on $N'$. Let $I,L,g=fv$ be as in $S(N')$, $e=\pat(g)$.
 
 \emph{Step 1: $N'=1$.} If $I=\emptyset$: $L=1$, $v=1$, and $f\in A(1)=\Q^\times(j-1728)^\Z\Q(j)^{\times2}$; this is
-the case $a=0$ of Theorem~\ref{thm:l2G}, whose proof (the first sentence of the proof of that theorem) is
-elementary and uses neither (Maz) nor Ogg's theorem. As $\pat(j-1728)=0$ (beginning of Section~\ref{sec:l2a}),
+Lemma~\ref{lem:dyadicbase}. As $\pat(j-1728)=0$ (beginning of Section~\ref{sec:l2a}),
 $e=0=\pat(1)$. Let $I\ne\emptyset$. Then $r^2\mid L$ for $r\in I$, and $f\in A^\#(L)$ by Lemma~\ref{lem:ell65}; by
 Lemma~\ref{lem:H7}, $e_n$ depends only on $(\ord_rn)_{r\in I}$; and the relation
 $(U_re)_n=e_{nr}+[r\nmid n]e_n=0$ gives $e_{nr}=e_n$ for $r\nmid n$, $e_{nr}=0$ for $r\mid n$. Hence
@@ -431,6 +434,16 @@ then $\phi=\gamma_3\epsilon_{s_0}^2\in\cF_0(N)$ and $j-1728=\phi^2\epsilon_{s_0}
 $\epsilon_{s_0}^{-4}=(\eta(s_0z)/\eta(z))^{12}\in U(s_0)$. The consequences follow from Lemma~\ref{lem:kummer}.
 \end{proof}
 
+\begin{corollary}\label{thm:l2G}
+For every odd prime $r$ and every $a\ge0$:
+\[ A(r^a)=\Q^\times\,U(r^a)\,(j-1728)^\Z\,\cF_0(r^a)^{\times2}\qquad\text{and}\qquad
+A'(r^a)=\Q^\times\,U(r^a)\,\cF_0(r^a)^{\times2}. \]
+Consequently, for $a\ge1$, $J_0(r^a)(\Q)_{\tors}[2^\infty]=C_{r^a}(\Q)[2^\infty]=C(r^a)[2^\infty]$, $C(r^a)$ is
+$2$-saturated in $J_0(r^a)(\Q)$, and with Theorems~\ref{thm:l5} and~\ref{thm:l3}:
+$J_0(r^a)(\Q)_{\tors}=C_{r^a}(\Q)=C(r^a)$.
+\end{corollary}
+This is Theorem~\ref{thm:l2O} with $N=r^a$.
+
 \begin{proof}[Proof of Corollary~\ref{cor:ell2}]
 By Theorem~\ref{thm:l2O}; at an elliptic point of order $2$ the order of a unit is $0$, that of $j-1728$ is $1$, and
 that of a square is even. For the reformulation: a divisor $Z=\sum_{x\in\mathcal S}x$ lies in
@@ -440,13 +453,8 @@ this is the condition $x_{\mathcal S}\in2J_0(N)(\Q)+C(N)$.
 \end{proof}
 
 \begin{remarks}\label{rem:l2O}
-(1) For $N=r$ prime the proof reads: $\pat(f)_n$ depends only on $\ord_r(n)$ (Hecke relations at all primes
-different from $r$, including $2$); dividing by $\epsilon_r^{x_0}$ makes the pattern vanish off the multiples of
-$r$; Lemma~\ref{lem:D2} gives $f=\epsilon_r^{x_0}g_1(rz)k^2$ with $g_1$ a rational eigenfunction of $\SL_2(\Z)$
-with even orders, hence of pattern $0$; and inside the proof of Lemma~\ref{lem:D2}, Step 4(iii) shows that the
-character of $f\epsilon_r^{-x_0}$ has trivial component at $r$, which forces $x_0=0$, because the component of
-$\theta_r$ at $r$ is $\chi_r$ (Lemma~\ref{lem:epsl}). So the $2$-primary part of Mazur's theorem
-$J_0(r)(\Q)_{\tors}=C(r)$ is reproved, not used.
+(1) For $a\ge2$ the equality $C_{r^a}(\Q)=C(r^a)$ was known \cite{GYYY,YY}.
+Corollary~\ref{thm:l2G} identifies their $2$-primary subgroups with $J_0(r^a)(\Q)_{\tors}[2^\infty]$.
 
 (2) For $\ell\ge5$ the obstruction to the descent is killed by a Galois element acting on $\mu_\ell$ by a scalar
 $\ne1$; for $\ell=3$ a norm of index prime to $3$ is used. Neither is available for $\ell=2$ and $r\,\|\,N$.

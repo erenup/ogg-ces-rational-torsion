@@ -1,16 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it using these metadata."
-title: "Rational torsion of modular Jacobians"
-version: 1.0
-date-released: 2026-11-29
+title: "Rational torsion of the modular Jacobians J0(N) and J1(N)"
+version: 2.0
+date-released: 2026-11-30
 authors:
-  - family-names: "Zhu"
-    given-names: "Wenqi"
-  - family-names: "Wei"
-    given-names: "Jingjing"
-  - family-names: "Zou"
-    given-names: "Kai"
+  - family-names: "Najman"
+    given-names: "Filip"
   - family-names: "Nie"
     given-names: "Ping"
+  - family-names: "Wei"
+    given-names: "Jingjing"
+  - family-names: "Zhu"
+    given-names: "Wenqi"
+  - family-names: "Zou"
+    given-names: "Kai"
 repository-code: "https://github.com/erenup/ogg-ces-rational-torsion"
 license: MIT

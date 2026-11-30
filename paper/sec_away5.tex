@@ -1,0 +1,147 @@
+\section{Large primes away from the level}\label{aw:sec}
+
+\begin{theorem}\label{aw:thm:factor}
+Let $N\ge1$ and let $\ell\ge5$ be a prime not dividing $N$. Then
+\[
+ A^1_\ell(N)=\Q^\times\,U^1(N)\,\cF_1(N)^{\times\ell}.
+\]
+\end{theorem}
+
+We first match a function's pattern rather than its divisor. Depletion separates
+indices according to which primes of the level divide them. On each such set,
+descent determines all the exponents, including those at indices divisible by
+high powers of a level prime. The following argument will also be used with
+units having a character.
+
+For $2\le B\mid N$, let $I$ be a set of prime divisors of $B$, put
+$d_I=\prod_{r\in I}r$, $\alpha_I=d_I\bmod\ell$, and take $M=Bd_I$. An index is \emph{free of
+$I$} if it is prime to $d_I$. For a pattern $e$, write
+$P_r e=(r-B_rU_r)e$ and $P_I=\prod_{r\in I}P_r$ as in
+Lemma~\ref{mx:lem:depletion}. Here $B_r$ inserts zeros
+off the multiples of $r$. Depletion at an active prime $r$ (one dividing $B$
+but not in $I$) changes the mixed level from $M$ to $\lcm(M,Br)=Mr$,
+even if $r^2\mid B$. On indices free of $I$, $P_I$ multiplies by $\alpha_I$.
+If $U_r e=0$, then for $r\nmid k$ one has
+\[
+ e_{rk}=-e_k/r,\qquad e_{r^j k}=0\quad(j\ge2).
+\]
+Thus a pattern killed by all $U_r$, $r\in I$, is determined by its entries
+free of $I$. A \emph{signed pattern of level $B$} means a function of the
+residue class modulo $B$ up to sign, zero on the class of $0$.
+
+\begin{lemma}[Exact support]\label{aw:lem:blocks}
+Suppose $\ell\nmid N$. On each $\GBM{B}{Bd_I}$, $B\ge2$, let
+$\mathcal E(B,I)$ be an additive group of patterns killed by $U_r$ for
+$r\in I$. Suppose the following conditions hold.
+\begin{enumerate}
+\item For every signed pattern $c$ of level $B$, $P_Ic$ belongs to
+$\mathcal E(B,I)$. When $I$ contains every prime of $B$, every member on
+indices free of $I$ is a function of the signed unit class modulo $B$.
+\item For active $r$, $P_r$ takes $\mathcal E(B,I)$ into
+$\mathcal E(B,I\cup\{r\})$. If $e\in\mathcal E(B,I)$ is supported on
+multiples of $r$ and $B/r>1$, then $e=B_r e'$ for some
+$e'\in\mathcal E(B/r,I)$.
+\item At $(B,I)=(r,\varnothing)$ with $r$ prime all patterns are signed
+patterns of level $r$; in particular one supported on $r$-multiples is zero.
+\end{enumerate}
+Then every member of $\mathcal E(B,I)$ is $P_Ic$ for a signed pattern $c$
+of level $B$.
+\end{lemma}
+
+The induction first orders the multiplicities of the active primes; within a fixed level it subtracts one block of free
+indices at a time.
+\begin{proof}
+Let $A$ be the active primes. Induct on $\prod_{r\in A}r^{v_r(B)}$. When
+$A$ is empty, extend the given function on unit classes by zero to the other
+classes and divide by $\alpha_I$ in $\F_\ell$. Depleting gives the prescribed
+entries on indices free of $I$, hence everywhere. At a prime with $I$ empty
+the assertion is already a hypothesis.
+
+Otherwise process the subsets $S$ of $A$ in order of increasing cardinality. Here the \emph{active support} of an index
+means the set of active primes dividing it.
+Let $e$ denote the residual pattern. At this step it vanishes on indices free
+of $I$ whose active support is any earlier subset of $A$. Put
+$J=A\setminus S$, $I'=I\cup J$, $R=\prod_{r\in S}r$. On indices free of
+$I'$ the pattern $P_J e$ equals $\alpha_J e$. If such an index misses a
+prime of $S$, its active support is a proper subset of $S$, so its entry is
+zero. This vanishing holds at \emph{every} index missing a prime of $S$:
+stripping single factors from $I'$ uses the free-index rule, and a repeated
+factor from $I'$ already forces zero.
+
+If $B/R>1$, descend successively at the primes of $S$. After each insertion
+of zeros the lower pattern is still supported on multiples of the remaining
+primes. At the end
+\[
+ P_J e=B_R e',\qquad e'\in\mathcal E(B/R,I').
+\]
+Indeed, descent at an active prime divides both entries of the mixed pair by $r$;
+$B_r$ commutes with every $U_s$ for $s\in I'$ and is injective. The lower
+active part is $\prod_{r\in S}r^{v_r(B)-1}$, strictly smaller than before,
+also when $S$ is empty. By induction $e'=P_{I'}c'$ for a signed pattern
+of level $B/R$. On a free index of exact support $S$, write $n=Rk$. Then
+\[
+ e_n=\alpha_J^{-1}e'_k=\alpha_I c'(k).
+\]
+This depends only on $n$ modulo $B$ up to sign: division by $R$ takes
+multiples of $R$ modulo $B$ to classes modulo $B/R$. In particular it is
+zero if $B\mid n$. If $B/R=1$, then $B=R$ is squarefree and $I=J$ is
+empty. Descend until a single prime remains. The pattern there is supported
+on its multiples, hence is zero by the prime hypothesis; the entries on the
+block in question are again zero.
+
+Extend $e_n/\alpha_I$ from this block by zero to all other signed classes
+modulo $B$. This is well defined: exact support on free indices depends only
+on the residue, and the value on the zero class has just been checked.
+Subtract the $I$-depletion of this signed pattern. It cancels the selected
+block and changes no other free block, including an earlier incomparable one.
+After the last subset the residual vanishes on free indices and hence on all
+indices. Adding the signed patterns gives the required $c$.
+\end{proof}
+
+We now use invariant units throughout. Their exponents may be restricted to
+multiples of $\lcm(12,2B)$, which is invertible modulo $\ell$; this is why
+the proof at large primes does not need a character correction.
+\begin{proof}[Proof of Theorem~\ref{aw:thm:factor}]
+At level one every finite irreducible factor of a function of $j$ occurs to
+an exponent divisible by $\ell$: at $0$ and $1728$ the analytic orders are
+multiplied by $3$ and $2$, respectively, both prime to $\ell$. Factorization
+in $\Q[j]$ gives a constant times an $\ell$-th power in $\Q(j)$. At prime
+level $p\ge5$ the assertion is Theorem~\ref{thm:j1}.
+
+Use for $\mathcal E(B,I)$ the $I$-depleted patterns of functions in
+$A_\ell(\GBM{B}{Bd_I})$. Every signed pattern is realized by a Yang
+product whose exponents are multiples of $\lcm(12,2B)$: on the class $B/2$
+for even $B$ its column has coefficient two, also invertible modulo $\ell$.
+The product is an invariant rational unit by Lemma~\ref{mx:lem:yang}, and its
+depleted product is an invariant rational unit at the stated mixed level.
+When $I$ contains all the primes of $B$, Lemma~\ref{tl:lem:hecke} gives the signed unit-class assertion
+on indices prime to $M=Bd_I$, including factors equal to $\ell$.
+Lemma~\ref{mx:lem:depletion} gives $P_r$; Proposition~\ref{ds:prop:away} gives
+\[
+ g(z)=c\,g_1(rz)h(z)^\ell,
+ \qquad g_1\in A_\ell(\GBM{B/r}{M/r}),\quad
+ h\in\cF_{\GBM{B}{M}}^\times
+\]
+when the pattern is supported on multiples of the active $r$. These give
+the first two hypotheses of Lemma~\ref{aw:lem:blocks}.
+
+For $B=p\ge5$ prime, Theorem~\ref{thm:j1} and integral generation of the
+prime-level rational units by Lemma~\ref{mx:lem:yang} give the third hypothesis.
+At $B=2,3$ the elementary calculation of Lemma~\ref{mx:lem:small} gives
+the unit-times-power conclusion for every $\ell\ne B$. There are only two
+cusps, and $(E_1^{(B)})^{12}$ has order $-1$ at $\infty$ by the product of
+Lemma~\ref{mx:lem:yang}; it therefore generates the units modulo constants.
+The pattern is signed here too.
+
+For $N\ge2$, take $B=N$ and $I=\varnothing$. The lemma supplies an invariant rational
+unit $u$ for which $f/u$ has zero pattern. Descend this quotient along the
+active primes. At each step the new pattern is zero since $B_r$ is
+injective. Stop at a prime $p\ge5$ if reached, using Theorem~\ref{thm:j1};
+otherwise descend to level one, where the assertion was proved above.
+All roots and any terminal unit pull back to rational functions at level
+$N$: if $R\mid N$, conjugation by $\mathrm{diag}(R,1)$ takes $\G_1(N)$ into
+$\G_1(N/R)$, the expansion substitutes $q^R$ for $q$, and a cusp pulls
+back to cusps. Multiplying the factorizations therefore gives the asserted
+invariant unit and invariant root. Conversely units have zero open orders
+and powers have orders divisible by $\ell$.
+\end{proof}

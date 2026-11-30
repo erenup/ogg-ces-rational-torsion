@@ -19,7 +19,7 @@ The proof of Theorem~\ref{thm:l2four} uses Sections~\ref{sec:l2b} and~\ref{sec:l
 $S(N')$ for odd $N'$ (Proposition~\ref{prop:ind2}) and for $N'\equiv2\bmod4$ (Proposition~\ref{prop:ind2M}) are
 the bases of the induction, and Lemma~\ref{lem:rateig2M} is used in Lemma~\ref{lem:idx2}. Through these it uses
 (CDT) (Lemma~\ref{lem:roots}), the Hecke relation at odd primes, and the Hecke relation at the prime $2$ at odd
-levels only. It does not use (Maz). New in this section are the $2$-primary characters of $\G_0(2^a)$
+levels only. It does not use Mazur's torsion theorem. New in this section are the $2$-primary characters of $\G_0(2^a)$
 (Lemma~\ref{lem:char2a}); the descent along $z\mapsto2z$ of index $2$ for functions that are depleted at an odd
 prime (Lemma~\ref{lem:idx2}); the observation that this is the only case in which the descent of index $2$ is
 needed (Proposition~\ref{prop:ind4}); and the exclusion of constant patterns (Lemma~\ref{lem:noconst}).
@@ -241,8 +241,12 @@ Lemma~\ref{lem:compr} uses no statement $S(\cdot)$; so there is no circularity i
 Lemma~\ref{lem:noconst} in the induction below.
 
 \begin{lemma}[The operator $U_2$]\label{lem:U2}
-Let $4\mid L$ and $g=Fv\in A^{\tw}(L)$. Then $U_2g(z):=g(z/2)\,g((z+1)/2)$ is a constant times an element of
-$A^{\tw}(L/2)$, and $\pat(U_2g)_n=[n\text{ odd}]\pat(g)_n$.
+Let $4\mid L$ and $g=Fv\in A^{\tw}(L)$. Define
+\[
+U_2g(z):=g(z/2)\,g((z+1)/2).
+\]
+Then $U_2g$ is a constant times an element of $A^{\tw}(L/2)$, and
+$\pat(U_2g)_n=[n\text{ odd}]\pat(g)_n$.
 \end{lemma}
 \begin{proof}
 $U_2F$ is the norm of $F(z/2)$ from $\G_0(L/2)\cap\G^0(2)$ to $\G_0(L/2)$ (index $2$, coset representatives $1$

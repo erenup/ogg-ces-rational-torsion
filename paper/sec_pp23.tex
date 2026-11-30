@@ -1,0 +1,36 @@
+\section{Powers of two and three}\label{pt:sec:powers}
+
+At $N=p\in\{2,3\}$ the distinction between coarse and analytic orders is given by
+Lemma~\ref{mx:lem:small}. At $N=p^a\ge5$ the primes away from $p$ are covered by
+Theorems~\ref{aw:thm:factor} and~\ref{as:thm:factor}. We treat the prime of the level at higher powers.
+
+\begin{theorem}\label{pt:thm:powers}
+Let $N=p^a$, $p\in\{2,3\}$, $a\ge2$ and $\ell=p$. Then
+\[
+ A^1_\ell(N)=\Q^\times\,U^1(N)\,\cF_1(N)^{\times\ell}.
+\]
+\end{theorem}
+Here the $j$th $p$-adic layer consists of the nonzero signed classes represented by $p^j k$ with $p\nmid k$;
+the multiples of $N$ form the terminal layer. The proof matches these layers, then uses dilation by the whole
+level to supply a root and the two turns to make that root invariant.
+\begin{proof}
+There are no elliptic stabilizers: a lift of one would have trace $0$ or $\pm1$ and trace $2\bmod N$,
+which is impossible for $N\ge4$. Begin with $f\in A^1_\ell(N)$ and divide successively by signed column
+products to remove depths $j=0,\ldots,a-1$. All normalized diamond translates of each residual are
+invariant functions times signed eigen-units, so Lemma~\ref{tl:lem:hecke} gives transport for them,
+also when $N=4$. For a residual supported on $p^j\Z$, Lemma~\ref{tl:lem:layer} shows that its
+values at $p^jk$ for $p\nmid k$ depend only on
+$\pm k\bmod N/p^j$. Lift these values to integers and put them as exponents on the columns indexed by
+$\pm p^jk\bmod N$, putting zero elsewhere. By Lemma~\ref{mx:lem:yang} their patterns are the disjoint
+indicators of this layer.
+At the last nonzero layer for $p=2$ use the unsquared eta singleton, which contributes one copy, not two.
+At each step raise the product to a power congruent to one modulo $p$ and divisible by the prime-to-$p$
+part of its character order. This preserves its pattern and makes its character primary. Division gives
+the next residual, now supported on
+$p^{j+1}\Z$, without changing any deeper layer. At each stage the residual is an invariant function times an
+integral-series eigen-unit.
+
+Write $Y$ for the product removed. Now $f/Y$ is supported in pattern on multiples of the whole level
+$N=p^a$, and $Y$ has primary character. The terminal jump in Proposition~\ref{cy:prop:jump}(2) gives the
+invariant unit-times-power factorization of $f$. The other inclusion follows by taking open orders.
+\end{proof}

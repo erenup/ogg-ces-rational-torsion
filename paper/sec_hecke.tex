@@ -1,7 +1,7 @@
 \section{The Hecke relation}\label{sec:hecke}
 
-In this section $\G$ is $\G_0(N)$, $N\ge1$ arbitrary, or $\G_1(p)$ with $p\ge5$ a prime. The modifications for
-$\G_1(p^a)$, $a\ge2$, are given in Section~\ref{ss:ppcusps}.
+In this section $\G$ is $\G_0(N)$, $N\ge1$ arbitrary, or $\G_1(p)$ with $p\ge5$ a prime. The curves $X_1(N)$
+of arbitrary level and the mixed curves are treated in Lemmas~\ref{mx:lem:cusps} and~\ref{tl:lem:hecke}.
 
 \subsection{Diamond operators and cusps}\label{ss:diamond}
 For $\G=\G_0(N)$ put $\langle d\rangle=1$ for all $d$. For $\G=\G_1(p)$ and $d\in(\Z/p)^\times$ choose
@@ -133,6 +133,13 @@ $\langle r\rangle f\in A'_\ell(\G)$.
 \end{proof}
 
 \subsection{The case \texorpdfstring{$\ell=r=2$}{l = r = 2}}\label{ss:H2}
+At $r=\ell=2$ step (2) of the proof above is not available in general: the reduction modulo $2$ need not be
+injective on $J_\G(\Q)_{\tors}$ (for instance $J_0(15)(\Q)$ has order $8$ and $J_0(15)(\F_2)$ has order $4$).
+The lemma is proved by the following local argument, which gives the identity of patterns without asserting
+that the point $(T_2-\langle2\rangle_*-2)P$ is zero. It applies to $\G_0(N)$ and to $\G_1(p)$, and
+Lemma~\ref{tl:lem:hecke} applies it to the mixed curves. (On the curves $X_1(N)$ with $N$ odd, step (2) does
+hold at $r=\ell=2$, by Corollary~\ref{rd:cor:hecke}; this second route is not used in the sequel.)
+
 Let the level be odd, $X$ the smooth proper model of $X_\G$ over $\Z_2$ and $J=\Pic^0_{X/\Z_2}$. We use two
 standard facts.
 \begin{itemize}
@@ -192,9 +199,12 @@ and $s$ is a unit because $u$ and $1-4\beta$ are.
 \end{proof}
 
 \begin{lemma}\label{lem:L2}
-Let $\xi\in\Frac(\Z_2[[q]])^\times$ with decomposition $\xi=c\,q^b(\pi_1/\pi_2)^2V$ $(\pi_i$ distinguished$)$, and
-suppose $\xi=1+4w$ with $w$ in the localisation $\cO_q$ of $\Z_2[[q]]$ at the prime ideal $(2)$. Then $V$ is a
-square in $1+q\Z_2[[q]]$.
+Let $\xi\in\Frac(\Z_2[[q]])^\times$ and write
+\[
+\xi=c\,q^b(\pi_1/\pi_2)^2V,
+\]
+where $\pi_1$ and $\pi_2$ are distinguished. Suppose also that $\xi=1+4w$ for some $w$ in the localisation $\cO_q$
+of $\Z_2[[q]]$ at the prime ideal $(2)$. Then $V$ is a square in $1+q\Z_2[[q]]$.
 \end{lemma}
 \begin{proof}
 $q$ is a unit of $\cO_q$. Write $\pi_i=q^{d_i}\omega_i$; then $\omega_i\in1+2\cO_q$ (the lower coefficients of a
