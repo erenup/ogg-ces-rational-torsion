@@ -1,0 +1,156 @@
+\section{Translation, generation and Hecke transport}\label{tl:sec:tools}
+
+\begin{lemma}\label{tl:lem:translate}
+Let $g\in A_\ell^{\tw}(\GBM BM)$, $B\mid M$, and let $d>1$ be an integer. If
+$\pat(g)_n=0$ whenever $d\nmid n$, then $g(z+1/d)/g(z)\in\cL^{\times\ell}$.
+\end{lemma}
+The proof uses the order $d$ of the translation root of unity, so the translation denominator
+need not be prime.
+\begin{proof}
+In the proof of Lemma~\ref{lem:roots} replace the prime denominator throughout by $d$.
+Here are the hypotheses and substitutions that change. Write $g=fv=cq^\nu W_g(q)$ as in
+Definition~\ref{def:tw}. Splitting the Euler exponents by $d\mid n$ gives
+$\up_\ell(g)=V_0(q^d)H(q)^\ell$ with both series integral over $\Z_\ell$ and normalized.
+Translation conjugates $\G(Ld^2)$ into $\G(L)$ whenever $\G(L)$ fixes $g$; hence the ratio
+has divisible open orders and its analytic root is modular for a finite-index subgroup.
+Use $\zeta_d$ in place of $\zeta_r$, and $\Q(\zeta_{\ell d b})$ for the constants, with
+$b$ a positive denominator of $\nu$. At a place over $\ell$ the factor $V_0$ cancels since
+$\zeta_d^d=1$; at every other place the normalized unit ratio has an integral binomial root.
+Proposition~\ref{mx:prop:model} supplies the same distinguished factors of $f$ at all places.
+The pole-clearing product is $P(j(z))P(j(z+1/d))$ with the same polynomial $P$ in the open
+$j$-values; Weierstrass division clears the factors at $q$ and at $\zeta_d q$. The conjugates
+used in taking integral traces are indexed by $u\in(\Z/(\ell d b))^\times$ and use translation by $u/d$,
+with the conjugate choice of leading root. Thus (CDT) applies to the same traces, and yields
+the congruence root. The congruence root obtained here belongs to the translation ratio
+$g(z+1/d)/g(z)$.
+\end{proof}
+
+\begin{lemma}\label{tl:lem:group}
+Let $\G=\GBM BM$, $d\mid B$, with $v_r(B)=v_r(M)$ for every prime $r\mid d$, and put
+$\delta_d=\operatorname{diag}(d,1)$. For $H=\delta_d\G\delta_d^{-1}$ one has
+\[
+ H=\left\{\mat uvwy\in\SL_2(\Z):u,y\equiv1\pmod B,\ d\mid v,\ M/d\mid w\right\},
+\]
+and $\langle H,T\rangle=\GBM{B/d}{M/d}$. In particular for $d=B=M$ the target is
+$\SL_2(\Z)$.
+For a diamond lift $\sigma_u\equiv\operatorname{diag}(u^{-1},u)\bmod M$, if
+$u\equiv1\bmod B/d$ then $\delta_d\sigma_u\delta_d^{-1}$ belongs to the generated group.
+\end{lemma}
+It is enough to produce the two unipotent subgroups of the appropriate sizes at $r$.
+\begin{proof}
+Conjugate the entries in both directions to get the description of $H$. All groups contain
+$\G(M)$. Their displayed congruences are local at each prime, so surjectivity of integral
+reduction and the Chinese remainder theorem give the product of the indicated local images.
+Away from $d$ the source image is already the target. At each $r^j\parallel d$, put
+$a=v_r(B)=v_r(M)$. Modulo $r^a$, powers of $T$ give $U(b)=\mat1b01$ independently
+of every other factor by the Chinese remainder theorem. Put $k=a-j$. The group $H$ contains
+every $L(c)=\mat10c1$ for $r^k\mid c$ locally. If $k>0$, the upper left entry $u$ of a target
+matrix is a unit, $u\equiv1\bmod r^k$. Elimination writes that matrix as
+$L(w/u)\operatorname{diag}(u,u^{-1})U(v/u)$. For $y=u-1$ its diagonal is
+$U(1)L(y)U(-1/u)L(-yu)$. If $k=0$, one entry of the first column is a unit: interchange
+rows, if necessary, by $U(1)L(-1)U(1)$ and apply the same calculation. This proves the
+literal integral equality. The assertion about a diamond follows by dividing its lower
+left entry by $d$.
+
+\end{proof}
+
+\begin{lemma}\label{tl:lem:hecke}
+Let $\G=\GBM BM$, $r\nmid M$ a prime and $f\in A'_\ell(\G)$. Suppose $B\ge5$, or
+$(B,M)$ is $(2,4),(3,9),(4,8)$ or $(b,b)$ with $1\le b\le4$. Then
+\[
+ \pat(f)_{rn}=\pat(\langle r\rangle f)_n\qquad(n\ge1).
+\]
+For $(k,M)=1$, $k>0$, the same identity holds with $k$ in place of $r$. In particular the
+entries on these $k$ depend only on their signed classes modulo $B$. The same transport
+identity holds for products with the signed columns of Lemma~\ref{mx:lem:yang}, after
+normalizing the leading coefficient of each translate.
+\end{lemma}
+The proof removes the cuspidal contribution with $\Theta_r$, uses good reduction and the local
+criterion for the open contribution, and, when $r=\ell$, obtains the missing pattern coefficient
+from the relation at index $rn$.
+\begin{proof}
+For $B\ge5$ the multiplicative marking is rigid. At $r\nmid M$ the compactified tame
+moduli problem of Proposition~\ref{mx:prop:model} has smooth proper model with connected
+fibres and Tate section with completion $\Z_{(r)}[[q]]$
+(\cite[Ch.~VI, \S1]{DR}; \cite[Chs.~8, 10]{KM}). On the special-fibre Jacobian,
+(ES) has the convention $T_r=\langle r\rangle_*\Frob+\Ver$, $\Ver\Frob=r$:
+Frobenius on the multiplicative marking satisfies
+$\Frob\circ\varphi=\varphi^{(r)}\circ[r]$. More precisely the full marking at $M$ has this
+formula by \cite[\S10.2, (10.2.3), Variant 10.2.8]{DI}. The map forgetting all but the cyclic
+group and its $B$-marking intertwines the good correspondence and diamonds; its pushforward
+also intertwines Frobenius and Verschiebung. Composing with pullback gives the formula times
+the degree, which cancels in the torsion-free endomorphism group, not on torsion points.
+For the stated small groups the Jacobian is zero. Indeed their effective groups are
+$\G_0(L)$ at $L=1,2,3,4,8,9$; the index, number of cusps and elliptic counts from the
+genus formula (\cite[Theorem 3.1.1, \S3.8]{DS}) give genus zero. At $4,8,9$ the indices
+are $6,12,12$, the cusp counts $3,4,4$ and both elliptic counts vanish. The $j$-line is
+rational and the cases $2,3$ are Lemma~\ref{mx:lem:small}.
+
+Write $\divv(f)=\ell D+E$ with $D$ open and $E$ cuspidal, both Galois-stable.
+The multiplicative branch product has the transpose correspondence on divisors: its inverse
+double coset differs by $\langle r\rangle_*^{-1}$. Thus Lemma~\ref{lem:hecke1}(a),(c),(d)
+applies with the branches of Lemma~\ref{mx:lem:cusps}. On divisors put
+$\Theta_r=\langle r\rangle_*^{-1}(T_r-\langle r\rangle_*-r)$. It kills both $E$ and $\infty$
+by that cusp formula. Hence $\kappa_r=T_rf/(f(\langle r\rangle f)^r)$ is rational and
+$\divv(\kappa_r)=\ell\Theta_rD$. By (MD) $P=[D-\deg(D)\infty]$ is rational torsion.
+Raise $f$ to the prime-to-$\ell$ part of the order of $P$. This scales both sides of the
+desired identity by an invertible residue and replaces $P$ by an $\ell$-primary point.
+Since $\Theta_r\infty=0$, the class of $\Theta_rD$ is
+$\Theta_rP$; it reduces to zero by (ES), as Frobenius fixes a rational point in the fibre.
+For $r\ne\ell$ reduction is injective on this torsion; for $r=\ell>2$ it is injective on
+rational torsion by the formal group bound in (ES), Section~\ref{ss:ES}, together with (FG).
+In these cases, and whenever the Jacobian is zero, $[\Theta_rD]=0$. Whenever this class
+vanishes, (K) gives a rational function $b$ with $\divv(b)=\Theta_rD$; hence
+$\kappa_r/b^\ell\in\Q^\times$ and $\pat(\kappa_r)=0$ by Lemma~\ref{lem:Z}.
+For $r=\ell=2$ the remaining case is $[\Theta_2D]\ne0$. Apply the local argument of Lemmas~\ref{lem:L1} and~\ref{lem:L2} to
+the good model just described on every curve in the statement, including $\G=\G_1(M)$.
+(FG) gives a closure $\mu_2$, and (DU) gives an \'etale cover after a
+constant twist of $\sqrt{\kappa_2}$. In the generic special-fibre DVR its radicand, after
+division by an even power of $2$, has the form $s^2(1+4w)$. The special fibre is smooth and
+integral; the prime $(2)$ of the completed cusp ring $\Z_2[[q]]$ contracts to the prime
+of its generic point on the special fibre. Localizing the completion map therefore gives
+a local map from the generic special-fibre DVR to $\Z_2[[q]]_{(2)}$. All distinguished multiplicities are even by
+Proposition~\ref{mx:prop:model}. Hence the \emph{normalized unit part} is square; this local
+square class is the only conclusion needed for the pattern calculation.
+On $X_1(M)$ with $M$ odd, Corollary~\ref{rd:cor:hecke} gives an alternative proof.
+
+In every case $\pat(\kappa_r)=0$. With $e=\pat(f)$, $e'=\pat(\langle r\rangle f)$,
+Lemma~\ref{mx:lem:operators} gives
+\[
+ r e_{rn}+[r\nmid n]e_n+e'_{n/r}=e_n+r e'_n,
+\]
+where a nonintegral subscript means zero. Induct on $v_r(n)$ if $r\ne\ell$; if $r=\ell$,
+use the equality at $rn$ to get $e_{rn}=e'_n$. Iterate on prime factors of $k$, applying
+the relation to the successive rational diamond translates. For the signed factors use
+\emph{both} the diamond permutation of Lemma~\ref{mx:lem:yang} and its Euler product;
+these give the same transport, including at a half-class.
+\end{proof}
+
+\begin{lemma}\label{tl:lem:layer}
+Let $\ell^v\parallel B$, $\ell^v\parallel M$, $v>0$, $\G=\GBM BM$. Let $g$ be an
+eigenfunction on $\G$ such that all its normalized diamond translates (including $g$
+up to a scalar) belong to $A_\ell^{\tw}(\G)$ and satisfy the good-prime transport
+identity of Lemma~\ref{tl:lem:hecke}. Suppose $e=\pat(g)$ is supported on multiples of
+$t=\ell^j$, $0\le j<v$. For $(k,M)=1$ the value $e_{tk}$ depends only on $\pm k\bmod B/t$.
+\end{lemma}
+Here a layer means the coefficients at indices $t k$ with $t=\ell^j$. Hecke transport turns
+multiplication of the index into a diamond, and after dilation and translation the diamonds that
+are trivial at the lower level preserve that layer.
+\begin{proof}
+Iterating transport gives $\pat(\langle k\rangle g)_n=e_{kn}$ for all $k>0$ prime to $M$.
+Thus every translate still has support on multiples of $t$. Let $b$ be any such normalized
+translate. For $j>0$ the class of $b(z/t)$ modulo $\cL^{\times\ell}$ is fixed by $T$ by
+Lemma~\ref{tl:lem:translate}, and by $\delta_t\G\delta_t^{-1}$ because the multipliers are
+constants. A stabilizer is a subgroup, so Lemma~\ref{tl:lem:group} gives invariance under
+$\GBM{B/t}{M/t}$. For $u\equiv1\bmod B/t$, $(u,M)=1$, this includes
+$\delta_t\sigma_u\delta_t^{-1}$. Undoing dilation gives $(\langle u\rangle b)/b$ as a
+power in $\cL$; after a constant normalization its series is rational in integral steps.
+Lemma~\ref{lem:Z} therefore gives $\pat(\langle u\rangle b)=\pat(b)$. For $j=0$ this
+already follows from $\sigma_u\in\G$.
+
+If $k_1\equiv\pm k_2\pmod{B/t}$ are prime to $M$, choose $u\equiv\pm k_1/k_2\bmod M$
+with the sign making $u\equiv1\bmod B/t$. Apply the equality to $b=\langle k_2\rangle g$
+after normalization and evaluate at $t$. Composition of signed diamonds on an eigenfunction
+is well defined up to constants. Thus $e_{tk_1}=e_{tk_2}$; the support needed a second time
+was that of the translate $b$, not just that of $g$.
+\end{proof}

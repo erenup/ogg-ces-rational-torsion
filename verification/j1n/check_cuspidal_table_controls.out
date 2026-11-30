@@ -1,0 +1,4 @@
+REJECT turn: nonintegral cusp order
+REJECT eta: wrong doubled eta singleton
+REJECT relation: order differs from independent Bernoulli determinant
+REJECT same-order substitution at level 16

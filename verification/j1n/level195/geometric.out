@@ -1,0 +1,4 @@
+cosets=2016 cusps=48 free_cycles=337 orbit_products=98 cusp_rank=47 dyadic_divisions=140
+saturated membership: kernel <-1,187> = False; kernel <-1,187^2,181> = True; kernel <-1,47> = False
+separating cycle indices (zero based): 0 6 8 10 11 12 13 17 18 20 22 23 24 25 26 30 31 32 33 35 36 37 38 41 43 44 45 46 48 49 51
+PASS doubled period columns give the same saturated space; empty span rejects known cusp character

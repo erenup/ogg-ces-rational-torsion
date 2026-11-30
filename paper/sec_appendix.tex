@@ -1,41 +1,38 @@
-\section{The computation behind \texorpdfstring{Proposition~\ref{prop:ppindex}}{Proposition 14.9}}\label{app:ppindex}
+\section{Cuspidal divisor computations}\label{app:ppindex}
 
-This appendix describes the computation of the groups of Proposition~\ref{prop:ppindex} in a form in which it
-can be repeated with any computer algebra system. The notation is that of Section~\ref{sec:j1pp}. Let $N=p^2$
-with a prime $p\ge5$, and put $n=(N-1)/2$ and $k=(p+1)/2$.
+\subsection{The projected matrices at prime-square level}
+We give the integer presentations used in Proposition~\ref{mn:prop:index}. Let $N=p^2$
+with $p\ge5$ prime, $n=(N-1)/2$ and $k=(p+1)/2$.
 
-\emph{Generators.} Let $e_g$ be the $g$-th basis vector of $\Z^n$. The lattice $\Lambda_N$ of
-\eqref{eq:ppLambda} is the kernel of the homomorphism $\Z^n\to\Z/12\times\Z/N$,
-$m\mapsto(\sum_gm_g,\sum_gg^2m_g)$. The image $(1,1)$ of $e_1$ has order $12N$; so this homomorphism is
+\emph{Generators.} Let $e_g$ be the $g$-th basis vector of $\Z^n$. The unit lattice $\Lambda_N$
+of Lemma~\ref{mx:lem:yang} is the kernel of the homomorphism $\Z^n\to\Z/12\times\Z/N$,
+$\mathbf b\mapsto(\sum_g b_g,\sum_g g^2b_g)$. The image $(1,1)$ of $e_1$ has order $12N$; so this homomorphism is
 surjective, and $\Lambda_N$ has index $12N$ in $\Z^n$. Hence the vectors
-\[ b_1=12N\,e_1,\qquad b_g=e_g-c_g\,e_1\quad(2\le g\le n), \]
+\[ \lambda_1=12N\,e_1,\qquad \lambda_g=e_g-c_g\,e_1\quad(2\le g\le n), \]
 where $c_g$ is the integer with $0\le c_g<12N$, $c_g\equiv1\bmod12$ and $c_g\equiv g^2\bmod N$, form a basis of
 $\Lambda_N$: they lie in $\Lambda_N$, and they span a lattice of index $12N$ in $\Z^n$. By
-Lemma~\ref{lem:ppunits} the divisors of the functions
-\[ u_{b_1}=E_1^{12N},\qquad u_{b_g}=E_g\,E_1^{-c_g}\quad(2\le g\le n), \]
-with the functions $E_g$ for the representatives $1\le g\le n$ fixed in Section~\ref{ss:ppunits}, form a basis of
-the group $\mathcal P$ of principal $G_\Q$-stable cuspidal divisors. Any other basis of $\Lambda_N$ can be used
-instead: the groups below, and the absolute values of the determinants, do not depend on the basis.
+Lemma~\ref{mx:lem:yang} the divisors of the functions
+\[ u_{\lambda_1}=E_1^{12N},\qquad u_{\lambda_g}=E_g\,E_1^{-c_g}\quad(2\le g\le n), \]
+where $E_g=E_g^{(N)}$, form a basis of the group $\mathcal P$ of principal $G_\Q$-stable cuspidal divisors.
 
-\emph{The divisor map.} By Section~\ref{ss:ppcusps} the $G_\Q$-orbits of cusps of $X_1(N)$ are the following
+\emph{The divisor map.} By Lemma~\ref{mx:lem:cusps} the $G_\Q$-orbits of cusps of $X_1(N)$ are the following
 $n+1$ sets: the set $Z_0$ of the $p(p-1)/2$ cusps $[x,y]$ with $p\nmid y$; for $1\le x\le k-1$ the set $Z_x$ of
 the $p-1$ cusps $[x',y]$ with $\gcd(y,N)=p$ and $x'\equiv\pm x\bmod p$; and the $p(p-1)/2$ rational cusps
-$[x,0]$, $1\le x\le n$, $p\nmid x$. The orbits $Z_0,\dots,Z_{k-1}$ are the orbits $O_1,\dots,O_k$ of
-Section~\ref{ss:ppindex}. We write $Z_0$, $Z_x$ also for the sum of the cusps of the orbit, and $Z_\infty$ for
-the sum of the rational cusps. As $B(1-t)=B(t)$, the order \eqref{eq:pporder} of $E_g$ is the same at all cusps
-of an orbit, and for $m\in\Lambda_N$
+$[x,0]$, $1\le x\le n$, $p\nmid x$. The first $k$ orbits are the nonrational orbits of
+\eqref{mn:eq:index}. We use the same letters for their orbit sums; $Z_\infty$ is the sum of the rational cusps.
+The order in Lemma~\ref{mx:lem:yang} is constant on each orbit, and for $\mathbf b\in\Lambda_N$ it gives
 \begin{equation}\label{eq:appdiv}
-\divv(u_m)=\ord_{Z_0}(u_m)\,Z_0+\sum_{x=1}^{k-1}\ord_{Z_x}(u_m)\,Z_x+\sum_x\ord_{[x,0]}(u_m)\,[x,0],
+\divv(u_{\mathbf b})=\ord_{Z_0}(u_{\mathbf b})\,Z_0+\sum_{x=1}^{k-1}\ord_{Z_x}(u_{\mathbf b})\,Z_x+\sum_x\ord_{[x,0]}(u_{\mathbf b})\,[x,0],
 \end{equation}
 \begin{gather*}
-\ord_{Z_0}(u_m)=\frac1{12}\sum_gm_g,\qquad\ord_{Z_x}(u_m)=\frac p2\sum_gm_g\,B(\{xg/p\}),\\
-\ord_{[x,0]}(u_m)=\frac N2\sum_gm_g\,B(\{xg/N\}),
+\ord_{Z_0}(u_{\mathbf b})=\frac1{12}\sum_g b_g,\qquad\ord_{Z_x}(u_{\mathbf b})=\frac p2\sum_g b_g\,B_2(\{xg/p\}),\\
+\ord_{[x,0]}(u_{\mathbf b})=\frac N2\sum_g b_g\,B_2(\{xg/N\}),
 \end{gather*}
-where $g$ runs over $1\le g\le n$. For example, the coefficients of $\divv(u_{b_1})$ are $N$ at $Z_0$,
+where $g$ runs over $1\le g\le n$. For example, the coefficients of $\divv(u_{\lambda_1})$ are $N$ at $Z_0$,
 $p\,(6x^2-6px+p^2)$ at $Z_x$, and $6x^2-6Nx+N^2$ at $[x,0]$.
 
 \emph{The matrices.} Let $D_N$ be the integer matrix with $n$ rows and $n+1$ columns whose $i$-th row consists
-of the coefficients of $\divv(u_{b_i})$ in \eqref{eq:appdiv}; the columns belong to $Z_0,Z_1,\dots,Z_{k-1}$,
+of the coefficients of $\divv(u_{\lambda_i})$ in \eqref{eq:appdiv}; the columns belong to $Z_0,Z_1,\dots,Z_{k-1}$,
 followed by the rational cusps $[x,0]$ in increasing order of $x$. Every row has degree $0$: its scalar product
 with the vector of the numbers of elements of the orbits vanishes. Three square matrices are derived from $D_N$.
 The matrix $M_N$, of size $n$, is $D_N$ without its last column. Unimodular row operations transform $D_N$ into a
@@ -44,22 +41,10 @@ matrix of the form
 in which $H_N$ is a nonsingular square matrix of size $k$; this is possible because the first $k$ columns of
 $D_N$ have rank $k$. The matrix $R_N$, of size $n-k$, is $R'_N$ without its last column.
 
-\emph{The groups.} A $G_\Q$-stable cuspidal divisor of degree $0$ is determined by its coefficients at the
-orbits other than the last rational cusp, and these coefficients are arbitrary. Hence
-\[ C^{\rat}(N)\isom\Z^n/\Z^nM_N, \]
-where $\Z^nM_N$ is the lattice spanned by the rows of $M_N$. The lattice $\mathrm{pr}(\mathcal P)$ of
-\eqref{eq:ppindex} is spanned by the rows of the first $k$ columns of $D_N$, hence by the rows of $H_N$; so
-\[ C^{\rat}(N)/C^\infty(N)\isom\Z^k/\Z^kH_N. \]
-As $H_N$ is nonsingular, the rows of $(0\ \ R'_N)$ form a basis of the group of principal divisors supported on the
-rational cusps, and a divisor of degree $0$ supported on the rational cusps is determined by its coefficients at
-the rational cusps other than the last one; so
-\[ C^\infty(N)\isom\Z^{n-k}/\Z^{n-k}R_N. \]
-The invariant factors of the three groups are the diagonal entries different from $1$ of the Smith normal forms
-of $M_N$, $H_N$ and $R_N$. In particular
-\begin{gather*}
-|C^{\rat}(N)|=|\det M_N|=|\det H_N|\cdot|\det R_N|,\\
-[C^{\rat}(N):C^\infty(N)]=|\det H_N|,\qquad|C^\infty(N)|=|\det R_N|.
-\end{gather*}
+In these coordinates $M_N$ presents $C^{\rat}(N)$, $H_N$ presents the quotient in
+\eqref{mn:eq:index}, and $R_N$ presents $C^\infty(N)$: the rows of $(0\ \ R'_N)$ are exactly
+a basis for the relations supported on rational cusps. In particular
+$|\det M_N|=|\det H_N|\,|\det R_N|$.
 
 \emph{Results.} The sizes $n$, $k$, $n-k$ of the three matrices and the invariant factors are as follows.
 \[ \renewcommand{\arraystretch}{1.15}
@@ -69,10 +54,10 @@ N&n&k&n-k&M_N&H_N&R_N\\\hline
 49&24&4&20&7,\ 52367710906884085342&2&7,\ 26183855453442042671\\
 121&60&6&54&11,\ 121,\ 605,\ 5\nu&25&11,\ 121,\ 121,\ \nu
 \end{array} \]
-Here $\nu$ is the integer with $81$ digits
+Here $\nu$ is the following $81$-digit integer:
 \begin{align*}
-\nu={}&16124250474926726768381671787269819982773\\
-&2769529077149551713640748318220623184795.
+\nu={}&16124250474926726768381671787269819982773\cdot10^{40}\\
+&{}+2769529077149551713640748318220623184795.
 \end{align*}
 So $C^{\rat}(121)\isom\Z/11\times\Z/121\times\Z/605\times\Z/5\nu$ and
 $C^\infty(121)\isom\Z/11\times\Z/121\times\Z/121\times\Z/\nu$, and the quotient is cyclic of order $25$.
@@ -88,7 +73,7 @@ $|\det M_{121}|$ are $5$ and $5^3$.
 
 (3) For $N=25$, $49$, $121$ the number $|\det R_N|$ agrees with the class number formula
 \cite[Theorem A]{Yang2}, which for $N=p^2$ gives
-\[ |C^\infty(N)|=p^{\,p-2}\prod_\chi\tfrac14B_{2,\chi},\qquad B_{2,\chi}=N\sum_{a=1}^{N-1}\chi(a)\,B(a/N), \]
+\[ |C^\infty(N)|=p^{\,p-2}\prod_\chi\tfrac14B_{2,\chi},\qquad B_{2,\chi}=N\sum_{a=1}^{N-1}\chi(a)\,B_2(a/N), \]
 the product being taken over the even non-principal Dirichlet characters $\chi$ modulo $N$. The level $N=121$
 is beyond the range $N\le100$ of \cite[Table 1]{Yang2}.
 
@@ -99,9 +84,106 @@ $v_0+v_1+v_2+v_3\equiv0\bmod2$ for $N=49$; and for $N=121$ it consists of the $v
 So for $N=121$ the class of $Z_0-Z_\infty$ has order $5$ in $C^{\rat}(N)/C^\infty(N)$, and for $1\le x\le5$ the
 class of $Z_x-10\,[1,0]$ generates this group.
 
-(5) The vector $m=(1,\dots,1)$ lies in $\Lambda_N$, $u_m=\eta(z)/\eta(Nz)$, and \eqref{eq:appdiv} gives
-$\divv(u_m)=\tfrac{N-1}{24}\,(Z_0-Z_\infty)$; the factor $(N-1)/24$ is $1$, $2$, $5$ for $N=25$, $49$, $121$.
+(5) The vector $\mathbf b=(1,\dots,1)$ lies in $\Lambda_N$, $u_{\mathbf b}=\eta(z)/\eta(Nz)$, and \eqref{eq:appdiv} gives
+$\divv(u_{\mathbf b})=\tfrac{N-1}{24}\,(Z_0-Z_\infty)$; the factor $(N-1)/24$ is $1$, $2$, $5$ for $N=25$, $49$, $121$.
 
-The Smith normal forms of $M_N$, $H_N$ and $R_N$ for $N=25$, $49$, $121$ are computed in exact integer
-arithmetic by the script \verb|check_ppower_index.py|. The exact verification scripts accompany this paper in its
-repository.
+\subsection{The full invariant factors through level 200}\label{ap:sec:finite}
+The files \texttt{cuspidal\_N200.tsv} and \texttt{check\_cuspidal\_table.py} give and check the order and all
+nontrivial invariant factors of $C^{\rat}(N)$ for $1\le N\le200$, together with the numbers of geometric cusps
+and Galois orbits. The exact matrix check for Appendix~A.1 is \texttt{check\_index\_matrices.py}. These three
+files accompany this version in the directory \texttt{verification/j1n/} of the repository named in the Data availability
+declaration. Invariants are taken on \emph{divisors}, before forming classes; no bound on Jacobian torsion enters
+the computation.
+The groups at $N\le4$ are trivial by genus zero. For $N\ge5$ the presentation is as follows.
+
+Put $h=\lfloor N/2\rfloor$, $s=(2,N)$, and write $E_g=E_g^{(N)}$ for $1\le g\le h$.
+By \cite[Theorem~1.2, Lemma~2.13 and Remark~2.15]{Streng}, on replacing the variable on
+$X^1(N)$ by $Nz$, the rational units modulo constants are exactly the products with integral exponents
+\[
+ u_{\mathbf b}=\prod_g E_g^{b_g},\qquad
+ \sum_g b_g\equiv0\pmod {12},\qquad \sum_g g^2 b_g\equiv0\pmod{sN}.
+\]
+For even $N$, the column indexed by $g=N/2$ is the \emph{square} of the eta quotient in
+Lemma~\ref{mx:lem:yang}. Both Euler factors at an index congruent to $N/2$ therefore occur in that column;
+using the unsquared quotient would define a different relation lattice.
+
+For $N\ge6$, the first three coordinates contain the unimodular basis
+\[
+ v=(3,-3,1),\qquad w=(-2,3,-1),\qquad t=(5,-8,3).
+\]
+The two moments send these to $(1,0),(0,1),(0,0)$ respectively. With $e_g$ the standard
+vectors, a basis of the required kernel is therefore $12v,sNw,t$ and
+$e_g-v-g^2w$ for $4\le g\le h$. At $N=5$ one can take $(11,1),(-5,5)$: both satisfy the
+congruences and their determinant is $60$, the order of the image of $e_1$.
+
+In Lemma~\ref{mx:lem:cusps} the orbit of $[x,y]$ is indexed by $d=(y,N)$ and
+$a=\pm x\bmod d$ in $(\Z/d)^\times/\{\pm1\}$, with one class for $d=1$.
+Its size is $\varphi(N/d)$, divided by two when $d\le2$ and $N/d>2$: only then does
+simultaneous sign identify two denominator representatives with the same numerator class.
+There are $h+1$ orbits. For $u$ the least residue of $ag$ modulo $d$, the order of $E_g$
+at a point of this orbit is
+\[
+ \frac d2 B_2(u/d)=\frac{d^2+6u(u-d)}{12d}.
+\]
+Evaluate these orders on the basis of products. Every coefficient is integral, and the orbit-size-weighted sum
+is zero for every product, so each row is a degree-zero divisor. Streng's unit theorem identifies these rows with
+the full lattice of principal $G_\Q$-stable cuspidal relations. Omitting the rational coordinate
+$(d,a)=(N,1)$ gives a square integer matrix of size $h$; its Smith factors are therefore the required invariant
+factors.
+
+Table~\ref{ap:tab:cusps} gives the two small primary parts at selected levels. A dash means
+the trivial group; $m^{[j]}$ means $j$ copies of $\Z/m\Z$, not one cyclic group of order
+$m^j$. The full invariant factors agree with the cuspidal groups in \cite[Table~2]{DEHMZ}
+at every listed level through $55$, including $54$. Level $12$ has genus zero and is not
+listed there. At $64$ the order of the full group, not just its two-primary part, is
+$5196144826692282555039744000$.
+
+\begin{table}[!htbp]
+\caption{Cyclic orders in the primary parts of $C^{\rat}(N)$}\label{ap:tab:cusps}
+\centering\small
+\begin{tabular}{rll}
+\hline
+$N$ & $2$-primary & $3$-primary \\ \hline
+12 & --- & --- \\
+16 & $2^{[2]}$ & --- \\
+18 & --- & $3$ \\
+20 & $4$ & $3$ \\
+24 & $2^{[2]},8$ & $3$ \\
+27 & --- & $3^{[2]},9$ \\
+32 & $2^{[3]},4,8^{[2]}$ & $3^{[2]}$ \\
+36 & $4^{[3]}$ & $3,9^{[2]}$ \\
+48 & $2^{[4]},4,8^{[2]},16,32$ & $3^{[2]}$ \\
+54 & --- & $3^{[3]},9^{[2]},27^{[2]}$ \\
+56 & $2^{[4]},4,8^{[3]},16^{[3]},32$ & $3,9^{[3]}$ \\
+57 & $2$ & $9,27$ \\
+58 & $4^{[6]}$ & $3^{[2]}$ \\
+60 & $4^{[5]},8,16,32,64$ & $3^{[4]}$ \\
+63 & $4^{[3]},32$ & $3,9^{[5]}$ \\
+64 & $2^{[5]},4^{[3]},8^{[2]},16^{[2]},32^{[2]}$ & $3^{[4]}$ \\
+66 & $2,16$ & $3^{[2]},9$ \\
+72 & $2^{[5]},8^{[4]},16^{[3]}$ & $3,9^{[6]},27$ \\
+75 & $4,32$ & --- \\
+81 & --- & $3^{[4]},9^{[4]},27^{[3]},81$ \\
+84 & $2,4^{[8]},8,16^{[2]},32,128$ & $3,9^{[3]}$ \\ \hline
+\end{tabular}
+\end{table}
+
+For examples at larger level primes, the $5$-primary factors at both $70$ and $105$ are
+$5,25$; the $7$-primary factors are respectively $7$ and $7^{[4]}$. At $65$ the
+$5$-primary group is trivial while the $13$-primary factors are $13^{[2]}$. At $133$
+the $7$-primary factors are $7,49^{[2]},2401$ and the $19$-primary factors are $19^{[3]}$.
+
+\clearpage
+For $5\le N\le200$ the product of the Smith factors agrees with
+\cite[equation~(16), proof of Theorem~1.1]{Brun}, where $D_{2,N}=\det(B_2(\{ij/N\}))_{0\le i,j\le h}$:
+\[
+ |C^{\rat}(N)|=|D_{2,N}|\,\frac{288s^2}{2^{h+1}N}
+ \prod_{d\mid N,\ d\ge3}d^{\varphi(d)/2}
+ \prod_{r\mid N,\ r\ \mathrm{prime}}\frac{r^2}{r^2-1}.
+\]
+For this independent check, multiply the Bernoulli matrix and the presentation matrix by common denominators
+and evaluate both determinants by fraction-free elimination. If the absolute presentation determinant is $b>1$,
+the cokernel is annihilated by $b$, so its Smith factors can be recovered by Smith reduction modulo $b$; a zero
+diagonal entry modulo $b$ represents the integral factor $b$. When $b=1$, the cokernel is trivial. Because the
+product agrees with Brunault's independent order formula at every level in the stated range, the table does not
+depend solely on the completeness interpretation of the unit basis.

@@ -1,0 +1,4 @@
+base unit characters on (187,181), as bits: [(0, 0), (1, 0)]
+second cover: restriction and full kernel signs verified, including w=-1 on both units
+levels 1..194: 756 etale double steps, no failures
+levels 1..195: 804 etale double steps; 4 failures, all at 195

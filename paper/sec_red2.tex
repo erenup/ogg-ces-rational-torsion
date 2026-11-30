@@ -1,0 +1,174 @@
+\section{Reduction at two at odd level}\label{rd:sec:reduction}
+
+\begin{theorem}\label{rd:thm:reduction}
+For every odd integer $N\ge5$, reduction defines an injection
+\[
+ J_1(N)(\Q)_{\tors}\ \longrightarrow\ J_1(N)(\F_2).
+\]
+\end{theorem}
+
+A point in the kernel would give an unramified double cover whose functions integral over $\Z[j]$ have
+integral expansions at a rational cusp. The unbounded denominators theorem would make this a congruence
+cover, whereas its unchanged cusp widths force the degree of such a cover to divide $N$.
+
+\begin{proof}
+Let $X=X_{\mu}(N)$ be the model with a $\mu_N$-structure and let $J$ be its
+Jacobian. For a rational prime $v$ write $\Z_v$ for the $v$-adic integers;
+when the local N\'eron models occur below, write $A_v$ and $J_v$ for the
+models of $A$ and $J$ over $\Z_v$. Quotienting by the marked subgroup and
+using the Weil pairing identifies the point model with the $\mu_N$-model over
+$\Z[1/N]$ \cite[proof of Lemma~6.1.6]{CES}. Since $N$ is odd, this
+identification respects reduction at $2$, where the curves have good reduction
+by \cite[Theorem~8.6.1]{DS}.
+
+For each $v$, let
+\[
+ U:=\mathcal X_{\mu}(N)\otimes\Z_v
+\]
+be the smooth, non-proper chart of generalized elliptic curves with
+irreducible geometric fibres and a $\mu_N$-structure. This chart contains the
+section $\infty$ represented by the standard $1$-gon, and
+\[
+ \widehat{\cO}_{U,\infty}=\Z_v[[q]],
+ \qquad j=q^{-1}+744+196884q+\cdots\in q^{-1}\Z[[q]].
+\]
+These assertions, including the chart at primes dividing $N$, follow from
+the proof of Lemma~6.1.6 of \cite{CES}; no good-reduction assertion for the
+whole compact curve at such a prime is being made. After choosing
+$\zeta_N=e^{2\pi i/N}$, the analytic comparison gives
+$X_{\mu}(N)(\C)\simeq\G_1(N)\backslash\HH^*$, carrying $\infty$ to
+$\infty$ and $q$ to $e^{2\pi iz}$.
+
+Suppose that a nonzero torsion point reduces to zero. Its odd part is zero, since the prime-to-two torsion
+of an abelian scheme is \'etale, so the kernel contains a rational point $P$ of order two.
+Let $\lambda:J\longrightarrow J^\vee$ be the principal polarization. Quotient $J^\vee$ by
+$\langle\lambda P\rangle$, and dualize this isogeny to obtain $\varphi:A\longrightarrow J$ of degree two.
+For every rational prime $v$ it extends to an \'etale morphism of N\'eron models over $\Z_v$.
+Indeed, at $2$ the closure of $\langle\lambda P\rangle$ is $\mu_2$ by (FG) of Section~\ref{ss:H2}: the
+polarization extends over the good fibre and the nonzero section meets zero. Quotienting the abelian
+scheme by this closure and dualizing gives the extension of $\varphi$, with kernel the Cartier dual
+ $\Z/2$ by \cite[Corollary~1.3]{Oda}; the corresponding special-fibre
+ description is also recorded in \cite[\S15, Theorem~1]{Mum}. At an odd $v$,
+ even one dividing $N$, there is a homomorphism
+$\psi:J\longrightarrow A$ with $\psi\varphi=[2]$, since $[2]$ kills $\ker\varphi$. Both maps extend by
+ the N\'eron mapping property \cite[\S1.2, Definition~1]{BLR}; the same
+ property will be applied below to the Abel--Jacobi map, which is a morphism
+ but not a homomorphism. On the Lie algebra of the smooth model of $A$ the
+ composite differential is multiplication by the unit $2$. The two Lie algebras
+ have the same rank; hence the differential of $\varphi$ is invertible, and
+ translation and the \'etale criterion for maps between smooth schemes give the
+ assertion. Finiteness of the morphism of N\'eron models at bad primes is not
+ required.
+
+Pull $\varphi$ back along $\iota:X\longrightarrow J$, $x\mapsto[x-\infty]$, to get a finite \'etale
+double cover $W\longrightarrow X$ with a rational point $w=(\infty,0)$. It is geometrically connected.
+Otherwise over $\C$ a section gives a lift of $\iota$ to $A$; translate the lift to take $\infty$ to zero.
+The universal property of the based Jacobian \cite[Proposition~6.1]{Mil} gives a homomorphism
+$h:J_{\C}\longrightarrow A_{\C}$ with $\varphi h=1$. Equal dimensions would make $h$ an isogeny and
+$2\deg h=1$. (In genus zero there is no $P$.)
+
+Choose $u\in\Q(W)\setminus\Q(X)$ integral over $\Z[j]$: multiply any element of this difference by a
+common denominator of the coefficients of its monic equation over $\Q(j)$. We claim its expansion at $w$
+is in $\Z[[q]][q^{-1}]$. Fix a prime $v$. On the chart $U$ over $\Z_v$, the
+Abel--Jacobi map $\iota$ extends to the N\'eron model by the mapping property
+above, still taking $\infty$ to zero. Pull back the extended $\varphi$ to
+obtain an \'etale morphism
+\[
+ V:=U\times_{J_v}A_v\longrightarrow U
+\]
+with section $(\infty,0)$ over $\Z_v$. Its residue field is $\F_v$ on both
+sides.
+
+Let $\epsilon_w$ be the formal expansion at $w$: as $W\to X$ is \'etale at $w$ and $w$, $\infty$ have the same
+residue field, $\widehat{\cO}_{X,\infty}\to\widehat{\cO}_{W,w}$ is an isomorphism, the source is the ring of
+power series in $q$ over the base field, and $\epsilon_w$ is the composite
+$\cO_{W,w}\to\widehat{\cO}_{W,w}\isom\Q[[q]]$, extended to fraction fields; over $\Q_v$ the same definition
+gives a compatible map to $\Q_v[[q]]$, so the coefficients of $\epsilon_w(y)$ are rational for $y\in\Q(W)$.
+Let $S$ be the local ring of $V$ at the closed point of the section $(\infty,0)$. It is regular, hence a
+domain, and its fraction field is $\Q_v(W)$, because the generic fibre of $V$ is an open subscheme of the
+geometrically integral curve $W_{\Q_v}$ containing $w$. As $V\to U$ is \'etale at this point with the same
+residue field,
+\[
+ \Z_v[[q]]=\widehat{\cO}_{U,\infty}\isom\widehat S .
+\]
+Let $\mathfrak p\subset S$ be the prime ideal of the section; it is the ideal of its generic point $w$, so
+$S_{\mathfrak p}=\cO_{W_{\Q_v},w}$, and $\mathfrak p\widehat S=q\Z_v[[q]]$. Since $\widehat S$ is faithfully flat
+over $S$, $\mathfrak p=S\cap q\widehat S$; so an element of $S\smallsetminus\mathfrak p$ has nonzero constant
+term in $\Z_v[[q]]$ and is a unit of $\Q_v[[q]]$. Hence the inclusion $S\subset\Z_v[[q]]$ extends to a local
+homomorphism $\theta\colon\cO_{W_{\Q_v},w}=S_{\mathfrak p}\to\Q_v[[q]]$. It is continuous, so it factors through
+$\widehat{\cO}_{W,w}$, and on $\cO_{X_{\Q_v},\infty}$ it is the expansion in the parameter $q$. As
+$\widehat{\cO}_{X,\infty}\to\widehat{\cO}_{W,w}$ is an isomorphism and $\cO_{X,\infty}$ is dense in its
+completion, a continuous homomorphism from $\widehat{\cO}_{W,w}$ to $\Q_v[[q]]$ is determined by its restriction
+to $\cO_{X,\infty}$; so $\theta=\epsilon_w$, and $\epsilon_w$ maps $S$ into $\Z_v[[q]]$ and $\Q_v(W)$ into
+$\Frac(\Z_v[[q]])$. The ring $\Z_v[[q]][q^{-1}]$ is normal, being a localization of
+a regular local ring. It contains $j$; integrality therefore puts $u$ in this
+ring, not merely in $\Q_v((q))$. This holds at every $v$, so every coefficient
+at $w$ is an integer.
+
+Write $G=\pm\G_1(N)$. Its effective action on $\HH$ is free for $N\ge5$. The connected cover corresponds
+to $L\subset G$ of index two containing $-I$. The chosen point $w$ may be
+taken to be the cusp $\infty$ of $L\backslash\HH^*$: the two points above
+the downstairs cusp $\infty$ are exchanged by the deck involution. Since the
+cover is \'etale at $w$, this cusp has width one for $L$, so
+\[
+ \mat1101\in L,
+ \qquad q=e^{2\pi iz}
+\]
+on $L\backslash\HH^*$ is the pullback of the parameter at the downstairs
+cusp. The function $u$ has no pole on $\HH$ since it is integral over $\Z[j]$.
+A sufficiently large power of the discriminant $\Delta$ clears its poles at
+all cusps, so $u\Delta^a$ is a holomorphic form of weight $12a$ for $L$, with
+integral Fourier coefficients at $w$. In the normalization of (CDT), where
+$q_{\mathrm{CDT}}=e^{\pi iz}$, these coefficients lie in
+$\Z[[q_{\mathrm{CDT}}^{1/N}]]$. By (CDT),
+\cite[Theorem~1.0.1]{CDT}, this form is modular for a congruence subgroup;
+hence $u$ is invariant under a congruence subgroup. Its stabilizer in $G$ is
+exactly $L$: the deck involution moves $u$ over $\Q$, and still moves it after
+extension to $\C$. Intersecting the congruence subgroup with $G$ shows that
+$L$ is congruence. The cusp widths of $G$ divide $N$, since $\G(N)$ is normal in
+$\SL_2(\Z)$ and contained in $G$; the cover is \'etale at every cusp, so the cusp widths
+of $L$ are those of $G$ and also divide $N$. Wohlfahrt's theorem \cite[Theorem~2]{Wohlfahrt}, in the
+signed form of \cite[proof of Lemma~4.4.1]{CDT}, now gives
+$\pm\G(N)\subset L$. But $G/(\pm\G(N))$ is the upper unipotent group of
+order $N$; its odd order is incompatible with $[G:L]=2$.
+\end{proof}
+
+For $d\in(\Z/N\Z)^\times$, the diamond operator in the $\mu_N$-marking model is
+\[
+ \langle d\rangle(E,\varphi)=(E,\varphi\circ[d]),
+\]
+and the degree-two correspondence is
+\[
+ T_2(E,\varphi)=\sum_{|C|=2}(E/C,\pi_C\circ\varphi),
+\]
+where $C$ runs over the subgroup schemes of order two and
+$\pi_C:E\to E/C$ is the quotient map. Both operators act on $J$ by their
+induced pushforward (Albanese) maps. Under the dual-isogeny identification
+with the point model, the equivalent statement is
+\[
+ (T_2-1-2\langle2\rangle)J_1(N)(\Q)_{\tors}=0;
+\]
+the two displayed operators differ by the unit $\langle2\rangle^{-1}$.
+\begin{corollary}\label{rd:cor:hecke}
+For odd $N\ge5$, the operator $T_2-\langle2\rangle_*-2$ kills $J_1(N)(\Q)_{\tors}$ in the
+$\mu_N$-model.
+\end{corollary}
+This gives a second route to the equal-prime Hecke step on $X_1(N)$; it is not an input to Theorem~B or to the reduction theorem.
+The special-fibre relation suffices because reduction is injective on the group in question.
+\begin{proof}
+The point-model Eichler--Shimura relation is \cite[Theorem~8.7.2]{DS}
+(equivalently the proof of Lemma~3.1.3 in \cite{Oh1}); transporting it
+through the dual-isogeny identification, or inspecting the ordinary moduli
+correspondence directly, gives in the $\mu_N$-model
+\[
+ T_2=\langle2\rangle_*\Frob_2+\Ver_2,
+ \qquad \Ver_2\circ\Frob_2=[2].
+\]
+The connected order-two subgroup contributes the
+$\langle2\rangle_*\Frob_2$ branch and the \'etale subgroup schemes contribute
+Verschiebung. The correspondence $T_2$ and the diamond $\langle2\rangle_*$
+extend to the abelian scheme over $\Z_2$, so they commute with reduction. On
+$J_1(N)(\F_2)$ Frobenius is the identity on points, and Verschiebung acts as
+multiplication by $2$. Thus $T_2=\langle2\rangle_*+2$ on $J_1(N)(\F_2)$,
+and Theorem~\ref{rd:thm:reduction} gives the claim.
+\end{proof}

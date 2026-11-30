@@ -1,0 +1,156 @@
+\section{Large primes dividing the level}\label{at:sec}
+
+\begin{theorem}\label{at:thm:factor}
+Let $\ell\ge5$ be a prime dividing $N$. Then, also when $N=\ell$,
+\[
+ A^1_\ell(N)=\Q^\times\,U^1(N)\,\cF_1(N)^{\times\ell}.
+\]
+\end{theorem}
+
+Throughout the proof fix $h=\ell^v$, $v\ge1$. Write $B=hD$, $(D,\ell)=1$;
+let $I$ be a set of primes dividing $D$ and put $d_I=\prod_{r\in I}r$,
+$\alpha_I=d_I\bmod\ell$, $M=Bd_I$. An index is \emph{free} if it is prime
+to $d_I$. The primes dividing $D$ but not in $I$ are called active. We do not
+deplete at $\ell$.
+
+On $\GBM BM$ consider congruence eigenfunctions $g$ with $\ell$-divisible orders
+on $\HH$, rational expansion $c q^\nu W(q)$ with $c\in\Q^\times$, $\nu\in\Q$,
+$W\in1+q\Q[[q]]$, and character of $\ell$-power order. By
+Lemmas~\ref{ch:lem:compat} and~\ref{ch:lem:upper} the character is $\beta^a$,
+where $\beta(\mat ubwy)=\exp(2\pi i b/h)$. Set $v_B=(E_1^{(B)})^{12D}$.
+Its character is $\beta^6$, so $g=fv_B^t$ with $6t\equiv a\pmod h$ and
+$f\in A_\ell(\GBM BM)$: the quotient is invariant, has rational expansion in
+integral powers by $T$ and has the prescribed open orders. In particular $g$
+has a pattern. The coarse and analytic divisibilities agree at these primes by
+Proposition~\ref{mx:prop:model}.
+
+\begin{proposition}\label{at:prop:patterns}
+Suppose $g$ is such an eigenfunction and $U_r\pat(g)=0$ for all $r\in I$.
+There is an ordinary signed column product $u_{\mathbf b}$ at level $B$, with
+every exponent in $\lcm(12,\gcd(2,B)D)\Z$, such that
+\[
+ \pat(g)=\pat(D_Iu_{\mathbf b})=P_I\pat(u_{\mathbf b}),
+ \qquad P_I=\prod_{r\in I}(r-B_rU_r).
+\]
+The product $u_{\mathbf b}$ is an eigen-unit with invariant $h$th power;
+if $I\ne\varnothing$, $D_Iu_{\mathbf b}$ is itself an invariant rational unit
+on $\GBM BM$. Here $D_\varnothing$ and $P_\varnothing$ are the identity.
+\end{proposition}
+When there is no prime of $D$ outside $I$, the exact $\ell$-adic depths give the nonterminal
+entries and one descent gives all the others. For an active prime we descend
+only after arranging support at every depth, including the terminal one.
+\begin{proof}
+Lemma~\ref{mx:lem:yang} realises any table on the nonzero signed classes modulo
+$B$ by such a product, with zero entry on the zero class. This includes the
+doubled half-class when $B$ is even, since $2$ is invertible modulo $\ell$.
+The $h$th power is invariant; hence the multiplier is primary. The assertion
+about $D_I$ follows from Lemma~\ref{mx:lem:depletion}; its first depletion
+kills this multiplier. Dividing by a witness at the indicated level preserves
+the hypotheses on the eigenfunction. On free indices $P_I$ multiplies by
+$\alpha_I\ne0$. For any $I$-depleted pattern $e$, the identities
+$e_{rn}=-e_n/r$ for $r\nmid n$ and $e_{r^2n}=0$ for $r\in I$ determine it
+from its free entries.
+
+Induct on $\prod_{r\mid D,\ r\notin I}r^{\ord_r B}$, allowing all the displayed
+triples for this fixed $h$. Suppose first that the product is one. Then
+$I$ contains all primes of $D$ and $M=hD\operatorname{rad}(D)$. Successively
+for $0\le j<v$, let $g_j$ be the current quotient, starting with $g_0=g$.
+Its pattern $e$ is $I$-depleted and is supported on multiples of $t=\ell^j$.
+At exact depth $j$ the free indices are $tk$ with $(k,M)=1$. For $g_j$ and
+every normalized diamond translate, Lemma~\ref{tl:lem:hecke} applies to the
+invariant factor and the signed columns. Indeed $B\ge5$, diamonds preserve the
+coarse open divisibility of that factor, and their action on a column just
+permutes its signed label up to a constant. Thus Lemma~\ref{tl:lem:layer}
+makes $e_{tk}$ a function of $\pm k\bmod B/t$, equivalently of $\pm tk\bmod B$.
+These free classes at depth $j$ are nonzero. Extend their values divided by
+$\alpha_I$ by zero to all other signed classes. Divide $g_j$ by $D_I$ of the
+resulting product at $B$. This removes precisely this depth on free indices;
+stripping primes of $I$ preserves the $\ell$-adic depth. The next quotient is
+therefore supported on multiples of $\ell^{j+1}$ at \emph{all} indices.
+
+For the remaining quotient $g_v$, use its presentation as $fv_B^t$; it need
+not be invariant when $I$ is empty. Apply Proposition~\ref{ds:prop:terminal}
+with $C=D\operatorname{rad}(D)$. We obtain $\pat(g_v)=B_h\pat(f_*)$ with
+$f_*\in A_\ell(\GBM DC)$. Since $B_h$ is injective and commutes with $U_r$ for
+$r\in I$, the target pattern is $I$-depleted. At a free multiple $hk$ one has
+$(k,C)=1$; arbitrary additional powers of $\ell$ are allowed in $k$. If $D>1$,
+Lemma~\ref{tl:lem:hecke} applied on the target makes $\pat(f_*)_k$ depend only
+on $\pm k\bmod D$, also for the good prime equal to $\ell$. For $D=2,3,4$
+the targets are precisely $(2;4),(3;9),(4;8)$ of that lemma. For every
+$D>1$ a free $k$ is nonzero modulo $D$. If $D=1$, the full-target clause of
+Proposition~\ref{ds:prop:terminal} gives zero, including on the class zero.
+Multiplication by $h$ identifies the signed classes modulo $D$ with the signed
+multiples of $h$ modulo $B$. Extend the remaining free entries divided by
+$\alpha_I$ by zero and realise them at $B$ as before. The product of these
+witnesses has the required pattern everywhere by free-index determination;
+fixed column representatives and multiplicativity of $D_I$ add their exponent
+vectors.
+
+For the induction step we use the following exact-support subtraction, as in
+the proof of Lemma~\ref{aw:lem:blocks}, now keeping the $\ell$-part $h$ fixed.
+Let $J$ be the nonempty set of active primes. Process all $S\subseteq J$ in
+order of increasing cardinality. Write $e=\pat(b)$ for the current quotient
+with earlier free supports removed, $Q=J\setminus S$, $I'=I\cup Q$ and
+$R=\prod_{r\in S}r$. Apply $D_Q$ to $b$, obtaining a function at $(B;Bd_{I'})$. On
+$I'$-free indices the new pattern is $\alpha_Q e$. Such an index missing a
+prime of $S$ has a proper subset as its active support, already removed at
+every $\ell$-adic depth. Stripping factors in $I'$ cannot insert a missing
+prime of $S$, so $\pat(D_Qb)$ is supported everywhere on multiples of $R$.
+If $Q$ is nonempty its first depletion makes the function invariant. If $Q$
+is empty it retains the actual character of $b$.
+
+Descend once at each $r\in S$, always with the current function. Write $B_0$
+for its first level and $A=B_0/r$. The prime $r$ has the same exponent in
+both current levels, even when $r\mid A$. To verify the unit match of
+Proposition~\ref{ds:prop:away}, write the current character as $\beta^a$.
+On the dilated group the upper right entry is multiplied by $r$, so the
+transported character is $\beta^{a/r}$, with division modulo $h$. By
+Lemma~\ref{ch:lem:upper} on $\G_1(A)$, restricted to the mixed target,
+$v_A=(E_1^{(A)})^{12A/h}$ has character $\beta^6$. Take $6rt\equiv a\pmod h$.
+The lower function is an invariant member of $A_\ell$ times $v_A^t$, and the
+root on the current source is invariant and rational. For invariant input take
+$t=0$. Each step expresses the old pattern as $B_r$ of the new one. Since
+$B_r$ commutes with $U_s$ for $s\in I'$ and is injective, the new pattern
+is still $I'$-depleted. Its entry at $n$ is the old entry at $rn$, so it is
+still supported on multiples of every prime yet to be removed.
+
+We obtain a function $b'$ at $(B/R;(B/R)d_{I'})$ with
+$\pat(D_Qb)=B_R\pat(b')$; for $S=\varnothing$ there is no descent.
+The active product is now $\prod_{r\in S}r^{\ord_r B-1}$, strictly smaller
+also for $S=J$ or $S=\varnothing$. Let $u'$ be the \emph{undepleted} column
+product at $B/R$ supplied by induction for $b'$. At a free index of exact
+support $S$, write $n=Rk$. Both $n,k$ are free of $I'$, and hence
+\[
+ \alpha_Q e_n=\pat(b')_k=\alpha_{I'}\pat(u')_k,
+ \qquad e_n/\alpha_I=\pat(u')_k .
+\]
+The signed class of $n\bmod B$ determines its support and the signed class of
+$k\bmod B/R$, even if $r\mid k$ for one or more $r\in S$. If $B\mid n$ then
+$B/R\mid k$, and the undepleted column pattern there is zero. Thus this
+block of $e_n/\alpha_I$ extends by zero to a signed table. Lift it at $B$ and
+divide the \emph{parent} $b$, not $b'$ or $D_Qb$, by the $I$-depletion of
+that lift. No other free block changes. After the final block the residual
+vanishes on all free indices, hence everywhere. Adding the parent exponent
+vectors proves the proposition.
+\end{proof}
+
+Finally the zero pattern gives a congruence root. It is the character of
+that root, not merely its $\ell$th power, that must be removed.
+\begin{proof}[Proof of Theorem~\ref{at:thm:factor}]
+Take $h=\ell^{\ord_\ell N}$, $B=M=N$, $I=\varnothing$ and let
+$f\in A^1_\ell(N)$. Proposition~\ref{at:prop:patterns} supplies
+$u_{\mathbf b}$ with $\pat(f/u_{\mathbf b})=0$. This quotient is an invariant
+function times an integral-series eigen-unit. By Corollary~\ref{cor:patzero}
+and Proposition~\ref{mx:prop:model}, $f/u_{\mathbf b}=c\kappa^\ell$ with
+$c\in\Q^\times$ and a rational Puiseux congruence eigenfunction $\kappa$.
+Let $\theta$ be the character of $u_{\mathbf b}$ and $\psi$ that of $\kappa$.
+As $\psi^\ell=\theta^{-1}$ and $\theta^h=1$, $\psi$ is primary. Apply
+Lemma~\ref{ch:lem:compat} at a common modulus for $\kappa$ itself, $N$ and
+the character values. Lemma~\ref{ch:lem:upper} then gives $\psi=\beta^a$;
+in particular it has order dividing $h$, not just $\ell h$. With
+$6t\equiv a\pmod h$, the function $k=\kappa/v_N^t$ is invariant and rational
+on $\G_1(N)$. The function $u=u_{\mathbf b}v_N^{\ell t}$ is an invariant
+rational unit, and $f=c u k^\ell$. This includes $N=\ell$, for which the
+terminal target was $X(1)$. Conversely a rational unit times an $\ell$th
+power and a rational constant has $\ell$-divisible open orders.
+\end{proof}

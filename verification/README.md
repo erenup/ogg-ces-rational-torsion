@@ -90,3 +90,7 @@ The proof copies also cite checkers and exploration scripts for the ℓ ≥ 5 pa
 ## Public reviews
 
 The kept public report copies are the paper reviews 27–34; reports 01–26 are represented by `verification/reviews/SOURCE_REVIEWS.md`. Local paths, workspace names, and process-only wording are removed; findings, verdicts, corrections, tests, and bound mathematical hashes are retained. The index is `verification/reviews/README.md`, and the source-review table gives the correction destinations.
+
+## Checks of the merged paper
+
+The folder `j1n/` contains the data file `cuspidal_N200.tsv`, the checkers `check_cuspidal_table.py` and `check_index_matrices.py`, and the certificate folder `level195/`, as shipped with the merged paper and copied unchanged, together with the recorded outputs of the two checkers. These checks are not run by `run.py`; the commands and the SHA-256 values of the recorded outputs are listed in `VERIFICATION.md`. The material above in this file concerns the earlier version (tag v1.0).
