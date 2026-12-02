@@ -1,0 +1,6 @@
+N=133 H=(-1,2) ell=3 genus=35 cusps=12
+  C=[3, 9] log_ell(C,G,Gfixed,GcapU)=(3,5,3,3)
+  bare=[3, 9, 9, 27] real=[3, 27] |bare|=6561 |U|=81 U/C=[3]
+  weight=1 bits=(1, 0) witness_order=27 U/(U cap G)=[3]
+  rational=[3, 27] order=81 rational_cosets_mod_C=3 nonrational_real_mod_C=0 nonreal_mod_C=240
+vector	133	27	23,2,10,16,5,14,4,14,4,1,4,18,26,26,1,0,18,25,5,0,2,4,9,19,21,26,17,21,5,26,14,14,1,4,1,23,9,24,26,4,14,17,15,19,21,21,26,3,18,0,21,18,24,14,6,24,17,17,23,20,20,25,10,17,17,21,0,17,19,26

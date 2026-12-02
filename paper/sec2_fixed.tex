@@ -1,0 +1,1025 @@
+\section{When \texorpdfstring{$T(N,H)\ne C(N,H)$}{T(N,H) differs from C(N,H)}}\label{fx:sec:fixed}
+
+A non-zero element of $E(N,H)$ has a representative in the cuspidal group precisely when it lies in $F(N,H)$. So
+$F(N,H)=0$ means: every class of $T(N,H)$ outside $C(N,H)$ is outside the cuspidal group; and $F(N,H)=0$ for every
+$(N,H)$ is Question~\ref{op:q:1}.
+
+Throughout this section $\mathfrak g=\Gal(\Q(\zeta_N)/\Q)$; all the cusps of $X_H(N)$ are rational over
+$\Q(\zeta_N)$. $\Div^0_c$ is the group of the divisors of degree zero of $X_H(N)$ supported on the cusps, and
+$\mathrm{Prin}\subseteq\Div^0_c$ the subgroup of the principal ones; so $\Div^0_c/\mathrm{Prin}=\mathcal{C}(N,H)$, and
+$\mathfrak g$ acts on the three groups. $Y_{H,\Q(\zeta_N)}$ and $Y_{H,\C}$ are the base changes of $Y_H$, and the units
+of a curve over a field include the constants.
+
+The sequence $0\to\mathrm{Prin}\to\Div^0_c\to\mathcal{C}(N,H)\to0$ and its Galois cohomology are those of
+\cite[Introduction, (1.1)]{Yoo3} for $X_0(N)$, where the question whether the Galois-stable divisors of $\Div^0_c$ map
+onto $\mathcal{C}(N,H)(\Q)$ is attributed to K.~Ribet, and of \cite[proof of Proposition~6.7]{Lup2} for $X_H(p)$,
+$p$ prime. The first theorem carries this over to $X_H(N)$.
+
+\begin{theorem}[descent]\label{fx:thm:descent}
+\[ F(N,H)=\ker[\Pic(Y_H)\to\Pic(Y_{H,\C})]=\ker[H^1(\mathfrak g,\mathrm{Prin})\to H^1(\mathfrak g,\Div^0_c)]
+\isom H^1(\mathfrak g,\mathrm{Prin}). \]
+The rational cusp splits degree. With $G=H/\langle-1\rangle$ and $\cO(Y')^\times$,
+$\cO(Y'_{\Q(\zeta_N)})^\times$ the units \emph{with constants} of $Y'$ over $\Q$ and over $\Q(\zeta_N)$, respectively,
+this is also
+\[ H^1(\mathfrak g,(\cO(Y'_{\Q(\zeta_N)})^\times)^G)\isom
+\ker[H^1(G,\cO(Y')^\times)\to H^1(G,\cO(Y'_{\Q(\zeta_N)})^\times)]. \]
+The connecting map sends a fixed class with divisor lift $v$ to $\sigma\mapsto\sigma v-v$.
+\end{theorem}
+
+\begin{proof}
+Let $X'$, $Y'$, $Y_H$ and $G$ be as before; by Lemma~\ref{sq:lem:models} the curve $X'$ may be replaced by $X_1(N)$.
+Write $\mathcal U=\cO(Y'_{\Q(\zeta_N)})^\times$, the constants included. Then $\mathcal U^{\mathfrak g}=\cO(Y')^\times$,
+$\mathcal U^G=\cO(Y_{H,\Q(\zeta_N)})^\times$; for the second identity an invariant rational function descends in the function
+field, and being a unit is equivalent upstairs and downstairs by valuations. The two actions commute. Use Theorem~B,
+$J_1(N)(\Q)_{\tors}=C(N,\{\pm1\})$, not such an equality on $X_H(N)$.
+
+\emph{Descent on a single open curve.} Both $X_H(N)$ and $X'$ have a rational cusp $o$ (use the appropriate rational
+cusp of the chosen rational model). It splits degree and identifies $\Pic(X_H(N))$ with $\Z\oplus J_H(N)(\Q)$; the
+rational point removes the Brauer obstruction to a rational Picard class being a line bundle. Localization removes the
+classes of \emph{closed} cusp divisors. Therefore $\Pic(Y_H)=J_H(N)(\Q)/C(N,H)$ and
+$\Pic(Y_{H,\Q(\zeta_N)})=J_H(N)(\Q(\zeta_N))/\mathcal{C}(N,H)$, where $\mathcal{C}(N,H)$ is the geometric cusp group
+since all the cusps are $\Q(\zeta_N)$-points. These calculations also hold with primes on the curves. The kernel of base
+change for $Y_H$ is exactly $(T(N,H)\cap\mathcal{C}(N,H))/C(N,H)$: all of $\mathcal{C}(N,H)$ is torsion by
+Manin--Drinfeld, and a lift of a class which vanishes over $\Q(\zeta_N)$ lies in $\mathcal{C}(N,H)$ itself. On $Y'$ the
+kernel is zero by Theorem~B.
+
+For a constant field extension $Z_{\Q(\zeta_N)}/Z$ on either open, the kernel of $\Pic(Z)\to\Pic(Z_{\Q(\zeta_N)})$ is
+$H^1(\mathfrak g,\cO(Z_{\Q(\zeta_N)})^\times)$. Explicitly take a rational divisor $E$ principal on $Z_{\Q(\zeta_N)}$,
+say $E_{\Q(\zeta_N)}=\divv_Z(\phi)$. Send it to the unit cocycle $\sigma \phi/\phi$; changing $\phi$ changes it by
+a unit coboundary. If it is a unit coboundary, $\phi$ times a unit is rational, so $E$ was principal. Conversely, Hilbert 90
+in the function field writes any unit cocycle as $\sigma \phi/\phi$; its interior divisor is $\mathfrak g$-invariant and
+descends as an integral divisor (constant extension \'etale). This proves both directions without any freeness
+hypothesis on the \emph{diamond} action. In particular $H^1(\mathfrak g,\mathcal U)=0$ and
+$H^1(\mathfrak g,\mathcal U^G)=(T(N,H)\cap\mathcal{C}(N,H))/C(N,H)$ canonically with this convention.
+
+\emph{Two restriction maps and their actual cocycles.} For $\mathfrak G=G\times\mathfrak g$ the low-degree restriction sequence
+for $\mathfrak g\triangleleft \mathfrak G$ gives $H^1(G,\cO(Y')^\times)\simeq H^1(\mathfrak G,\mathcal U)$ because $H^1(\mathfrak g,\mathcal U)=0$. The
+corresponding sequence for $G\triangleleft \mathfrak G$ identifies $H^1(\mathfrak g,\mathcal U^G)$ with the kernel of restriction to
+$H^1(G,\mathcal U)^{\mathfrak g}$. The composite $H^1(G,\cO(Y')^\times)\to H^1(\mathfrak G,\mathcal U)\to H^1(G,\mathcal U)$ simply includes the units
+(inflate on $G$, then restrict to $G$). Invariants on the target do not alter its kernel.
+
+The embedding in $H^1(G,\cO(Y')^\times)$ is not just an equality of orders. Write $E$ for a divisor on $Y_H$ principal
+after base change, $\phi\in\Q(\zeta_N)(X_H(N))^\times$ with $\divv_{Y_H}(\phi)=E_{\Q(\zeta_N)}$. Its pullback to $Y'$ is
+rational and principal after base change; by the preceding zero kernel there is a function
+$f\in\Q(X')^\times$ with $\divv_{Y'}(f)=\pi^*E$. Set $\mathfrak u=f/\pi^*\phi\in \mathcal U$. Then $g(\mathfrak u)/\mathfrak u=g(f)/f$ and
+$\sigma(\mathfrak u)/\mathfrak u=(\sigma \phi/\phi)^{-1}$. Thus the inflations of $g\mapsto g(f)/f$ and $\sigma\mapsto\sigma \phi/\phi$ are
+cohomologous in $H^1(\mathfrak G,\mathcal U)$. The cocycle $u_g=f/(gf)$ of the proof
+of Theorem~\ref{sq:thm:a} is the inverse of this first cocycle, \emph{exactly the single sign change} obtained by
+using the dual trivialization on both sides. Interior inertia causes no extra quotient here: $E$ already descends as a
+divisor; its pullback has the required multiples of every ramification index. Conversely the two restriction sequences
+show every element of this coefficient-change kernel comes from such an $E$.
+
+\emph{The two principal-lattice kernels.} Set $\Div^0_c=\Div^0(\text{cusps})$,
+$\mathrm{Prin}=\mathrm{principal}(\text{cusps})$, both for $X_H(N)_{\Q(\zeta_N)}$; there are exact sequences
+$0\to\mathrm{Prin}\to\Div^0_c\to\mathcal{C}(N,H)\to0$ and $1\to\Q(\zeta_N)^\times\to \mathcal U^G\to\mathrm{Prin}\to0$.
+Hilbert 90 on constants identifies $H^1(\mathfrak g,\mathcal U^G)$ with the kernel of the boundary
+$H^1(\mathfrak g,\mathrm{Prin})\to H^2(\mathfrak g,\Q(\zeta_N)^\times)$. The first sequence identifies
+$(T(N,H)\cap\mathcal{C}(N,H))/C(N,H)$ with $\ker[H^1(\mathfrak g,\mathrm{Prin})\to H^1(\mathfrak g,\Div^0_c)]$ by
+sending a fixed cusp class with lift $v$ to $\sigma v-v$. In fact \emph{both kernels are all of
+$H^1(\mathfrak g,\mathrm{Prin})$ here}. In the first, $\Div^0_c=\Z[\text{cusps}-\{o\}]$ via $s\mapsto s-o$, a
+permutation lattice; $H^1(\mathfrak g,\Div^0_c)=0$ by finite stabilizers (Shapiro and $\Hom(\text{finite},\Z)=0$). In
+the second, choose a $\Q$-uniformizer at the smooth rational cusp $o$. Leading coefficient there is a multiplicative
+$\mathfrak g$-equivariant retraction $\mathcal U^G\to\Q(\zeta_N)^\times$, also for poles and zeros. This splits off the
+constants and makes the connecting map zero. This need not hold for a curve with no rational place. At the cocycle
+level take a rational divisor $E$ in the kernel, lifted to $X_H(N)$ with degree zero, and a cusp divisor $v$
+representing its class over $\Q(\zeta_N)$. Choosing $\divv_{X_H(N)}(\phi)=E_{\Q(\zeta_N)}-v$ gives
+$\divv(\sigma \phi/\phi)=-(\sigma v-v)$; this accounts for the same unavoidable choice of sign, not an abstract discrepancy of
+kernels.
+\end{proof}
+
+\begin{proposition}[reductions]\label{fx:prop:reductions}
+Let $\ell$ be $2$ or $3$, and write $H[\ell^\infty]$ for the $\ell$-Sylow subgroup of $H$.
+\begin{enumerate}
+\item[(i)] Let $f\colon X_{H_1}(N_1)\to X_{H_2}(N_2)$ be the map that forgets the marking down to a divisor $N_2$ of
+$N_1$, with $H_2$ the image of $H_1$ in $(\Z/N_2)^\times$, or the map of a subgroup $H_1\subseteq H_2$ at one level
+$N_1=N_2$. If the degree of $f$ is prime to $\ell$, and $E(N_1,H_1)[\ell^\infty]$ and $E(N_2,H_2)[\ell^\infty]$ have the
+same order, then $f^*$ maps $F(N_2,H_2)[\ell^\infty]$ isomorphically onto $F(N_1,H_1)[\ell^\infty]$.
+\item[(ii)] At a fixed level, (i) applies to the subgroup $\langle H[\ell^\infty],-1\rangle$ of $H$.
+\item[(iii)] At $\ell=2$, (i) applies to the map that lowers to one the exponent of every odd prime of $N$, and to the
+map that forgets the prime $2$ when $2\parallel N$. Nothing is asserted for the lowering of $2^a$ to $2$ when $a\ge2$.
+\item[(iv)] At $\ell=3$, $E(N,H)[3]=0$ if $2\mid N$ or $9\mid N$. Otherwise (i) applies to the map that lowers to one
+the exponent of every prime other than $3$, and to the map that forgets the prime $3$ when $3\parallel N$. If
+$E(N,H)[3]\ne0$ after these reductions, the remaining primes are all $1\bmod3$; and then (i) applies to the map that
+forgets a prime $p$ whenever the image of $H$ at that level contains the whole $3$-Sylow subgroup of $(\Z/p)^\times$,
+placed at $p$ alone.
+\end{enumerate}
+At each step the group at the lower level is the image of $H$. The reductions concern $E(N,H)[\ell^\infty]$ and
+$F(N,H)[\ell^\infty]$.
+\end{proposition}
+
+\begin{proof}
+\emph{The groups.} By the proof of Theorem~\ref{sq:thm:a}, $E(N,H)=\Pic(Y_H)_{\tors}$; and by
+Theorem~\ref{fx:thm:descent}, $F(N,H)$ is the kernel of $E(N,H)\to\Pic(Y_{H,\C})$: over $\C$ a class vanishes on the
+complement of the cusps exactly when a cuspidal divisor represents it, and the cusps are rational over the cyclotomic
+field. In this proof $E_N$, $F_N$ are the $\ell$-primary parts of $E(N,H)$, $F(N,H)$, and $E_M$, $F_M$ those of the
+groups of the image $H_M$ of $H$ at a divisor $M$ of $N$.
+
+\emph{Proof of (i).} For $M\mid N$, forgetting to the marking of order $M$ gives a finite morphism $f$ over $\Q$ to the
+curve of $H_M$; the inverse image of the cusps is exactly the cusps. On the open curves the pull-back and the norm
+satisfy $\mathrm{Nm}\,f^*=d$, $d=\deg f$: pull back a closed point with its ramification multiplicities and push down
+with its residue degrees. Norms of rational functions give the same identity on divisor classes, and this works after
+base change to $\C$ too. Let $\ell\nmid d$ and $|E_N|=|E_M|$. Then $f^*$ is injective on $E_M$ by the
+norm, hence maps it onto $E_N$ by the orders. If $f^*\alpha$ vanishes over $\C$, so does $d\alpha$, hence
+$\alpha$, since $\alpha$ has $\ell$-power order. The converse is immediate by pull-back. So $f^*$ maps $F_M$ isomorphically onto $F_N$; the same argument applies to
+the map of a subgroup at one level.
+
+For degree bookkeeping let $J_2(n)=\prod_{p^a\parallel n}p^{2(a-1)}(p^2-1)$ be the number of primitive residue pairs.
+The index in $\SL_2(\Z)$ of the intermediate group is $J_2(n)/|H_n|$: primitive bottom rows label cosets before
+dividing by the free scalar action, and $-1$ belongs to every group. At level $1$ take both factors as $1$. Thus
+\[ d=J_2(N)\,|H_M|/(J_2(M)\,|H|). \]
+In particular lowering the exponent of a retained prime $p$ by $k$ has degree $p^{2k}/|\ker(H\to H_M)|$, a power of $p$
+(including $1$). Forgetting one prime appearing exactly once has degree $(p^2-1)/|\ker(H\to H_M)|$; its kernel is the
+\emph{axis subgroup} in the discarded factor, not the projection onto that factor.
+
+\emph{Proof of (ii).} Set $H'=\langle H[\ell^\infty],-1\rangle\le H$. The map $X_{H'}(N)\to X_H(N)$ has degree
+$[H:H']$, prime to $\ell$. By the proof of Proposition~\ref{co:prop:groups}, the binary part of $E(N,H)$ depends only
+on $H[2^\infty]$ and the cubic part only on $H[3^\infty]$. So the two orders agree, and (i) applies.
+
+\emph{Proof of (iii).} Lower all odd powers to exponent one. The index is odd and $H\to H_M$ has odd-order kernel,
+hence identifies the $2$-Sylows, the global sign, $H/H^2$, and the $2$-torsion mapping into that quotient. The binary
+part of the rule uses only these, the rows $(t_p,\theta_p)$ of the odd primes, which are defined modulo $p$, and the
+rows of the powers of $2$ (with their tests modulo twice the power). The latter are unchanged since the whole $2$-part
+was retained. So the integers $s$ and $h$ are the same. If $2\parallel N$, forgetting this $2$ has degree $3$ and the
+group of units of the discarded field $\F_2$ is trivial. There was no binary conductor row ($1\le j<v_2(N)$ is empty).
+Once again the two binary orders agree, and (i) applies, classes of order four included.
+
+Targets $1,2,4$ here have no odd factors
+being suppressed (or only the deletion $2\to1$). For $M=3,5$ the binary row list is that of the one odd prime,
+exhausted by its row as in the proof of Corollary~\ref{co:cor:P}; this remains so
+with an extra single factor $2$ and with higher odd exponent. The target itself has genus zero.
+
+\emph{Proof of (iv).} The rule gives $c=0$ for even level and for
+$9\mid N$. In the remaining case remove all higher exponents at $p\ne3$. The index is prime to $3$. The local image
+orders mod the primes have not changed. An elliptic root in the lower group, when at least one prime other than $3$ is
+present, has order $3$ and lifts uniquely in the $3$-primary subgroup (the reduction kernel has order prime to $3$). At
+each $p\ne3$ the reduction was a nonidentity cube root; its lift $a$ satisfies $a^3=1$ and $a-1$ is a unit, so
+$a^2+a+1=0\bmod p^v$. The converse is reduction. Thus the integers $c$ agree. Now, if $3\parallel N$, the
+forgetful degree for deleting this factor is $8/|\ker|$, where the kernel has order $1$ or $2$. Any order-three lift
+has residue $1\bmod 3$, which satisfies the required quadratic congruence there. The elliptic and local tests at the
+other primes are unchanged. Again the integers $c$ agree. For levels $1$ and $3$ both groups vanish. This proves the
+reduction to a squarefree level prime to $3$.
+
+Suppose that $E(N,H)[3]\ne0$ after these reductions, so all remaining primes are $1\bmod 3$ and all local
+projections have a nontrivial $3$-part. Let $N'$ be a product of primes $p$ for which $H$ contains the whole $3$-Sylow subgroup of $\F_p^\times$, placed at $p$
+alone, and $M$ the product of the other primes of this squarefree level. The kernel of $H\to H_M$ is a subgroup of
+$\prod_{p\mid N'}\F_p^\times$ containing its entire $3$-Sylow subgroup. Hence the $3$-adic valuation of its order is
+$\sum_{p\mid N'}v_3(p-1)=\sum_{p\mid N'}v_3(p^2-1)$. The degree is prime to $3$. Conversely this equality of orders forces
+containment of all these pure axes, since the ambient group is abelian. This is the exact criterion for such a
+forgetful degree to be prime to $3$ in this setting.
+
+Any primitive cubic elliptic tuple downstairs can first be lifted to the upstairs $3$-Sylow (surjectivity on primary
+parts). Its discarded coordinates might initially have larger order; independently multiply each by an element of its
+full ambient $3$-Sylow axis to set that coordinate to a chosen primitive cube root. This produces a genuine elliptic
+root upstairs, contrary to $E(N,H)[3]\ne0$. Conversely an upstairs root projects to one if the target has
+a retained prime. If no primes remain, $H$ contains independent primitive roots everywhere already; and if just one
+remains its projection contains a primitive root and the same lifting argument applies. Thus $E(N,H)[3]\ne0$
+leaves at least two primes. With at least two retained primes the integer $c$ of the rule is still $1$, and
+(i) applies. Removing all such axes at once leaves no further pure ambient Sylow axes: because the
+deleted axes were fully present, any pure axis in the projection would lift back to a pure axis by canceling the
+deleted coordinates on the $3$-part.
+\end{proof}
+
+\begin{theorem}[two primes]\label{fx:thm:two}
+At $3$, $F(N,H)[3^\infty]=0$ if $3\nmid N$ and $N$ has at most two distinct prime factors, and whenever
+Proposition~\ref{fx:prop:reductions} reduces the cubic problem to at most two. When $E(N,H)[3]\ne0$ there, neither of
+its two non-zero classes vanishes in $\Pic(Y_{H,\C})$; equivalently $j$ is not a modular unit times a cube on
+$X_H(N)_\C$. At $2$,
+$F(N,H)[2^\infty]=0$ if $v_2(N)\le1$ and there are at most two distinct odd primes. Exponents at the odd primes are
+arbitrary, and the conclusion includes doubles of quartic labels. Since $E(N,H)$ has exponent dividing twelve,
+$F(N,H)=0$ when both hypotheses apply.
+\end{theorem}
+
+\begin{proof}
+\emph{The part at $3$. Step 1: the class to be excluded.} The letters $a$, $b$, $d$ and $f$ are used locally in this
+proof: each is declared in the step where it occurs and keeps that meaning only there. The variable on the upper
+half-plane is
+$z'=Nz$, as in \cite{Streng}. An element $\gamma$ of $\G_H$ acts on $z'$ by the matrix $\gamma_N$; we write
+$\G^H=\{\gamma\in\SL_2(\Z):\gamma_{12}\equiv0\bmod N,\ \gamma_{11}\bmod N\in H\}$ for the group of these matrices and
+$\G^1(N)$ for its subgroup with $\gamma_{11}\equiv1$. Multipliers are written at these matrices: $\kappa(\gamma)$ here
+is the $\kappa(\gamma_N)$ of \eqref{ru:eq:1} and \eqref{ru:eq:2}. For $v\in\Pi$ the product $W_v$ is here the product of
+the functions $H_k(z')^{v_k}$ of \cite{Streng}, which is $i^{W(v)}$ times the $W_v$ of
+Proposition~\ref{sq:prop:presentation}; the two formulas hold for it, the upper right entry of the matrix in \eqref{ru:eq:1} being read
+as $\gamma_{12}/N$ (below they are used only at integral multiples of a vector $\mathbf x$ with
+$Q_1(\mathbf x)=Q(\mathbf x)=0$, where the terms with that entry are absent). The functions $j$ and $\gamma_2$ are taken at
+$z'$: $j$ is the function of the map that forgets the level structure in this chart. On $X_H(N)_\C$ the automorphism
+$z\mapsto-1/(Nz)$ preserves the cusps and exchanges $j(z)$ and $j(Nz)$, so the assertion of the theorem on $j$ does not
+depend on this choice. By the proof of
+Theorem~\ref{sq:thm:a}, $E(N,H)=\Pic(Y_H)_{\tors}$, and by Theorem~\ref{fx:thm:descent} the kernel of
+$E(N,H)\to\Pic(Y_{H,\C})$ is $F(N,H)$: a representative on the compact curve restricts to a principal divisor on the
+complement of the cusps precisely when it is linearly equivalent to a divisor on the cusps. Its degree remains zero.
+This also shows why changing the lift of a class to $T(N,H)$ cannot affect the answer.
+
+Theorem~\ref{ru:thm:b} (Steps~2--4 and~7 of its proof, especially \eqref{ru:eq:1}--\eqref{ru:eq:2}) gives the following
+inputs. Nonzero cubic excess here means $N$ is odd, $3\mid|\mathrm{im}(H\bmod p)|$ for every $p\mid N$, and there is no
+$a\in H$ with $a^2+a+1=0\bmod N$. The cubic subgroup is cyclic of order three; weight $4$ with trivial sign generates it.
+There is no order-three elliptic inertia on $Y_H$. The very small levels have no excess. At a single prime power with
+the local image divisible by three, the unique local order-three subgroup in the units is in $H$, and its nonidentity
+elements are roots of the quadratic (reduction has a $p$-power kernel). Hence $c=0$
+at a prime power.
+
+Here is a direct identification of the test function.
+Let $\gamma_2$ be the function of Section~\ref{sec:common}, with $\gamma_2^3=j$. Its multiplier on
+$\SL_2(\Z)$ is $\kappa^{-4}$, where $\kappa$ is the weight-one eta-square character. It has trivial multiplier on every
+open stabilizer in $\G^H$: there is no elliptic stabilizer of order three, and a stabilizer of order dividing four
+upstairs is killed by the fourth power. Thus $D_j=(\divv_{\mathrm{open}}j)/3$ is an integral rational divisor, locally the
+divisor of $\gamma_2$. Its class has order dividing three.
+
+To see its exact rational label, take $\mathbf x=3e_1-3e_2+e_3\in\Pi$, for which $(W,Q_1,Q)(\mathbf x)=(1,0,0)$. With $W_v$ as above,
+$f=\gamma_2W_{4\mathbf x}$ is invariant on $\G^1(N)$, has rational
+Fourier expansion there (the leading fractional eta and weight powers cancel; the leading Siegel constant is $i^4$), and
+has open divisor the pull-back of $D_j$. For every lift $\gamma$,
+$f/(f\circ\gamma)=\kappa(\gamma)^4W_{4\mathbf x}/(W_{4\mathbf x}\circ\gamma)$. This is exactly \eqref{ru:eq:2} of the proof
+of Theorem~\ref{ru:thm:b} with weight $4$ and trivial sign. The vector $\mathbf x$ exists, that is $N\ge6$, because $c=1$ requires at least two
+primes $\equiv1\bmod 3$. The two classes are therefore $[D_j]$ and $2[D_j]$ (independent of a simultaneous cocycle
+inversion). Over $\C$, $[D_j]=0$ if and only if $j=ub^3$, with $b\in\C(X_H(N))^\times$, $u\in\cO(Y_{H,\C})^\times$: compare open
+divisors on each side. Since $3[D_j]=0$, testing $[D_j]$ suffices for both.
+
+\emph{Step 2: remove repeated primes, without dividing by three.} Write $n=\mathrm{rad}(N)$,
+$H_n=\mathrm{im}(H\to(\Z/n)^\times)$. The kernel on the true unit groups has order dividing $\prod_{p^e\parallel N}p^{e-1}$.
+The $3$-Sylows of $H$ and $H_n$ are therefore isomorphic. A quadratic root downstairs has order three, nonidentity at
+every prime. Its lift $a$ of order three upstairs still has $a-1$ invertible, hence $a^2+a+1=0$ by $a^3=1$. Conversely a root
+upstairs reduces to a root. The local-image tests are unchanged, so $c=1$ downstairs as well.
+
+The forgetful map $X_H(N)\to X_{H_n}(n)$ is of degree prime to three. Indeed, the triangular level group at $N$ surjects
+onto its counterpart at $n$ (lift its diagonal from $H$ and its free nondiagonal entry arbitrarily). The relative index
+thus divides the order of the kernel of $\SL_2(\Z/N)\to\SL_2(\Z/n)$. At each step $p^{i+1}\to p^i$ the kernel consists of
+$1+p^iA$ with $\mathrm{tr}\,A=0\bmod p$, of order $p^3$; surjectivity follows by adjusting a primitive matrix lift to
+determinant one. The Chinese remainder theorem gives the result. Both groups contain $-I$. If $j=ub^3$ upstairs on a map of degree $d$, norm gives
+$j^d=\mathrm{Nm}(u)\,\mathrm{Nm}(b)^3$ downstairs; the norm of an open unit is an open unit, since preimages of cusps are
+exactly cusps. B\'ezout with $3$ gives the same factorization for $j$ downstairs when $3\nmid d$. It suffices to consider
+$n=pq$, $p\ne q$, both $1\bmod 3$.
+
+\emph{Step 3: geometric units on full level, and the integrality that is needed.} Fix this squarefree $n$. Work on one connected complex
+full-level component $X(n)$. For $a\in(n^{-1}\Z/\Z)^2-\{0\}$ let $[a]$ denote its Siegel function modulo nonzero
+constants. Negation does not change this symbol. It need not itself be invariant under $\G(n)$: it has unit
+absolute-value multiplier of finite order and no open divisor, and its $12n$th power is an ordinary unit. We use formal
+products of the symbols, including ones with multiplier. Streng \cite[Lemma~2.13(1)--(7)]{Streng} supplies the product,
+shift and transformation laws for the individual functions; \emph{not} the generation of all geometric units on the
+full-level component. On $\G(n)$, each symbol has multiplier $\kappa$ times a root of unity of order dividing $2n$. In
+particular evaluating at $T^n=\mat{1}{n}{0}{1}$ and projecting to the $3$-part of its multiplier detects the total
+exponent modulo $3$: $\kappa(T^n)=\exp(2\pi in/12)$, nontrivial in its cubic part. Denote this weight by $W$. It is
+defined on products modulo constants, and permuting the indices does not alter it. All our levels here are prime to $6$.
+
+We verify rational fullness and then the \emph{separate} denominator step. Geometric cusps of $X(n)$
+correspond to primitive columns $v\bmod n$ up to sign, with width $n$: use $\G(n)\backslash\SL_2(\Z)/\langle\pm T\rangle$
+and take the first column; every primitive column extends to a matrix and its other extensions differ by a column
+multiple. By the product and transformation laws the cusp order of $[a]$, in the parameter of width $n$, is
+$(n/2)B_2(\{a\cdot v\})$, where $B_2(t)=t^2-t+1/6$. The rank of the rational order matrix on all nonzero indices is exactly
+the number of cusps minus one. Here are details which will also certify completeness of the relations in
+Step~4:
+\begin{itemize}
+\item Extend a relation among its rows indexed by cusps to an even function $\varrho(v)$ on primitive columns (i.e.\ a
+functional on the cusp coordinates). If it annihilates every nonzero index, $\Phi(a)=\sum_v\varrho(v)B_2(\{a\cdot v\})$ vanishes
+off $a=0$ in the full group of indices including zero. Its finite Fourier transform is therefore constant.
+\item At a primitive frequency $\nu$, the absolutely convergent Fourier expansion
+$B_2(\{s\})=\sum_{m\ne0}\exp(2\pi ims)/(2\pi^2m^2)$ (integrate twice for the coefficients) gives, up to a fixed nonzero
+common factor, $\sum_{m\ne0,(m,n)=1}\varrho(m^{-1}\nu)/m^2$: a multiple of a primitive column can be primitive only for a unit
+multiple. This operator on even functions is invertible. The two terms $\pm1$ give $2\,\mathrm{id}$; the sum of norms
+of the others is strictly below $2$ since $\sum_{m\ge2}1/m^2<\int_1^\infty x^{-2}\,dx$. It takes constants to a nonzero
+multiple of themselves. Hence $\varrho$ is constant. Conversely degree is zero for every symbol after taking its $12n$th
+power. This proves the asserted rank over $\Q$ since the order entries are rational.
+\end{itemize}
+
+For any complex unit $u_0$ on $Y(n)$ compare its divisor with that span, clear denominators and a common
+character order. A positive power $u_0^d$ is a Siegel product of level dividing $n$, up to constant: the compact divisor
+of the quotient is zero. This alone does \emph{not} permit division by the $3$-part of $d$. The input for that division
+is Kubert and Lang \cite[\S1, Theorem~2, p.~225]{KubLang}. It says that a root of odd degree of an element of their
+group of Siegel units of level $n$, if it is a modular function, is itself in that group, constants allowed. Apply it
+to $u_0^{d'}$, where $d=3^ed'$ and $3\nmid d'$. Its
+modular-function-field hypothesis holds after scalar normalization: at the full-level infinity parameter the normalized
+$d$th power has coefficients in $\Q(\zeta_n)$ by the product expansion, and the root with normalized leading coefficient
+has coefficients there by recursive extraction in characteristic zero; its leading order is integral since $u_0$ is
+invariant on $\G(n)$. Thus it is a level $n$ modular function with cyclotomic Fourier coefficients. There are no
+indices of order two at odd $n$. Consequently $u_0^{d'}$ is an integral level-$n$ product modulo constants.
+
+If $j=ub^3$ on $X_H(N)$, the nowhere-zero analytic function $g=\gamma_2/b$ has multiplier $\kappa^{-4}$ on $\G^H$, and finite
+meromorphic orders at the cusps. On $\G(n)$, $g/W_{-4\mathbf x}$ is an \emph{ordinary} geometric unit by \eqref{ru:eq:1}
+of the proof of Theorem~\ref{ru:thm:b}. Apply the previous paragraph and put back the integral product
+$W_{-4d'\mathbf x}$. We obtain an exponent class $\mathfrak e$ for $g^{d'}$ modulo constants with
+$W(\mathfrak e)=-4d'\ne0\bmod 3$. As $g$ transforms by a scalar, $\mathfrak e$ is fixed by the diagonal matrices
+$\mathrm{diag}(\sigma,\sigma^{-1})$ for $\sigma$ in the $3$-Sylow $S$ of
+$H$: these matrices lift to $\G^H$. Surjectivity of reduction follows, for instance, by elementary matrices over the
+prime fields and the Chinese remainder theorem. No Galois-cohomology equality from the descent identity is used.
+
+\emph{Step 4: the relations at two primes, including the one overlap.} Put $O=\Z_{(3)}$ and use the \emph{unsigned} sets
+$\Omega_p=\F_p^2-\{0\}$, $\Omega_q=\F_q^2-\{0\}$. Use the canonical
+primary decomposition of $n$-torsion. Set $P_p=O[\Omega_p]$, $P_q=O[\Omega_q]$, with orbit sums of the whole sets denoted by
+$s_p,s_q$. The symbol space before sign is
+\[ M=P_p\oplus P_q\oplus(P_p\otimes P_q). \]
+
+Let $q\ast$ be scalar multiplication by $q$ on $\Omega_p$, and $p\ast$ by $p$ on $\Omega_q$. Let $\mathcal R$ be generated
+by:
+\begin{enumerate}
+\item $(s_p,0,0)$ and $(0,s_q,0)$;
+\item $r_p(a)=((q\ast-1)a,0,-a\otimes s_q)$ for $a\in P_p$;
+\item $r_q(b)=(0,(p\ast-1)b,-s_p\otimes b)$ for $b\in P_q$.
+\end{enumerate}
+
+These are actual constant products. At each primitive cusp $v$ the $p$-coordinate of $v$ is nonzero, so dotting with
+all $p^2$ local vectors gives each residue $p$ times. The identity $p\sum_{i=0}^{p-1}B_2(\{t+i/p\})=B_2(\{pt\})$ follows
+directly from the polynomial or its Fourier series. At $t=0$ subtract the term of the zero index to get the pure sum. At the phase
+of $y$, subtract the axis term to get the mixed relation comparing $[py]-[y]$ to $\sum_{x\in\Omega_p}[x,y]$; use $q$ for the
+other axis. Vanishing orders imply a constant after the common power, hence a constant before taking it as well.
+
+Projection of the mixed relations to the tensor summand has image $P_p\otimes s_q+s_p\otimes P_q$; its only overlap is
+the line on $s_p\otimes s_q$. In fact $s_p$ and $s_q$ each extend to a basis over $O$; use the resulting tensor basis.
+The preimage of zero in $P_p\oplus P_q$ is the line generated by $(s_p,-s_q)$, whose two axis images are zero because the
+scalars permute the sets. Thus $\mathcal R$ is the direct sum of its two pure lines and
+\[ \mathcal R_{\mathrm{mix}}=(P_p\oplus P_q)/O(s_p,-s_q). \]
+
+Also $M/\mathcal R$ is free: quotient first by the axes' pure lines; in the tensor term the image of the mixed terms is a direct
+summand, and the mixed relations form the graph of a map on that summand to the remaining axes. In particular $M/\mathcal R$ has a
+filtration with free pieces $P_p/Os_p$, $P_q/Os_q$ and $(P_p/Os_p)\otimes(P_q/Os_q)$.
+
+Project to the simultaneous-sign plus part with $(1+[-1])/2$, denoted by $+$. This is the signed symbol space: a symbol up to
+sign corresponds to $(e_a+e_{-a})/2$. Write $n_p=|\Omega_p|$, $n_q=|\Omega_q|$. The unsigned quotient has rank $n_pn_q-1$. Negation
+has trace $-1,-1,+1$ on the three pieces (it acts freely on each local set). Thus $(M/\mathcal R)^+$ is free of rank $n_pn_q/2-1$.
+There are exactly $n_pn_q/2$ cusps, and Step~3 gives rank $n_pn_q/2-1$ for the cusp orders. Since all listed
+relations go to zero and there is no torsion in the quotient, there is no further kernel: the localized product group
+modulo constants is precisely $M^+/\mathcal R^+$. This proves the integral presentation used at $3$; dimension counting alone on a
+possibly nonsaturated quotient would not do it.
+
+\emph{Step 5: the obstruction is odd under the exchange of the coordinates.} Let $w_0=\mat{0}{-1}{1}{0}$ act on the two coordinates at
+\emph{both} primes. It preserves each axis and commutes with the scalars $p\ast,q\ast$. It conjugates the diagonal action
+of $S$ to its inverse. On signed symbols $w_0^2=1$. In particular it preserves all relations above and acts trivially on
+each whole-set sum and on the overlap generator $(s_p,-s_q)$.
+
+From the exact sequence for $\mathcal R_{\mathrm{mix}}$, after the exact sign projection, there is a natural injection
+\[ H^1(S,\mathcal R^+)\hookrightarrow H^2(S,O)\isom\Hom(S,\Q/O). \]
+
+Indeed $H^1(S,O)=0$ for the two pure lines. For a permutation module $O[S/S']$, $H^1(S,O[S/S'])=H^1(S',O)=0$ (a cocycle
+coordinate transported around a stabilizer loop is a homomorphism from the finite stabilizer to the torsion-free additive
+group). This applies to both permutation modules and their sign summands. The long exact sequence of
+$0\to O\to P_p^+\oplus P_q^+\to \mathcal R_{\mathrm{mix}}^+\to0$ gives the injection. The second identification follows from
+$0\to O\to\Q\to\Q/O\to0$ and averaging over $S$ on $\Q$. All maps commute with $w_0$ acting on both group and
+coefficients. In particular $w_0$ acts by \emph{minus one} on the target, hence on the source; it does not interchange the
+two axes in the overlap. The image consists exactly of characters trivial on the stabilizers of the two local sets: the
+next map is the pair of restrictions (with one sign) by evaluating a permutation coordinate. Folding does not change
+these stabilizers for a $3$-group.
+
+For $\mathfrak e\in(M^+/\mathcal R^+)^S$, the obstruction to lifting to $(M^+)^S$ is its connecting class in $H^1(S,\mathcal R^+)$. By naturality the
+obstruction of $\mathfrak e+w_0\mathfrak e$ is zero. Yet every $S$-invariant exponent has weight zero mod $3$. In a local primitive vector at
+least one coordinate is nonzero, so its stabilizer for a diagonal $3$-group is exactly the kernel of that local
+projection; fixing up to sign gives the same kernel. Both local images have order divisible by three; every orbit of a
+nonzero symbol on either axis or on the mixed stratum has length divisible by three. Invariant exponents are
+$O$-combinations of orbit sums, all of zero weight. We conclude $0=W(\mathfrak e+w_0\mathfrak e)=2W(\mathfrak e)$ in $\F_3$. This contradicts the class
+constructed in Step~3. Together with Steps~1 and~2 this proves the assertions of
+Theorem~\ref{fx:thm:two} at $3$, also for arbitrary powers of either prime.
+
+\emph{The part at $2$. Step 6: reduction.} By Theorem~\ref{fx:thm:descent}, $F(N,H)$ is the kernel of
+$E(N,H)\to\Pic(Y_{H,\C})$. By the proof of Proposition~\ref{fx:prop:reductions} we can remove all repeated
+odd prime factors, a single factor $2$, and replace $H$ by its Sylow-$2$ subgroup. In detail the level maps have odd
+degree and the rational binary excess orders do not change: the projected Sylow, its central sign and its odd-prime
+local binary rows are unchanged. Norm after complex base change then also identifies the geometric kernels. At fixed
+level restriction to the Sylow alone already detects a geometric binary class, since norm times pullback is the odd
+index. With no odd prime the reduced curve has genus zero, and at a single odd prime the rational binary excess is zero
+(Corollary~\ref{co:cor:P}).
+
+Write now $N=pq$, both primes odd and distinct, $H$ a $2$-group. In the rational calculation (Steps~2--6 of the proof of
+Theorem~\ref{ru:thm:b}; Section~\ref{ru:ss:binary}), the binary part is given by the pairs $(w,\chi)$ of the group $B$
+of Section~\ref{ru:ss:labels}: $w\in\Z/4$ and $\chi\in L$, a homomorphism from $H$ to $\F_2$. They obey
+$\chi(-1)=w\bmod2$. At $h^2=-1$ they require $w$ even and $\chi(h)=w/2\bmod2$. The binary relation group $R$ is
+generated by
+\[ r_i=(t_i,\theta_i),\qquad t_i=|\mathrm{im}(H\to\F_i^\times/\{\pm1\})|,\qquad(-1)^{\theta_i(h)}=h^{t_i}\bmod i,
+\qquad i=p,q. \]
+
+Both coordinates are written additively; the character of $H$ with values $\pm1$ that belongs to $\chi$ is
+$(-1)^\chi$. This is the projection to the $2$-primary character
+($\kappa$ is the multiplier of $\eta^2$), not an assumption that the original weight can be chosen zero. In particular a
+pair gives the zero class of the binary part if it belongs to $R$.
+
+If the two independent local signs are \emph{not} in $H$, its only involution is the global sign. Hence $H$ is cyclic of
+order $2^a$, and its maps to both local groups are injective: a nontrivial kernel would contain the global sign. For
+$a=1$ the deck group is trivial. For $a=2$ a generator is a root of $-1$, so the allowed pairs are generated by
+$(2,\theta_p)$. For $a\ge3$ such a root is an even power of the generator; the elliptic condition gives $w=0\bmod4$, and
+$(0,\theta_p)$ disposes of the only sign. In all these cases the \emph{rational} binary quotient is already zero.
+
+We may now assume the independent signs are in $H$. If $p=3$, the $3$-projection consists only of signs and the group is
+the product of its local images: remove the $3$-component of any element by the pure sign there. The two local
+$\theta$'s are independent and span the characters. Subtract the local relations to kill any sign; the remaining weight
+is even by the central condition and is removed by $2r_3=(2,0)$. This disposes of the prime $3$. Interchange $p,q$ if necessary. Below $\gcd(N,6)=1$.
+
+\emph{Step 7: why there is only one integral carry to test.} Use the upper triangular group
+$\mathfrak B=\{\mat{h}{*}{0}{h^{-1}}\}$ of residues modulo $N$, acting on row vectors. A non-zero class in $F(N,H)$ would give
+a congruence unit up to a character with that same binary multiplier. Indeed, in the rational unit cocycle
+$\psi \mathcal W/(\mathcal W\circ\gamma)$ the explicit Siegel product $\mathcal W$ can be divided by a complex unit of $Y'$
+when the class vanishes in $\Pic(Y_{H,\C})$. The quotient transforms by $\psi$, and has a power of level $\G(N)$. See
+Step~8: this is a root \emph{of congruence type}, not an arbitrary analytic root. By Stevens
+\cite[\S3, (3.1)--(3.9), unnumbered Theorem (Kubert), pp.~529--530]{Stevens}, its class modulo constants belongs to
+the even part of the \emph{unsigned} punctured distribution. An ordinary signed Siegel slot maps there as the sum of its
+antipodes.
+
+\emph{Step 8: what a class of $F(N,H)$ would give.} Use $N=pq$ with distinct primes and $\gcd(N,6)=1$. Write
+$\mathfrak B=\mathfrak B_H=\{\mat{h}{*}{0}{h^{-1}}\bmod N\}$ and $\tilde\G$ for its inverse image in $\SL_2(\Z)$. It suffices to work over
+$\C$. In the notation of Steps~2--4 of the proof of Theorem~\ref{ru:thm:b} the rational class $(w,\chi)$ has cocycle
+$\psi(\gamma)\mathcal W/(\mathcal W\circ\gamma)$ with $\psi=\kappa^w(-1)^\chi$, $\kappa$ the multiplier of $\eta^2$, and
+$\mathcal W$ an explicit Siegel product. Transport the lower triangular version by $w_0$: $\kappa$ is conjugation invariant, and
+inverting the diamond leaves its sign characters unchanged. The rational relations at odd squarefree level are generated
+by $(t_p,\theta_p),(t_q,\theta_q)$ in Steps~5--6 there. Here $t_p$ is the order of the image of $H$ in $\F_p^\times$ modulo sign, and
+$h^{t_p}=(-1)^{\theta_p(h)}\bmod p$.
+
+If the class is geometrically cuspidal, its restriction to the open curve over $\C$ is trivial. Consequently the cocycle
+is $\beta/(\beta\circ\gamma)$ for a complex unit $\beta$ of $Y'$, by a function that trivializes the class
+on $Y_{H,\C}$ (equivalently the proof of Theorem~\ref{fx:thm:descent}). Thus $s=\mathcal W/\beta$ satisfies
+$s\circ\gamma=\psi(\gamma)s$. This $s$ is a unit at \emph{some congruence level}, not merely a holomorphic root on the
+half-plane: $\beta$ is already a unit of level $\G(N)$, and Siegel functions are congruence units at a higher level, e.g.\ by
+Stevens \cite[theorem and Proposition~3.1, p.~530]{Stevens}. Some power of $s$ is a $\G(N)$-unit. Thus its class
+modulo constants belongs to the group to which the following \emph{integral} theorem applies. This is a necessity, so
+exclusion over $\C$ suffices.
+
+\emph{Step 9: the lattice of all the units of congruence type, including the factor two.} The input is Stevens
+\cite[\S3, pp.~529--530, (3.1)--(3.5), unnumbered Theorem (Kubert) (1), (2), and (3.8)--(3.9)]{Stevens}. Let $U_N$
+be congruence units of arbitrary level some power of which is a $\G(N)$-unit. Then $U_N/\C^\times\simeq\mathbb U_N^+$,
+the \emph{even subgroup} of the \emph{unsigned punctured} universal distribution generated at level $N$. The symbol
+$[x]+[-x]$ goes to the ordinary Siegel function $g_x$ modulo constants. In particular this theorem does not identify
+every even class integrally with a signed exponent; using only generation up to a power of two would not prove the
+binary assertion.
+
+Here is a finite presentation of the unsigned lattice $\mathbb U_N$. Use local coordinates in $(\Q/\Z)^2$ split by
+primary component. Let $A_u,B_u$ be the nonzero $p$- and $q$-vectors, and form the free lattice $M_u$ on $A_u$, $B_u$,
+$A_u\times B_u$. Write $s_A,s_B$ for the sums over the two local sets. The relations are $s_A,s_B$ and, for each local
+$a$,
+\[ r_a=[a]-[q^{-1}a]-\sum_{v_p=q^{-1}a}[v], \]
+and the $r_b$ with $p,q$ interchanged; the sums here are over mixed slots. These are exactly the prime distributions
+internal to level $pq$, including the two zero-target relations. The only linear dependency is $\sum r_a=\sum r_b$. The
+mixed part is the incidence on the connected complete bipartite graph (change signs on one factor). Its image is
+primitive: rational vertex differences that are integers along all edges come from integral potentials up to addition of
+one common constant. Lifting the edge image, its one dependency vanishes also in the local slots; the two remaining norm
+lines are separately primitive there. In particular the presented quotient is torsion free.
+
+Distribution relations from higher levels do not decrease this rank. A rational
+linear functional on the presented quotient is a function $f$ on the level vectors with $f(0)=0$, obeying the prime
+inverse-image sums whenever all preimages are at that level. It extends along any chain of multiples as follows.
+\begin{itemize}
+\item Adjoin a \emph{new} prime $r$. Keep $f(x,0)=f(x)$ on old slots and set
+$f_{\mathrm{new}}(x,y)=(f(rx)-f(x))/(r^2-1)$ for \emph{every} nonzero new component $y$. For $r$ the sum over lifts of
+$(x,0)$ is $f(r^{-1}x)+(r^2-1)f_{\mathrm{new}}(r^{-1}x,y)=f(x)$, also at zero. At every old prime the identity follows by
+linearity from the two old sums at $rx,x$, since scalar $r$ permutes each old prime's lifts and the new component of an
+old-prime lift is unique.
+\item Raise an \emph{existing} prime $r^k$ to $r^{k+1}$, $k\ge1$. On each slot $v$ whose local component has order
+exactly $r^{k+1}$, set $f_{\mathrm{new}}(v)=f(rv)/r^2$; keep all old slots. An old target of exact top local order has
+$r^2$ new lifts, and the other $r$ identities were already imposed at the previous level. At an old prime different from
+$r$, multiplication by $r$ bijects the relevant prime fibres over $v$ and $rv$ (the new $r$-component has a unique lift
+at that prime).
+\end{itemize}
+
+Iterate along a cofinal chain. Prime identities give composite identities by composition, including the puncture
+because $f(0)=0$. Every rational functional therefore extends to the universal distribution (Stevens
+\cite[(3.1)]{Stevens}). This proves rational injectivity of the finite presentation; its torsion freeness proves
+integral injectivity into the universal image. Thus the relation lattice is equivariantly
+$\Z s_A\oplus\Z s_B\oplus(\Z[A_u]\oplus\Z[B_u])/\Z(\Sigma_A,-\Sigma_B)$. Numerator coordinates given by the Chinese remainder theorem instead of primary
+coordinates differ only by fixed invertible local scalars; the formula for the relation and scalar inverse remains the
+same.
+
+Write $L_s$ for the lattice of signed Siegel products modulo constants and $M_s$ for their free exponent lattice, on
+the signed local sets $A_i=(\F_i^2-\{0\})/\{\pm1\}$, $i=p,q$, and on the mixed slots, of which there are two above each
+pair of signed local vectors. For $L_s$ the analogous presentation holds. The relations are the sum of all the symbols
+of $A_p$, the sum of all the symbols of $A_q$ and, for each $a\in A_p$,
+\[ r_a=[a]-[q^{-1}a]-\sum_{v_p=\pm q^{-1}a}[v], \]
+the sum being over the mixed slots $v$, with the $r_b$, $b\in A_q$, obtained by interchanging $p$ and $q$. (In Step~4
+the sum of a whole unsigned set corresponds to twice the sum over the signed set; over $\Z_{(3)}$ this made no
+difference, and here the generators are the signed sums.) Their lattice is saturated, by the argument just given for
+the incidence vectors, and its rank, $|A_p|+|A_q|+1$, is the rank of the lattice of all relations, by the rank argument
+of Step~3 for the orders at the cusps, which uses no hypothesis on the primes of the level; so it is the lattice of all
+relations. The map $\iota\colon L_s\to \mathbb U_N$ taking a signed slot to the sum of its antipodes is
+injective: the even distribution map to actual functions is an isomorphism, and its value here is the defining Siegel
+product. Since the matrix $-1$ is in $\mathfrak B$ and there are no self-antipodes among the nonzero slots, \emph{the images of $M_u^{\mathfrak B}$ and
+$\iota(M_s^{\mathfrak B})$ agree} in $\mathbb U_N$. Denote that common orbit lattice by $L_0$.
+
+For either presentation the exact sequence of the relation lattice, followed by $H^1(\mathfrak B,\Z[\mathrm{orbit}])=0$,
+identifies the invariant-lift quotient by $L_0$ with the characters of $\mathfrak B$ to $\Q/\Z$ vanishing on all the local vertex
+stabilizers. Indeed the connecting map for the quotient of the two vertex permutation lattices by
+$\Z(\Sigma_A,-\Sigma_B)$ embeds $H^1$ into $H^2(\mathfrak B,\Z)=\Hom(\mathfrak B,\Q/\Z)$ with exactly those restrictions (Shapiro); the two
+norm summands have zero $H^1$. All translations fix a vertical vector. An element fixing a local unsigned vector must
+have eigenvalue $1$, hence $h=1$ there, and any such diagonal fixes a vertical vector. For signed vectors replace $1$ by
+$\pm1$. Thus, writing $K_i^+=\{h:h=1\bmod i\}$, $K_i^s=\{h:h=\pm1\bmod i\}$, the two cyclic orders are
+\[ m_u=|H/(K_p^+K_q^+)|,\qquad m_s=|H/(K_p^sK_q^s)|. \]
+
+They are cyclic quotients of a local cyclic image. In particular $[\mathbb U_N^{\mathfrak B}:\iota L_s^{\mathfrak B}]=m_u/m_s$ \emph{integrally}, since
+the same $L_0$ lies in both groups. Every $\mathfrak B$-fixed unsigned class is already even.
+
+\emph{Step 10: one signed lift in addition to all orbit sums.} Choose a surjection $\lambda\colon H\to\Z/m_s$ with kernel
+$K_p^sK_q^s$. It factors through both local images modulo sign. On signed local vectors choose grades $\mathrm{gr}_p$ in
+$\{0,\dots,m_s-1\}$ so that $\mathrm{gr}_p(v\gamma)-\mathrm{gr}_p(v)=\lambda(h)\bmod m_s$. Concretely, on nonzero scalars choose a function
+with that covariance on each scalar coset. Apply it to the first coordinate if nonzero; otherwise take its
+\emph{negative} on the second coordinate (which transforms by $h^{-1}$). Sign invariance follows from $\lambda(-1)=0$.
+Define $\mathrm{gr}_q$ likewise. In the signed exponent lattice set, with $m=m_s$,
+\[ u=\sum_v\mathrm{gr}_p(v)r_{qv}-\sum_w\mathrm{gr}_q(w)r_{pw},\qquad \mathfrak z=\lfloor u/m\rfloor\ \text{coefficientwise}. \]
+
+On a mixed slot the numerator is $\mathrm{gr}_q(w)-\mathrm{gr}_p(v)$; on a pure $p$ slot it is $\mathrm{gr}_p(q^{-1}v)-\mathrm{gr}_p(v)$ and on a pure $q$ slot
+its counterpart with opposite sign. Under $\gamma$ each grade gains the same chosen integer $a_\gamma\in[0,m)$ lifting
+$\lambda(h)$, plus $m$ times an integral local carry. The contribution of $(a_\gamma\Sigma_A,-a_\gamma\Sigma_B)$ to the
+relation lattice is zero. Hence $u\bmod m$ is invariant and the change of $\mathfrak z$ is the image of the pair of local carries,
+the second with minus sign. Taking their next coboundary gives, up to cochain orientation,
+$((a_\gamma+a_\delta-a_{\gamma\delta})/m)(\Sigma_A,-\Sigma_B)$. Under $H^2(\mathfrak B,\Z)=\Hom(\mathfrak B,\Q/\Z)$ this is $\pm\lambda/m$,
+a generator of the full signed obstruction. Therefore $\mathfrak z$ together with the signed orbit sums gives \emph{all} of
+$L_s^{\mathfrak B}$, also when the extension of exponent lattices does not split.
+
+\emph{Step 11: multipliers, including the sign of the carries that are not invariant.} Use Streng
+\cite[Lemma~2.13(1)--(3), (6), (7)]{Streng} for the Siegel functions $h_a$; the multiplier written $\eps$ there is
+$\kappa$. For an unsigned
+numerator $(x,y)$ with both coordinates in $[0,N)$, lift each to an \emph{even} numerator by adding $N$ to an odd
+coordinate. Translation back to these even lifts after an integral matrix uses \emph{even integer shifts} in $a$ and so
+introduces only $\mu_N$ after the $\kappa$ factor. Under $\G(N)$ a product with exponents $\mathfrak z_v$ and weight $W=\sum_v\mathfrak z_v$ therefore has primary
+multiplier $\kappa^W$; $\kappa(T^N)=\zeta_{12}^N$ has order $12$. This determines the weight modulo $12$.
+
+For comparison at infinity the phase of the first nonzero Fourier coefficient of this even-lift function, modulo
+positive reals and $\mu_{N^2}$, is
+\[ \sqrt{-1}\,(-1)^x\ \text{ if }0<x<N,\qquad\text{and}\qquad(-1)^y\ \text{ if }x=0,\ 0<y<N. \]
+
+Indeed for positive horizontal coordinate the raw leading scalar is $\sqrt{-1}\exp(\pi\sqrt{-1}\,y(x-N)/N^2)$; for $x/N>1/2$ use also
+reflection and translation in \cite[Lemma~2.13(2), (3)]{Streng} to obtain the same expression. At $x=0$ the raw leading
+scalar is $2\sin(\pi y/N)>0$. Raising the phase to $N^2$ retains the $\mu_4$ part ($N^2=1\bmod4$). With $\bar x=x\bmod2$,
+$\bar y=y\bmod2$, the translation parity in the positive horizontal case is
+$\bar x\bar y+\bar x+\bar y-N(\bar xy-\bar yx)$ in addition to $y(x-N)$, giving
+precisely $x\bmod2$. In the vertical case it is $y\bmod2$. This checks the sign even outside the chosen half of the
+signed slots.
+
+If an \emph{exponent class} is invariant, the transformed product divided by the original is constant; it is a root of
+unity since the product is a unit at a finite congruence level. Thus its phase, read off at infinity, detects its whole
+$(2,3)$-part after dividing by $\kappa^W$. Take representatives $0<x\le(N-1)/2$ with arbitrary $y$, or $x=0$,
+$0<y\le(N-1)/2$. Use the transformed coordinates as they are, before they are brought back to the representatives, for this
+computation of the phase. For a matrix
+with first diagonal $h$, the sign contribution of one representative is
+\[ (xh\bmod N)-x\bmod2\ \text{ if }x\ne0;\qquad(yh^{-1}\bmod N)-y\bmod2\ \text{ if }x=0. \]
+
+This also explains why the upper translation contributes no sign. Sum with the signed exponents, including those of the
+lift $\mathfrak z$. All remaining phases divide $N^2$, prime to $6$; alternatively raise to $N^2$, which is $1\bmod12$. We have
+computed the primary projection of the \emph{actual} character on the entire preimage group, not just on its local
+inertia or on a parabolic. It is determined by $W\bmod12$ and the signs on $-1$ and on generators of $H$.
+
+\emph{Step 12: the test.} Use the integral presentation at two primes established in Steps~9 and~10. If $K_i=\{h:h=1\bmod i\}$ is the
+kernel of a local projection and $K_i^s=\{h:h=\pm1\bmod i\}$, the obstruction to an invariant exponent lift, modulo orbit
+sums, has orders $m_u=|H/(K_pK_q)|$ and $m_s=|H/(K_p^sK_q^s)|$ in the unsigned and signed presentations respectively.
+More precisely each is the dual of the indicated cyclic quotient. The mixed two-prime relations in either presentation
+are the incidence of the two local vertex sets on the mixed slots; connectedness makes the integer incidence primitive.
+The single dependency has coefficients $(\Sigma_p,-\Sigma_q)$ and the two pure norm lines are separate. Thus the
+connecting map identifies the invariant-lift quotient with characters vanishing on the local vertex stabilizers
+(including the unipotents); these give the two displayed formulas. Because the matrix $-1$ is in $\mathfrak B$ and there are no nonzero
+self-antipodes, signed and unsigned \emph{orbit sums} have the same image. Since $-1\in K_pK_q$ now, $m_u=m_s=m$. The
+unsigned invariant lattice is therefore precisely the embedded signed invariant lattice.
+
+It remains to test the signed orbit sums and a lift of a generator of that cyclic obstruction. The construction is
+recalled explicitly. Choose $\lambda\colon H\to\Z/m$ with kernel $K_pK_q$. On each signed scalar orbit at $i$ give a
+scalar $x$ a grade $a_i(x)$ in $[0,m)$ such that the grade of $hx$ increases by $\lambda(h)$ modulo $m$. This is possible
+since $\lambda$ factors through both groups of scalars modulo sign. On signed local vectors give $(x,y)$ the grade $a_i(x)$ if
+$x\ne0$, and $-a_i(y)\bmod m$, represented in $[0,m)$, otherwise. Recall $A_i=(\F_i^2-\{0\})/\{\pm1\}$. For a generator
+$\mathfrak z$ take the following integer exponents (when $m=1$ no generator is necessary):
+\begin{itemize}
+\item A mixed signed slot above grades $a,b$ at $p,q$ has exponent $\lfloor(b-a)/m\rfloor$.
+\item A pure $p$ slot $v$ has exponent $\lfloor(a_p(q^{-1}v)-a_p(v))/m\rfloor$, now writing $a_p$ for the vector grade. A
+pure $q$ slot has the \emph{negative difference inside the floor}, with $p^{-1}$ in place of $q^{-1}$.
+\end{itemize}
+
+These integers are all $0$ or $-1$. To recall why this is the entire carry, before flooring the numerator is the relation
+obtained from the local distribution relations with coefficients the two grades, with opposite signs. Each grade changes
+under $h$ by one common lift of $\lambda(h)$ plus $m$ times an integer. The common lift cancels by the single dependency;
+the remaining integer coboundary has connecting character $\pm\lambda/m\in\Hom(H,\Q/\Z)$. This generates the full
+quotient, including at two. The integral relation, not just its character order, is proved in
+Step~10.
+
+\emph{Step 13: the pure and mixed weights of the carry.} Write $W_p,W_q,W_*$ for the three exponent sums of $\mathfrak z$. Then
+\[ t_p\mid W_p,\qquad t_q\mid W_q,\qquad 4\mid W_*. \]
+
+For the mixed sum, each grade at $i$ occurs $|A_i|/m$ times (translate the grade by the surjection $\lambda$). There are
+\emph{two} mixed signed slots above each pair of signed local vectors. Counting the pairs of a grade $a$ at $p$ and a grade $b$ at $q$ with $b<a$ gives
+\[ W_*=-(|A_p|/m)(|A_q|/m)\,m(m-1). \]
+
+Both $|A_i|/m$ are even since $|A_i|=(i^2-1)/2$, $m\mid t_i\mid(i-1)/2$. For the pure sum, take an orbit of signed local
+scalars of size $t=t_i$. Rescaling by the inverse of the other prime sends it to a possibly different orbit and changes
+every grade by a fixed $\delta\bmod m$ on this orbit: it commutes with scalar multiplication. Each starting grade occurs
+$t/m$ times. For $\delta=0$ there is no contribution. Otherwise among horizontal scalars there are $t\delta/m$ decreases;
+for each such signed scalar there are $i$ choices of the other coordinate. The vertical slots use the negative grades:
+there are $t(m-\delta)/m$ decreases. Thus the pure $p$ contribution of that orbit is $-t[1+(p-1)\delta/m]$. For the pure
+$q$ difference the inequalities reverse, giving $-t[1+(q-1)(m-\delta)/m]$. Both are multiples of their respective $t$.
+
+\emph{Step 14: the sign.} Modulo the phases of odd order, the binary multiplier of a
+signed invariant class is given by the pair $(W\bmod4,\chi)$, $W$ its total exponent sum. On $\G(N)$ this follows from even
+numerator lifts: after the $\kappa^W$ factor their translation phases have odd order, and $T^N$ detects the full binary
+weight. The remaining sign is on $H$; see the primary Fourier phase computation from Streng
+\cite[Lemma~2.13(1)--(3), (6)--(7)]{Streng}, in Step~11. More explicitly the phase of one even lift at
+infinity after removing odd phases is $\sqrt{-1}\,(-1)^x$ for $x\ne0$, $(-1)^y$ otherwise, in residues $0\le x,y<N$. The
+factor $\sqrt{-1}$ cancels because triangular matrices preserve $x\ne0$. The residual sign on an element \emph{fixing the exponent vector}
+is just the product of the orientation signs on the signed slots with those multiplicities: the permutation of a chosen
+set of representatives cancels between numerator and denominator, and reversal introduces one minus sign. In particular
+one may reorient the slots to compute that product. The other sign phases are independent of the upper translation
+(also of odd order after the weight has been removed).
+
+First take a whole orbit $\mathfrak o$ of signed slots. At any prime $i$ where the slot is nonzero, project to the signed scalar of
+its first coordinate if nonzero, otherwise its second. This map respects $h$ or $h^{-1}$ on that orbit, is onto one local
+signed scalar orbit, and has constant fibre size $|\mathfrak o|/t_i$. Orient via that scalar. The local product of orientation
+signs is exactly $h^{\pm t_i}\bmod i=(-1)^{\theta_i(h)}$, by multiplying all the scalar-representative equalities around the
+orbit. Hence the pair of the full orbit is $(|\mathfrak o|/t_i)r_i$, already in $R$.
+
+Now take $h=1\bmod q$, i.e.\ an element of $K_q$, supported only at $p$. Because $\lambda(h)=0$, $\mathfrak z$ itself is invariant
+as an \emph{exponent vector} for this diagonal. Every slot with nonzero $q$ component may be oriented there and
+contributes no sign: both coordinates at $q$ are fixed. On the pure $p$ slots, each cycle has length
+$t'=\mathrm{ord}(h\bmod p$, up to sign$)$, and its orientation product is $h^{t'}=\pm1$ at $p$ (the reciprocal is the
+same sign for vertical slots). The exponent is constant on each cycle. Multiplication gives exactly $h^{W_p}\bmod p$.
+Interchanging the primes gives $h^{W_q}\bmod q$ on $K_p$.
+
+Subtract $(W_p/t_p)r_p+(W_q/t_q)r_q$ from the pair of the carry. Its weight is now $W_*\equiv0\bmod4$, and its character is
+\emph{trivial on both $K_p$ and $K_q$} by the preceding restrictions. The residual sign therefore factors through the
+cyclic common quotient $H/(K_pK_q)$ of order $m$. If $m=1$ it is trivial. Otherwise its only possible nontrivial value as
+a character is the common $\theta=\theta_p=\theta_q$: both nontrivial terminal signs on the cyclic local projections
+factor through that same nontrivial cyclic $2$-quotient. If one $t_i$ is divisible by $4$ then $(0,\theta)=r_i$. Otherwise, since $m\mid t_i$ and these are powers of two, $t_p=t_q=m=2$. An element mapping nontrivially to the
+common quotient projects to a generator of order four at both primes. Its square is the global $-1$, and $(-1)^\theta$ is
+$-1$ there \emph{on that element}. The elliptic test at weight zero requires $+1$, so the pair
+$(0,\theta)$ is not in the group $B$ of Section~\ref{ru:ss:labels}.
+
+This exhausts the lattice of the invariant units of congruence type: the pairs in $B$ of all its elements are in $R$. So a
+nonzero class of $E(N,H)[2^\infty]$ is not in $F(N,H)$. With the part at $3$, and the cases in which the cubic part
+of $E(N,H)$ is zero, this gives $\mathcal{C}(N,H)(\Q)=C(N,H)$ at the stated levels.
+\end{proof}
+
+\begin{remark}\label{fx:rem:families}
+The clause of Theorem~\ref{fx:thm:two} on the levels at which Proposition~\ref{fx:prop:reductions} reduces the cubic
+problem to at most two primes covers levels with arbitrarily many primes: those at which part~(iv) of the proposition
+removes all the primes but two. For example, start with the pair
+$(133;4)$ and, at any number of new distinct primes $r\equiv1\bmod3$, adjoin the whole $3$-Sylow subgroup of
+$(\Z/r)^\times$, placed at $r$ alone, keeping the projection to the level $133$ and the element $-1$; then
+$F(N,H)[3^\infty]=0$. Also $F(N,H)[3^\infty]=0$ at every level $3\cdot7^a\cdot19^b$, for every $H$. On the other hand,
+at the level $7\cdot19\cdot37$ the group generated by $-1$ and by the elements with residues $(2,4,1)$ and $(1,1,10)$
+at the three primes has no prime that the proposition removes: at $37$ it contains a group of order $3$ placed at $37$
+alone, and not the $3$-Sylow subgroup of $(\Z/37)^\times$, of order $9$. The theorem also gives $F(N,H)=0$ at every
+level $73^a97^b$ and for every $H$; among these pairs is the pair $(7081;44)$ of
+Proposition~\ref{fx:prop:pairs}~(ii).
+\end{remark}
+
+\begin{theorem}[the criterion, label by label]\label{fx:thm:criterion}
+Let $B$, $R$ and $c$ be as in Section~\ref{ru:sec:rule}. For $\ell=2$ consider the elements $(w,\chi)$ of $B$, with
+their classes in $B/R$; here $w\in\Z/4$ and $\chi\in L$, so that $(-1)^\chi$ is a character of $H$ with values $\pm1$. For $\ell=3$ consider the elements $u$ of the
+cubic factor $(\Z/3)^c$ of the group of labels $(B/R)\times(\Z/3)^c$: only $u=0$ when $c=0$, and $u\in\Z/3$ when
+$c=1$. Let $\kappa$ be the multiplier of $\eta^2$, taken at the matrix $\gamma_N$ for $\gamma\in\G_H$, as in
+\eqref{ru:eq:2}.
+For $\ell=2$ put $d_2=4$ and $\psi=\kappa^{9w}(-1)^\chi$; for $\ell=3$ put $d_3=3$ and $\psi=\kappa^{4u}$. Let
+$\Lambda=H_1(X_H(N)(\C),\text{cusps};\Z)$ be relative homology, $(\Div^0_c)_\Q=\Div^0_c\otimes\Q$,
+$\mathrm{eis}\colon(\Div^0_c)_\Q\to\Lambda_\Q$ the Eisenstein section, characterized by $\partial\,\mathrm{eis}(v)=v$
+and by the vanishing of the integrals of the holomorphic differentials over $\mathrm{eis}(v)$, and
+$z_\psi\in\Lambda/d_\ell\Lambda$ the class that corresponds, under the duality of $H^1(Y_{H,\C},\Z/d_\ell)$ with
+$\Lambda/d_\ell\Lambda$, to the exponent of $\psi$ along the loops of $Y_{H,\C}$. Then
+\[ \mathcal{I}_\ell(N,H)=\bigl\{\text{labels}:z_\psi\in\bigl((\Lambda\cap\mathrm{eis}((\Div^0_c)_\Q))+d_\ell\Lambda\bigr)
+/d_\ell\Lambda\bigr\}=F(N,H)[\ell^\infty], \]
+the labels being the elements of $B/R$ for $\ell=2$ and those of the cubic factor for $\ell=3$; thus
+$\mathcal{I}_2(N,H)\subseteq B/R$ and $\mathcal{I}_3(N,H)\subseteq(\Z/3)^c$.
+
+In a basis of $\Lambda$ write $\mathrm{eis}=\Xi/b$, with an integral matrix $\Xi$ and a common denominator $b>0$. The
+condition is the solvability of $\Xi x\equiv bz_\psi$ modulo $d_\ell\cdot\ell^{v_\ell(b)}$. There is no restriction on
+the number of prime factors of $N$.
+\end{theorem}
+
+\begin{proof}
+Recall that $E(N,H)=\Pic(Y_H)_{\tors}$ and that $F(N,H)$ is the kernel of $E(N,H)\to\Pic(Y_{H,\C})$
+(Theorem~\ref{fx:thm:descent}); the cusp $o$ is rational.
+
+We use the chart of Step~1 of the proof of Theorem~\ref{fx:thm:two}. By the proof of Theorem~\ref{ru:thm:b}, the class
+of a pair has the cocycle $\psi(\gamma)\,\mathcal W/(\mathcal W\circ\gamma)$ of \eqref{ru:eq:2}, where, for the two
+primary parts, $\psi=\kappa^{9w}(-1)^\chi$ and $\mathcal W=W_{9w\mathbf x}$ ($w\bmod 4$, $\chi\in L$), or
+$\psi=\kappa^{4u}$ and $\mathcal W=W_{4u\mathbf x}$ ($u\bmod 3$). The factors $9$ and $4$ lift the two projections modulo
+$12$. For $\ell=2$ the pairs considered are in $B$. For $\ell=3$ a label $u\ne0$ occurs only when $c=1$; then
+there is no elliptic point of order three (the set $Z_3$ of the rule is empty), and $\kappa^{4u}$ is $1$ at the
+matrix $-1$ and on the stabilizer of an elliptic point of order two. Thus in both cases
+$\psi$ is trivial on $-1$ and on the stabilizers of the elliptic points (for $\ell=2$, evaluate the cocycle at the
+fixed point, where $\mathcal W$ is not zero). Quotient by the rational unit
+relations, not by all characters or by all cusp inertia. We can work with upper triangular residues by conjugating by
+the matrix $w_0=\mat{0}{-1}{1}{0}$: $\kappa$ is a character of $\SL_2(\Z)$, and replacing a diamond by its inverse does not change
+its signs. At the levels of genus zero there is nothing to test.
+
+\emph{Step A: units of congruence type.} The class of a pair vanishes in $\Pic(Y_{H,\C})$ if and only if $\psi$ is the
+multiplier of a unit $s$ of some congruence level, a power of which is a unit of level $\Gamma(N)$. In that case the unit coboundary is supplied
+by $\mathcal W/s$. Indeed, a downstairs trivialization on the open makes the rational-unit cocycle the coboundary of an actual
+complex unit $\beta$ on $Y'$. Then $s=\mathcal W/\beta$ transforms by $\psi$; it is a unit of congruence type because $\mathcal W$ is one at a higher
+level and $\beta$ is a unit of $Y'$. Conversely if $s$ has character $\psi$, the
+transformations of $\mathcal W$ and $s$ cancel on $\G^1(N)$ (there the given cocycle is $1$). $\mathcal W/s$ is a unit there,
+and its coboundary is the prescribed cocycle. If a class modulo constants produces just the $\ell$-primary part of the
+desired multiplier, first clear its $\Z_{(\ell)}$ denominator, then raise to a power killing the prime-to-$\ell$ part
+and undoing the primary unit scalar. This is possible by the Chinese remainder theorem since all these multipliers have finite order. This proves
+both directions; in particular rational relations are included. No injectivity of the bare map $(w,\chi)\mapsto\psi$ is
+required.
+
+\emph{Step B: finite evaluation, without constructing roots.} Put $m=d_\ell$ and view the exponent of $\psi$ as a
+homomorphism $\lambda_\psi\colon H_1(Y_{H,\C},\Z)\to\Z/m$, with positive continuation from $z'$ to $\gamma z'$. For a
+complex unit $f$ let $n_f=(2\pi i)^{-1}df/f$ denote its integral winding homomorphism. A root of $f$ of degree $m$ has
+continuation $\exp(2\pi i\,n_f/m)$. Consequently $\psi$ occurs if and only if $\lambda_\psi\equiv n_f\bmod m$ for a unit: in one
+direction take $f=s^m$; in the other take a root on the simply connected half-plane. It extends meromorphically at the
+cusps on the cover cut out by $\psi$: the local unit has a holomorphic root and the cover clears the fractional order.
+The character is of congruence type here ($\kappa$ and the sign of the diamond). Equivalently, $\mathcal W/s$ descends to a
+unit of $Y'$, meromorphic at the cusps, by its transformation and the finite orders at the cusps, so $s=\mathcal W/(\mathcal W/s)$ is
+of congruence type. This is not an identification of
+arbitrary analytic roots with congruence roots.
+
+Identify $H^1(Y_{H,\C},\Z)$ with $\Lambda$ by integral Poincar\'e--Lefschetz duality (remove disjoint small disks at the
+cusps). Orient so evaluating on a positive small circle reads the corresponding boundary coefficient. For each
+$v\in\mathrm{Prin}$ there is a unit $f_v$ with this divisor unique up to a constant. The dual of $n_{f_v}$ is additive
+and has boundary $v$. Manin--Drinfeld gives $\mathrm{Prin}_\Q=(\Div^0_c)_\Q$. Thus these duals define a rational section
+of $\partial\colon\Lambda_\Q\to(\Div^0_c)_\Q$. It is the \emph{Eisenstein section} $\mathrm{eis}$, not merely an
+arbitrary splitting. To see this choose a good prime $r\equiv1\bmod N$. Pullback of $d\log$ is $d\log$ of pullback;
+trace is $d\log$ of the norm, by multiplying the branches. Intersection duality interchanges a correspondence and its
+transpose; this Hecke correspondence is self-transpose at a split $r$ (dual isogeny, composite $[r]$ preserving the
+marking). It acts on the cusp divisors by $r+1$. The compact $T_r$ has spectral radius at most $2\sqrt r<r+1$ by
+Eichler--Shimura and Weil, as in Step~C below. The equivariant section is unique since the difference of two would
+be compact and a $(1+r)$ eigenvector. This proves the asserted identification for \emph{all} integral cycles. It also
+gives $\mathrm{eis}(\mathrm{Prin})=\Lambda\cap\mathrm{eis}((\Div^0_c)_\Q)$: the included side follows from winding; an
+integral vector in the intersection has integral boundary $v$, and the Abel--Jacobi criterion
+$v\in\mathrm{Prin}\Leftrightarrow\mathrm{eis}(v)\in\Lambda$ follows by subtracting $\mathrm{eis}(v)$ from any integral
+path to $v$ (its holomorphic integrals vanish by disjoint spectra). See Step~C below, with Abel's theorem and
+the lattice of the principal divisors. A simultaneous opposite orientation changes neither membership nor order.
+
+\emph{Step C: the lattice of the principal divisors.} Work on the model of $X_H(N)$ with markings by $\mu_N$, on which
+the cusp $\infty$ is rational; by Lemma~\ref{sq:lem:models} it is isomorphic over $\Q$ to the model with points, cusps
+corresponding to cusps. On the analytic model a cusp column $(a,c)$ gives $(\alpha,c)=(a\bmod\gcd(c,N),\,c\bmod N)$, up to
+$(\alpha,c)\mapsto(h^{-1}\alpha,hc)$, $h\in H$. The determinant-one condition gives $\alpha=d^{-1}\bmod\gcd(c,N)$ for a bottom row
+$(c,d)$. The cusp $o=(1,0)$ is rational. For $\sigma_k(\zeta_N)=\zeta_N^k$ the point model in the same analytic labeling
+has $d\mapsto kd$ with $c$ unchanged (\cite[Lemma~5.9, p.~20]{Bru}). A homomorphism from $\mu_N$ instead has
+to be evaluated at $\zeta_N^{k^{-1}}$ before conjugating. In the Tate marking $\zeta_N\mapsto\zeta_N^dq^{c/N}$ this
+leaves $d$ fixed and sends $c\mapsto k^{-1}c$.
+
+Let $\Lambda=H_1(X_H(N)(\C),\text{cusps};\Z)$, as in the statement, and $\Lambda_0=H_1(X_H(N)(\C);\Z)$. The exact sequence of the
+pair is $0\to\Lambda_0\to \Lambda\to\Div^0_c\to0$. A unimodular edge $g0\to g\infty$ is indexed by a primitive bottom row modulo
+$N$ up to $H$. On the Farey tessellation reversal is $(c,d)\mapsto(d,-c)$ and triangle rotation is
+$(c,d)\mapsto(d,-c-d)$. A reversal-fixed edge is a path to the elliptic midpoint and back on the coarse surface, so
+vanishes integrally. A rotation-fixed face is a disk modulo rotation; the boundary of that disk runs round one edge once,
+not three times. For the remaining edges choose one orientation. The face relations, including the singleton faces, are
+the signed incidences at the vertices of the connected dual graph. Eliminating its tree edges uses unit pivots; the
+remaining oriented chords are a free integral basis of $\Lambda$. See also \cite[Theorem~1.1]{JeonKim} (signed
+intermediate groups).
+
+Write $\rho=|\text{cusps}|-1$ and use the divisors $\mathfrak c-o$, for the cusps $\mathfrak c\ne o$, as the basis of $\Div^0_c$. Construct an integer $b>0$ and a matrix $\Xi$
+with $\rho$ columns in the free basis of $\Lambda$. Suppose that the following two identities hold; they characterize the section $\mathrm{eis}=\Xi/b$:
+\begin{enumerate}
+\item $\partial\Xi=bI$ (in coordinates on $\Div^0_c$, including the compensating base coefficient).
+\item $T_r\Xi=\Xi\,\mathsf B$ in the relative lattice, for a prime $r\nmid N$ with $r\ge7$, where $\mathsf B$ is the
+matrix of $T_r$ on $\Div^0_c$. The operator $T_r$ on the relative lattice is given by \cite[Theorem~2]{Merel}; its
+formula on the quotient by $H$ follows by equivariance from the level $\Gamma_1(N)$. On the cusps $T_r$ acts by
+$P_1+rP_2$, where $P_1(\alpha,c)=(r^{-1}\alpha,c)$ and $P_2(\alpha,c)=(\alpha,rc)$: this is Lemma~\ref{mx:lem:cusps} with both
+of its levels equal to $N$, for the curve $X_1(N)$, and the formula passes to the quotient by $H$ because $T_r$ commutes
+with the diamond operators. These are commuting
+permutations of finite order, so every eigenvalue of $T_r$ on $(\Div^0_c)_\C$ has absolute value at least $r-1$.
+\end{enumerate}
+
+On compact weight-two cohomology the spectrum of this same good $T_r$ has absolute value at most $2\sqrt r$. For
+example, pull back rationally to $X_1(N)$ by the finite quotient (trace composed with pullback is its degree). There use
+\cite[\S10.2, (10.2.3) and Variant~10.2.8]{DI}: the Hecke action is Frobenius plus Verschiebung with a finite-order
+diamond on one branch. Frobenius eigenvalues on first cohomology have absolute value $\sqrt r$ and Verschiebung has
+as eigenvalues the quotients of $r$ by those of Frobenius (\cite[Th\'eor\`eme~1.6]{DelWeil}, smooth projective curve at a good prime). The
+diamond commutes with both; the same bound holds on the quotient, the complex realizations and their duals. This step
+needs no integral identification from the covering map. Since $r-1>2\sqrt r$, the integral-of-differentials map on
+$\Lambda_\R$, which intertwines the correspondences by pullback/trace, vanishes on the columns of $\Xi/b$ (an intertwiner between
+operators of disjoint spectra is zero).
+
+For $v\in\Div^0_c$, take any integral path chain $t\in \Lambda$ with $\partial t=v$. Its Abel--Jacobi image is represented by
+$t-\mathrm{eis}(v)\in\Lambda_{0,\R}$, because the removed chain has zero integrals. Compact integration identifies $\Lambda_{0,\R}$ over the
+reals with the dual of holomorphic differentials and $\Lambda_0$ with the full period lattice. Abel's theorem
+\cite[proof of Theorem~2.5]{Mil} gives that $v$ is principal if and only if $t-\mathrm{eis}(v)\in\Lambda_0$, equivalently
+$\mathrm{eis}(v)\in \Lambda$: in the reverse implication $t-\mathrm{eis}(v)$ is integral and has zero boundary. Thus
+\[ \mathrm{Prin}=\{v\in\Z^\rho:\Xi v\equiv0\bmod b\}. \]
+Simultaneously dividing $\Xi,b$ by their common gcd preserves this lattice.
+
+For the duality used in Step~B, \cite[\S3.3, Theorem~3.43, p.~254]{Hatcher} applies to the compact
+oriented real surface with its boundary circles, the two parts of the boundary in that theorem being the empty set
+and the whole boundary, with coefficients $\Z$ or $\Z/m$.
+The contractible cusp disks identify the resulting relative group with $\Lambda$. The punctured surface has a graph
+spine, so reducing its integral cohomology in degree one gives the full $\Z/m$ characters.
+
+In concrete terms take the basis of $\Lambda$ of Step~C, and $\mathrm{eis}=\Xi/b$ with $\partial\Xi=bI$. With $z_\psi$
+as in the statement, the test for one pair is
+\[ \Xi x\equiv bz_\psi\pmod{m\,\ell^{v_\ell(b)}}. \]
+Necessity follows from an integral winding vector congruent to $z_\psi$. Conversely this congruence makes $\Xi x/b$
+integral at $\ell$ and gives the requested residues there. Multiply $x$ by an integer $1\bmod m$ and $0\bmod b/\ell^{v_\ell(b)}$ to
+make the vector integral at every prime without changing these residues. This establishes the criterion of
+Theorem~\ref{fx:thm:criterion}. The order of $bz_\psi$ modulo the image of $\Xi$ there is the order of the class
+in $\Pic(Y_{H,\C})$, not its order in $E(N,H)$.
+\end{proof}
+
+\begin{theorem}[several primes at $3$: the split case]\label{fx:thm:several}
+\emph{The module.} Let $n>1$ be squarefree, with every prime divisor $p\equiv1\bmod 3$, and let $O=\Z_{(3)}$. For each
+$p\mid n$ let $3^{a_p}$ be the largest power of $3$ dividing $p-1$, put $m_p=(p-1)/3^{a_p}$, fix a primitive root modulo
+$p$, and write $\log_px\in\Z/3^{a_p}$ for the discrete logarithm of $x$ to that root, reduced modulo $3^{a_p}$. For a
+nonempty set $J$ of primes of $n$, a \emph{slot} of support $J$ is a family $v=(\eps_q,k_q)_{q\in J}$ with an
+orientation $\eps_q\in\{+,-\}$ and an offset $k_q\in\Z/3^{a_q}$ at each $q\in J$. The empty family is the \emph{empty
+slot}; it is not a generator. For a slot $v$, possibly empty, whose support does not contain $p$, and
+$(\delta,k)\in\{+,-\}\times\Z/3^{a_p}$, write $(\delta,k)\otimes v$ for the slot that extends $v$ by $(\delta,k)$ at
+$p$, and $p\ast v$ for the slot with the same support and the same orientations as $v$ and with the offsets
+$k_q+\log_qp$: the shift is the same on both orientations. $\cM$ is the free $O$-module on the slots of nonempty
+support, modulo the relations
+\[ m_p\Bigl(p\sum_k(+,k)\otimes v+\sum_k(-,k)\otimes v\Bigr)=p\ast v-v, \]
+one for each prime $p\mid n$ and each slot $v$, possibly empty, with $p$ outside its support; $k$ runs over
+$\Z/3^{a_p}$, and the right side is $0$ when $v$ is the empty slot.
+
+\emph{The action and the weights.} $S$ is a subgroup of $\prod_{p\mid n}\Z/3^{a_p}$. For $(N,H)$ with $3\nmid N$ and
+$E(N,H)[3]\ne0$, $n$ is the radical of $N$ and $S$ is the image, under the logarithms $(\log_p)_{p\mid n}$, of the
+$3$-Sylow subgroup of the image of $H$ in $(\Z/n)^\times$. An element $s=(s_q)$ of $S$ sends the slot
+$(\eps_q,k_q)_{q\in J}$ to $(\eps_q,k_q+\eps_qs_q)_{q\in J}$: the offset moves by $+s_q$ on the orientation $+$ and by
+$-s_q$ on the orientation $-$. $\cM^S$ is the submodule of the elements fixed by $S$. For a nonempty $J$ and
+$\eps\in\{+,-\}^J$, the \emph{weight of the oriented stratum} $(J,\eps)$ is the $O$-linear map
+$w_{J,\eps}\colon\cM\to\F_3$ that sends a slot to $1$ if its support is $J$ and its orientation is $\eps$, and to $0$
+otherwise. It is defined on $\cM$: on the left of a relation the slots of each stratum have total coefficient
+$m_p\,p\,3^{a_p}$ or $m_p3^{a_p}$, both divisible by $3$, and on the right the two slots lie in one stratum. Put
+$W=\sum_{(J,\eps)}w_{J,\eps}$, which sends every slot to $1$, and $W(\cM^S)\subseteq\F_3$ denotes its image on the
+invariants.
+
+\emph{Eligibility.} The row $(n,S)$ is \emph{eligible} when the projection of $S$ to each factor $\Z/3^{a_p}$ is nonzero
+and $S$ contains no element all of whose coordinates have exact order $3$.
+
+\emph{The two subgroups.} For a nonempty $J$ put $\Delta_J=\prod_{q\in J}\Z/3^{a_q}$,
+\[ \eps S_J=\{(\eps_qs_q)_{q\in J}:s\in S\}\subseteq\Delta_J,\qquad
+P_J=\bigl\langle(\log_qp)_{q\in J}:\ p\mid n,\ p\notin J\bigr\rangle\le\Delta_J, \]
+so that $P_J=0$ when $J$ is the set of all primes of $n$. The oriented stratum $(J,\eps)$ is \emph{separated} when
+$\eps S_J$ is not contained in $P_J$, and \emph{resonant} otherwise.
+\begin{enumerate}
+\item[(i)] $W$ vanishes on the invariants exactly when no non-zero class of $E(N,H)[3]$ has a lift in the cuspidal
+group, that is, exactly when $F(N,H)[3^\infty]=0$.
+\item[(ii)] If $\log_qp=0$ for every ordered pair of different primes $p,q$ of $n$ --- that is, the order of $p$ modulo
+$q$ is prime to $3$ --- and the projection of $S$ to each factor $\Z/3^{a_q}$ is nonzero, then $W(\cM^S)=0$. The number
+of primes of $n$ is arbitrary.
+\item[(iii)] If the oriented stratum $(J,\eps)$ is separated, then $w_{J,\eps}(x)=0$ for every $x\in\cM^S$. Consequently
+$W(\cM^S)=0$ when every oriented stratum is separated.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Proof of (i). Step 1: the weight obstruction.} Use the upper triangular
+group at $n$, conjugate by $w_0=\mat{0}{-1}{1}{0}$ to the chart in the proof of Theorem~\ref{fx:thm:two}. Conjugation
+preserves $j$ and inverts the diagonal entry. By Step~1 there, the two classes are
+$\pm[D_j]$, $D_j=(\divv_{\mathrm{open}}j)/3$; $j$ factors as an open unit times a cube if and only if either (hence both) vanish geometrically.
+The proof that forgetting prime powers has degree prime to $3$ there uses only the prime-to-$3$ hypothesis, not the
+number of primes. Factorizations transfer down by this norm and up by pullback. The absence of an elliptic root and all
+the cubic local tests persist on passage to the radical. Work from now on at squarefree $n$.
+
+Let $\mathbb L$ be the lattice of products of all full-level $n$ Siegel symbols modulo constants; their
+individual multipliers need not be trivial. Write $\mathfrak B_H$ for the upper triangular subgroup of $\SL_2(\Z/n)$ with diagonal
+$a,a^{-1}$, $a\in H$; write $S$ for its diagonal $3$-Sylow \emph{of $H$}, not the unipotent group. For $\mathfrak e\in\mathbb L$ let
+$W(\mathfrak e)$ be the total exponent mod $3$. It is well defined: at $T^n$ each symbol has $\kappa(T^n)$ times a root in
+$\mu_{2n}$ as multiplier, where $\kappa$ is the character of $\eta^2$; $3\nmid2n$ and the $3$-part of $\kappa(T^n)$
+generates $\mu_3$. The argument of Step~3 of the proof of Theorem~\ref{fx:thm:two}, which proves
+\begin{equation}\label{fx:eq:1}
+j=\text{unit}\times\text{cube}\ \Rightarrow\ W((\mathbb L\otimes O)^{\mathfrak B_H})\ne0
+\end{equation}
+uses no two-prime hypothesis: the Bernoulli Fourier argument works for the primitive vectors of every $n$, since $mv$ is
+primitive if and only if $m$ is a unit when $v$ is primitive. The only root-saturation input is Kubert and Lang
+\cite[\S1, Theorem~2]{KubLang}, applied to an actual cyclotomic full-level modular function after the
+prime-to-$3$ power, exactly as in that section. The product $W_{-4\mathbf x}$, which removes $\kappa^{-4}$, is available
+whenever $c=1$. The geometric factorization $j=ub^3$ yields the invariant symbol class of a
+power, prime to $3$, of $\gamma_2/b$. This proves \eqref{fx:eq:1}.
+
+\emph{Step 2: the converse, including the constants.} If the right side holds, clear the $O$-denominators, which are prime to $3$. A
+class of nonzero weight $k\bmod 3$ has an actual integral product $f$ of total exponent $k$; it is invariant \emph{modulo
+constants}. This invariant product has a scalar character on the inverse image $\tilde\G$ of $\mathfrak B_H$. Its values have finite
+order: $f^{12n}$ is a level-$n$ function, and scalar action on it factors through the finite group $\mathfrak B_H$. On $\G(n)$ its
+multiplier is $\kappa^k$ times an element of $\mu_{2n}$ by Streng \cite[Lemma~2.13(2), (3), (6)]{Streng}. The residual
+character of $f^{2n}$ after dividing its character by $\kappa^{2nk}$ therefore factors through $\mathfrak B_H$. Another $n$th power
+kills the residual character of the upper translations, which have exponent dividing $n$. The character of
+$f_0=f^{2n^2}$ on $\tilde\G$ has the form $\kappa^{2n^2k}\psi(a)$ with $\psi$ a finite character of the diagonal quotient.
+
+Put $f_0^c(z')=\overline{f_0(-\bar z')}$. It is holomorphic and nowhere zero on the upper half-plane and meromorphic in
+fractional cusp parameters. Conjugation by $\mathrm{diag}(-1,1)$ preserves $\tilde\G$, fixes its diagonal and takes
+$\kappa$ to $\kappa^{-1}$: it takes the generators $T,w_0$ to their inverses. Complex conjugation inverts each scalar root
+of unity. Thus $f_0f_0^c$ has character \emph{exactly} $\kappa^{4n^2k}$, with $\psi$ canceled, not an unspecified finite
+character. Since $3\nmid nk$, take this product or its reciprocal to obtain $g$ of character $\kappa^{-4}$. Then $g^3$ is
+an ordinary geometric modular unit and $b=\gamma_2/g$ is an invariant meromorphic function on the compact curve
+(invariance descends the fractional cusp expansions). Hence $j=g^3b^3$, the first factor here being the \emph{unit} $g^3$;
+we do not assert $g$ itself is a function on the quotient. This proves the converse of \eqref{fx:eq:1}.
+
+\emph{Step 3: all the distribution relations, at every number of primes.} The following explicit resolution prevents a hidden
+index or a missing relation among relations. Set $\mathsf P_p=O[\F_p^2-\{0\}]$ \emph{before} dividing by sign; $s_p$ is the sum
+of its basis vectors. For $I\subseteq\mathcal P=\{p:p\mid n\}$, write $\mathsf P_I=\bigotimes_{p\in I}\mathsf P_p$, $\mathsf P_\emptyset=O$. In degree zero
+use $\bigoplus_I\mathsf P_I$; for the moment keep the extra empty symbol. If $p\notin I$, let $p\ast$ act on each component in $I$
+by scalar $p$, and use the relation
+\begin{equation}\label{fx:eq:2}
+s_p\otimes v=(p\ast-1)v,\qquad v\in \mathsf P_I.
+\end{equation}
+
+On the empty slot this says $s_p=0$, not that the empty symbol is killed. These are actual product relations by the same
+Bernoulli multiplication identity as in Step~4 of the proof of Theorem~\ref{fx:thm:two}: the projection of
+any primitive cusp is nonzero at $p$, and summing the inverse images of an index at that prime leaves its $p$-multiple
+after the axis term is included. This holds for every complementary support, even if empty.
+
+For degree $\nu\ge0$ take one $\mathsf P_I$ for each pair $I,J\subseteq\mathcal P$ disjoint with $|J|=\nu$. Order the primes. In its
+boundary, for each $p\in J$ take the usual alternating deletion sign times the sum of two maps: $p\ast-1$ to $(I,J-p)$
+and $-s_p\otimes$ to $(I+p,J-p)$. The operations for distinct primes commute, because all scalars fix the local sums
+inserted at other primes. Thus the boundary squares to zero. Filter by $|I\cup J|$. In the associated graded, only
+insertions survive. For each fixed union $U$ this is the tensor product, over $p\in U$, of the two-term complexes
+$O\to \mathsf P_p$, $1\mapsto s_p$, with immaterial choices of signs. Each map is split injective as an $O$-module map, with free
+cokernel, so each tensor complex is exact in positive degree and has $\bigotimes_{p\in U}(\mathsf P_p/Os_p)$ in degree zero.
+Successive long exact homology sequences of this finite filtration give exactness of the resolution above degree zero;
+its degree-zero quotient is free and has the indicated equivariant graded pieces. The empty summand splits off in degree
+zero since $(p\ast-1)1=0$.
+
+After simultaneous-sign projection $(1+[-1])/2$ the rank of this quotient \emph{including} the empty slot is
+$\prod_p(p^2-1)/2$. Indeed its character at an operator preserving all these slots and local sums is
+$\sum_I\prod_{p\in I}(\mathrm{tr}(\mathsf P_p)-1)=\prod_p\mathrm{tr}(\mathsf P_p)$. At identity this gives $\prod|\F_p^2-\{0\}|$, at
+simultaneous negation it gives zero. Remove the empty symbol, of positive sign, to obtain rank
+$\#\mathrm{cusps}(X(n))-1$. These cusps are the primitive columns up to sign, as in Step~3 of the proof of
+Theorem~\ref{fx:thm:two}. Their Bernoulli order matrix on the symbols has exactly that rank by the Fourier calculation
+there. Thus our free signed quotient maps injectively onto the actual product lattice localized at $3$: it is already
+surjective by definition and its relation kernel cannot contain a further torsion submodule. This proves
+\emph{\eqref{fx:eq:2} generates the true localized relations}, not just rational relations between cusp orders.
+
+\emph{Step 4: compression without changing the image of the weight.} For each $p$, let $C_p\le\F_p^\times$ here denote its subgroup of
+order $m_p$, prime to $3$. Let $K_p$ consist of all invertible upper triangular matrices with both diagonal entries in
+$C_p$ and arbitrary translation entry. Its order $pm_p^2$ is prime to three. Let $K=\prod K_p$; these matrices act on the
+\emph{symbol complex}, commute with scalar maps and preserve every $s_p$. They preserve the lattice by Step~3. The diagonal $S$ normalizes
+$K$, which contains simultaneous negation. In the following we may start with the unsigned presentation: taking
+$K$-coinvariants already imposes that sign. Over $O$, taking these coinvariants is exact and canonically identified with
+taking invariants by the normalized average $|K|^{-1}\sum_{k\in K}k$. Its augmentation is the original augmentation since
+all permutations preserve weight. At the level of weight \emph{images} this gives
+\begin{equation}\label{fx:eq:3}
+W((\mathbb L\otimes O)^S)=W((\mathbb L\otimes O)^{K\rtimes S})=W((\mathbb L\otimes O)^{\mathfrak B_H}).
+\end{equation}
+
+Indeed the average sends any $S$-fixed class to a $K\rtimes S$-fixed one without changing its weight;
+$S\le \mathfrak B_H\le K\rtimes S$ via the primary decomposition of the diagonal. This is not an equality between the three entire
+invariant lattices.
+
+In the row convention, a nonvertical vector $(x,y)$, $x\ne0$, has $K_p$-orbit determined by $x\bmod C_p$, of size $pm_p$;
+a vertical vector $(0,y)$ has orbit determined by $y\bmod C_p$, size $m_p$. In their respective discrete logarithms the
+diagonal action shifts by $+\log(s_p)$ and $-\log(s_p)$, and a scalar from a different prime shifts both offsets by its
+positive logarithm. Coinvariants identify all members of each orbit, not their sum with one representative. This gives
+\emph{exactly} the two coefficients $pm_p,m_p$ on the left of the displayed relation in Theorem~\ref{fx:thm:several}. The
+coefficient $m_p$ is a unit in $O$. Equivalently repeat the proof of Step~3 with these free local
+orbit modules and their new, still primitive, sums. The quotient is free on the following basis: in each prime slot use
+absence or any local symbol except one chosen vertical symbol, and then omit the all-absent tuple. To reduce a tuple
+containing a deleted symbol at $p$, solve \eqref{fx:eq:2} using its unit coefficient. Terms of lower support may have
+their offsets shifted by $p\ast$; terms of equal support replace this slot by an allowed one. This recursion terminates
+by (support size, count of deleted slots); generation and the preceding free rank prove uniqueness. Equations
+\eqref{fx:eq:1} and \eqref{fx:eq:3} now prove the exact criterion for $W(\cM^S)$ in Theorem~\ref{fx:thm:several}~(i).
+
+\emph{Proof of (iii).} Let $(J,\eps)$ be a separated oriented stratum. As $\Delta_J$ is a finite abelian $3$-group and
+$\eps S_J$ is not contained in $P_J$, there is a character $\phi\colon\Delta_J\to\mu_{3^h}$ that is trivial on $P_J$ and
+not trivial on $\eps S_J$. Let $\mathfrak R=\Z_3[\zeta_{3^h}]$. Send a slot of support $J$ and orientation $\eps$, with offsets
+$(k_q)_{q\in J}$, to the class of $\phi((k_q)_q)$ in $\mathfrak R/3\mathfrak R$, and every other slot to $0$; the values are taken in
+$\mathfrak R/3\mathfrak R$, not only in the residue field. This map vanishes on the relations. In the relation of a prime $p$ and a slot
+$v$ of support $J\smallsetminus\{p\}$, the slots on the left that belong to the stratum are the $(\eps_p,k)\otimes v$,
+when the orientation of $v$ agrees with $\eps$; their sum is sent to a multiple of the sum over $k$ of the values of a
+character of $\Z/3^{a_p}$, which is $0$ or $3^{a_p}$, hence to $0$ in $\mathfrak R/3\mathfrak R$; and the two slots on the right have
+another support. In the relation of a prime $p\notin J$ and a slot $v$ of support $J$, the slots on the left have
+another support, and on the right the offsets of $p\ast v$ differ from those of $v$ by $(\log_qp)_{q\in J}\in P_J$, on
+which $\phi$ is trivial. In every other relation no slot of the stratum occurs. So the map induces an $O$-linear map
+$\Phi\colon\cM\to \mathfrak R/3\mathfrak R$, and $\Phi(sx)=\phi(\eps s_J)\,\Phi(x)$ for $s\in S$, where $\eps s_J=(\eps_qs_q)_{q\in J}$.
+
+Let $x\in\cM^S$, and choose $s\in S$ for which $\phi(\eps s_J)$ has exact order $3^k>1$. Then
+$(\phi(\eps s_J)-1)\Phi(x)=0$ in $\mathfrak R/3\mathfrak R$. Normalize the valuation of $\mathfrak R$ by $v_3(3)=1$. For a root of unity $\zeta$ of
+exact order $3^k$ the valuation of $\zeta-1$ is $1/(2\cdot3^{k-1})<1$: the value at $1$ of the cyclotomic polynomial is
+$3$, and the $2\cdot3^{k-1}$ conjugates of $\zeta-1$ have the same valuation. Hence every lift of $\Phi(x)$ to $\mathfrak R$ has
+positive valuation. In the residue field $\F_3$ of $\mathfrak R$ every value of $\phi$ reduces to $1$, so the reduction of $\Phi$
+is $w_{J,\eps}$. Therefore $w_{J,\eps}(x)=0$. Summing over the strata gives the second assertion.
+
+\emph{Proof of (ii).} Under the hypothesis of (ii), $P_J=0$ for every $J$, and $\eps S_J\ne0$ because the projection of
+$S$ to each factor is nonzero. So every oriented stratum is separated, and (ii) follows from (iii).
+\end{proof}
+
+\begin{proposition}[pairs computed]\label{fx:prop:pairs}
+\begin{enumerate}
+\item[(i)] $F(N,H)=0$ at each of the $67$ pairs $(N,H)$ with $N\le400$ and $E(N,H)\ne0$.
+\item[(ii)] $F(N,H)=0$ at the six pairs $(80;3,13)$, $(133;4)$, $(697;3)$, $(949;33)$, $(1040;83,\allowbreak187,\allowbreak203)$,
+$(7081;44)$, at which the groups $\Z/2$, $\Z/3$, $\Z/4$, $\Z/6$, $\Z/2\times\Z/2$, $\Z/12$ occur at their least levels (Proposition~\ref{co:prop:groups}).
+\item[(iii)] At level $1729=7\cdot13\cdot19$ the $3$-Sylow subgroup of $(\Z/1729)^\times$ has eight eligible subgroups,
+in the sense of Theorem~\ref{fx:thm:several}; for each of them, $F(1729,H)=0$ for the largest group $H$ with that
+$3$-Sylow subgroup, and $F(1729,H_1)[3^\infty]=0$ for every group $H_1\ni-1$ with that $3$-Sylow subgroup.
+\item[(iv)] Let $N=73\cdot1801\cdot11251\cdot17569=25988112640387$, and let $H$ be the subgroup of $(\Z/N)^\times$
+generated by $-1$, $2017542781149$ and $7034534325066$. Then $E(N,H)\isom\Z/3$ and $F(N,H)=0$.
+\end{enumerate}
+\end{proposition}
+
+The pair $(195;8,14)$ of (i) is the pair of Propositions~\ref{in:prop:example} and~\ref{co:prop:complement}. The
+lists of the pairs of (i) and of the groups of (iii), with their generators, are in the repository.
+
+\begin{proof}
+\emph{Part (i).} The other pairs with $N\le400$ have $E(N,H)=0$, hence $F(N,H)=0$. For each of the $67$ pairs the
+lattice $\mathrm{Prin}$ is computed by Step~C of the proof of Theorem~\ref{fx:thm:criterion}; then the order of the
+subgroup $\mathcal{C}(N,H)^{\mathfrak g}$ of $\mathcal{C}(N,H)=\Div^0_c/\mathrm{Prin}$ fixed by $\mathfrak g$, as the
+order of $\mathcal{C}(N,H)$ divided by the order of the image of the map $\xi\mapsto(\sigma\xi-\xi)_\sigma$, $\sigma$
+running through a set of generators of $\mathfrak g$; and the order of $C(N,H)$, from the sums over the orbits of
+$\mathfrak g$ on the cusps. The index of $C(N,H)$ in $\mathcal{C}(N,H)^{\mathfrak g}$ is the order of $F(N,H)$. Only the
+primes that divide both $\varphi(N)$ and the denominator $b$ of Theorem~\ref{fx:thm:criterion} can divide it, because
+$F(N,H)\isom H^1(\mathfrak g,\mathrm{Prin})$ is killed by the order of $\mathfrak g$ and $\mathcal{C}(N,H)$ by $b$. For
+each of these primes the two primary parts have the same order.
+
+\emph{Part (ii).} The pairs at the levels $80$ and $133$ are among those of (i). The levels $697=17\cdot41$,
+$949=13\cdot73$ and $7081=73\cdot97$ have two prime factors, both odd and different from $3$, so $F(N,H)=0$ there by
+Theorem~\ref{fx:thm:two}. At $(1040;83,187,203)$ the computation is that of (i).
+
+\emph{Part (iii).} The $3$-Sylow subgroup of $(\Z/1729)^\times$ is $\Z/3\times\Z/3\times\Z/9$; it has $50$ subgroups,
+of which eight are eligible, four of order $27$ and four of order $9$. For each of the eight, the largest group $H$
+with that $3$-Sylow subgroup is generated by it, by $-1$ and by the elements of order prime to $3$; the curve
+$X_H(1729)$ has genus $549$ and $24$ cusps, respectively genus $1645$ and $72$ cusps. The computation of (i) on this
+curve gives equal orders at $2$ and at $3$, the primes that can divide the index; so $F(1729,H)=0$, and by
+Proposition~\ref{fx:prop:reductions}~(ii), $F(1729,H_1)[3^\infty]=0$ for every group $H_1\ni-1$ with that $3$-Sylow
+subgroup.
+
+These computations use exact integer arithmetic. The programs and their outputs are in the directory
+\texttt{verification/j1n/excess/} of the repository named in the Data availability declaration; \texttt{principal.py}
+carries out the computation of (i), and \texttt{second\_method.py} that of (iii).
+
+\emph{Part (iv).} The four primes are $1$ modulo $9$ and not modulo $27$, so each $3^{a_p}$ is $9$; and each of them is
+a cube and not a ninth power modulo each of the three others. So every $\log_qp$ with $p\ne q$ lies in $3\Z/9$, for any
+choice of the primitive roots, and every $P_J$ lies in $3\Delta_J$. The residues of the two generators at the four
+primes are $(37,1,4953,7498)$ and $(1,1789,4953,16456)$; they have orders $(9,1,9,9)$ and $(1,9,9,9)$ and generate the
+$3$-Sylow subgroup of $H$, of order $81$, whose projection to each prime has order $9$. So the projection of $S$ to
+each factor is all of $\Z/9$, every $\eps S_J$ contains an element outside $3\Delta_J$, and every oriented stratum is
+separated: $W(\cM^S)=0$ by Theorem~\ref{fx:thm:several}~(iii). No element of the $3$-Sylow subgroup has order exactly
+$3$ at all four primes; so $a^2+a+1$ has no root in $H$, the integer $c$ of the rule is $1$, and
+$F(N,H)[3^\infty]=0$ by Theorem~\ref{fx:thm:several}~(i). The $2$-Sylow subgroup of $H$ is $\{\pm1\}$, and the binary
+part of $E(N,H)$ depends only on it (the proof of Proposition~\ref{co:prop:groups}); it is the binary part of
+$E(N,\{\pm1\})$, which is zero by Theorem~B. Hence $E(N,H)\isom\Z/3$ and $F(N,H)=0$.
+\end{proof}

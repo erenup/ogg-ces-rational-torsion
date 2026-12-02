@@ -1,0 +1,8 @@
+PASS 48 local image orders against exhaustive enumeration
+PLANTED FIXED-NONSTABLE: (O,A,B) coefficients [-2, 2, 0] ; [A-O]=1, [B-O]=-1 mod 4; fixed/stable=2
+REJECT invalid action : Galois does not preserve principal lattice
+REJECT missing boundary rank : trial cusp boundaries have not certified full rank
+REJECT false Eisenstein lift : Hecke boundary not integral
+PASS exact compact Hecke solve N=11 r=23 all cusp coordinates, denominator=25
+PASS exact compact Hecke solve N=24 r=73 all cusp coordinates, denominator=4
+PASS exact compact Hecke solve N=33 r=67 all cusp coordinates, denominator=60

@@ -1,0 +1,455 @@
+RUN 1 survey N=80 H=3,13 classes=[[0, 0, 1]]
+N=80 H=3,13 cosets=288 cusps=20 elliptic=0,0 cycles=49 products=59 rank=19
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 5)]
+    separator mod 2: 1:1 5:1 => 1
+  positive control: invariant orbit of 1, character_order=12, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 2 survey N=85 H=2 classes=[[1, 0, 0]]
+N=85 H=2 cosets=432 cusps=16 elliptic=0,0 cycles=73 products=22 rank=15
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 16)]
+    separator mod 4: 0:2 2:2 3:1 4:1 5:3 6:2 7:2 10:3 14:1 16:1 => 2
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 3 survey N=85 H=3 classes=[[1, 0, 0]]
+N=85 H=3 cosets=216 cusps=8 elliptic=0,0 cycles=37 products=12 rank=7
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 8)]
+    separator mod 4: 0:2 1:3 3:2 5:3 6:2 8:1 => 2
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 4 survey N=133 H=3 classes=[[1, 0, 1], [2, 0, 0]]
+N=133 H=3 cosets=960 cusps=24 elliptic=0,0 cycles=161 products=28 rank=23
+  record=(1, 0, 1) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 21)]
+    separator mod 3: 1:1 2:1 4:1 5:2 6:1 8:1 9:1 11:2 12:1 14:1 15:1 16:2 17:2 21:1 => 2
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 21)]
+    separator mod 3: 1:1 2:1 4:1 5:2 6:1 8:1 9:1 11:2 12:1 14:1 15:1 16:2 17:2 21:1 => 2
+  positive control: invariant orbit of 1, character_order=4, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 5 survey N=133 H=4 classes=[[1, 0, 0], [2, 0, 0]]
+N=133 H=4 cosets=960 cusps=24 elliptic=0,0 cycles=161 products=28 rank=23
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 21)]
+    separator mod 3: 0:1 4:1 6:2 8:2 11:2 15:1 16:1 17:2 19:2 21:1 => 1
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 21)]
+    separator mod 3: 0:1 4:1 6:2 8:2 11:2 15:1 16:1 17:2 19:2 21:1 => 1
+  positive control: invariant orbit of 1, character_order=4, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 6 survey N=133 H=2 classes=[[1, 0, 0], [2, 0, 0]]
+N=133 H=2 cosets=480 cusps=12 elliptic=0,0 cycles=81 products=16 rank=11
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 12)]
+    separator mod 3: 0:2 1:2 2:1 3:1 4:1 7:2 8:2 12:1 => 1
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 12)]
+    separator mod 3: 0:2 1:2 2:1 3:1 4:1 7:2 8:2 12:1 => 1
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 7 survey N=133 H=17 classes=[[1, 0, 0], [2, 0, 0]]
+N=133 H=17 cosets=480 cusps=12 elliptic=0,0 cycles=81 products=16 rank=11
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 11)]
+    separator mod 3: 1:2 3:2 4:2 5:1 7:1 9:2 10:2 11:1 => 2
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 11)]
+    separator mod 3: 1:2 3:2 4:2 5:1 7:1 9:2 10:2 11:1 => 2
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 8 survey N=160 H=7,57 classes=[[0, 0, 1]]
+N=160 H=7,57 cosets=1152 cusps=48 elliptic=0,0 cycles=193 products=137 rank=47
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 46)]
+    separator mod 2: 2:1 4:1 6:1 10:1 11:1 12:1 13:1 15:1 20:1 22:1 25:1 26:1 29:1 30:1 31:1 33:1 42:1 43:1 44:1 45:1 46:1 => 1
+  positive control: invariant orbit of 1, character_order=24, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 9 survey N=160 H=3,13 classes=[[0, 0, 1]]
+N=160 H=3,13 cosets=576 cusps=32 elliptic=0,0 cycles=97 products=99 rank=31
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 31)]
+    separator mod 2: 2:1 3:1 4:1 11:1 16:1 18:1 19:1 22:1 24:1 27:1 29:1 31:1 => 1
+  positive control: invariant orbit of 1, character_order=12, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 10 survey N=170 H=43 classes=[[0, 85, 0]]
+N=170 H=43 cosets=1296 cusps=32 elliptic=0,0 cycles=217 products=68 rank=31
+  record=(0, 85, 0) character_order=4 all_cusps=False failed_prime_digit_cycle=[(2, 2, 35)]
+    separator mod 4: 1:2 2:2 6:3 9:3 11:1 12:3 13:1 14:2 16:3 19:1 20:1 21:1 22:3 24:1 25:3 28:3 29:2 31:1 33:3 34:1 35:1 => 2
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 11 survey N=170 H=3 classes=[[0, 85, 0]]
+N=170 H=3 cosets=648 cusps=16 elliptic=0,0 cycles=109 products=38 rank=15
+  record=(0, 85, 0) character_order=4 all_cusps=False failed_prime_digit_cycle=[(2, 2, 18)]
+    separator mod 4: 1:1 2:1 3:3 5:3 6:1 10:2 13:3 14:1 18:1 => 2
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 12 survey N=195 H=8,47 classes=[[0, 0, 1]]
+N=195 H=8,47 cosets=2016 cusps=48 elliptic=0,0 cycles=337 products=98 rank=47
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 50)]
+    separator mod 2: 1:1 5:1 6:1 7:1 8:1 11:1 14:1 16:1 17:1 19:1 20:1 21:1 28:1 30:1 31:1 33:1 35:1 37:1 39:1 40:1 43:1 45:1 46:1 48:1 49:1 50:1 => 1
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=1 all_nonzero_outside_geometric_cusps=True
+RUN 13 survey N=195 H=2,7 classes=[[0, 0, 1]]
+N=195 H=2,7 cosets=672 cusps=16 elliptic=0,0 cycles=113 products=38 rank=15
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 15)]
+    separator mod 2: 3:1 4:1 7:1 11:1 12:1 15:1 => 1
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=1 all_nonzero_outside_geometric_cusps=True
+RUN 14 survey N=205 H=3 classes=[[1, 0, 0]]
+N=205 H=3 cosets=2520 cusps=40 elliptic=0,0 cycles=421 products=52 rank=39
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 40)]
+    separator mod 4: 1:3 2:1 4:3 7:1 8:1 9:2 10:1 11:2 13:1 14:3 15:2 16:2 18:2 19:2 20:3 21:2 24:1 25:1 28:2 29:2 30:2 31:3 34:3 35:3 37:1 38:2 40:1 => 2
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 15 survey N=205 H=7 classes=[[1, 0, 0]]
+N=205 H=7 cosets=504 cusps=8 elliptic=0,0 cycles=85 products=12 rank=7
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 7)]
+    separator mod 4: 0:2 3:2 4:2 7:1 => 2
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 16 survey N=208 H=5,21 classes=[[0, 0, 1]]
+N=208 H=5,21 cosets=2016 cusps=60 elliptic=0,0 cycles=337 products=147 rank=59
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 57)]
+    separator mod 2: 0:1 2:1 3:1 5:1 7:1 8:1 11:1 12:1 16:1 17:1 19:1 24:1 26:1 27:1 28:1 29:1 30:1 31:1 32:1 34:1 35:1 37:1 38:1 40:1 42:1 43:1 44:1 46:1 48:1 49:1 50:1 53:1 54:1 55:1 57:1 => 1
+  positive control: invariant orbit of 1, character_order=12, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 17 survey N=208 H=11,37 classes=[[0, 0, 1]]
+N=208 H=11,37 cosets=672 cusps=20 elliptic=0,0 cycles=113 products=59 rank=19
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 23)]
+    separator mod 2: 0:1 1:1 2:1 7:1 8:1 13:1 14:1 17:1 20:1 21:1 22:1 23:1 => 1
+  positive control: invariant orbit of 1, character_order=4, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 18 survey N=221 H=8 classes=[[1, 0, 0]]
+N=221 H=8 cosets=3024 cusps=48 elliptic=0,0 cycles=505 products=58 rank=47
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 43)]
+    separator mod 4: 1:1 3:1 5:1 6:1 7:2 9:2 10:2 11:3 12:3 14:3 15:3 16:2 17:3 20:2 21:2 22:2 23:1 24:1 25:2 26:1 27:1 28:3 29:1 30:1 31:1 32:1 35:1 36:2 37:2 38:2 39:2 41:3 43:1 44:2 52:2 => 2
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 19 survey N=221 H=5 classes=[[1, 0, 0]]
+N=221 H=5 cosets=1512 cusps=24 elliptic=0,0 cycles=253 products=32 rank=23
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 24)]
+    separator mod 4: 0:3 2:3 4:3 5:3 7:1 8:2 9:3 10:2 11:2 14:2 15:2 16:1 18:1 19:3 20:3 21:1 23:2 24:1 26:2 => 2
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 20 survey N=221 H=2 classes=[[1, 0, 0]]
+N=221 H=2 cosets=1008 cusps=16 elliptic=0,0 cycles=169 products=22 rank=15
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 17)]
+    separator mod 4: 1:1 2:2 5:3 6:1 7:3 8:3 9:3 11:1 12:3 13:3 14:3 16:3 17:1 => 2
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 21 survey N=221 H=6 classes=[[1, 0, 0]]
+N=221 H=6 cosets=504 cusps=8 elliptic=0,0 cycles=85 products=12 rank=7
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 5)]
+    separator mod 4: 0:3 1:2 5:1 6:2 => 2
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 22 survey N=240 H=13,83 classes=[[0, 0, 1]]
+N=240 H=13,83 cosets=2304 cusps=80 elliptic=0,0 cycles=385 products=275 rank=79
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 78)]
+    separator mod 2: 1:1 3:1 4:1 5:1 17:1 18:1 19:1 21:1 25:1 27:1 29:1 30:1 37:1 40:1 42:1 45:1 47:1 50:1 51:1 52:1 53:1 55:1 60:1 61:1 64:1 66:1 67:1 69:1 71:1 73:1 74:1 75:1 78:1 => 1
+  positive control: invariant orbit of 1, character_order=12, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 23 survey N=240 H=43,53 classes=[[0, 0, 1]]
+N=240 H=43,53 cosets=2304 cusps=80 elliptic=0,0 cycles=385 products=263 rank=79
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 80)]
+    separator mod 2: 0:1 2:1 6:1 7:1 9:1 10:1 11:1 12:1 14:1 16:1 17:1 19:1 20:1 21:1 24:1 26:1 27:1 32:1 36:1 37:1 39:1 41:1 43:1 44:1 49:1 53:1 56:1 58:1 60:1 62:1 64:1 67:1 73:1 78:1 79:1 80:1 => 1
+  positive control: invariant orbit of 1, character_order=12, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 24 survey N=240 H=13,43,53 classes=[[0, 0, 2]]
+N=240 H=13,43,53 cosets=1152 cusps=40 elliptic=0,0 cycles=193 products=179 rank=39
+  record=(0, 0, 2) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 40)]
+    separator mod 2: 1:1 2:1 3:1 5:1 9:1 10:1 11:1 12:1 13:1 14:1 18:1 22:1 23:1 27:1 28:1 29:1 32:1 36:1 37:1 38:1 40:1 => 1
+  positive control: invariant orbit of 1, character_order=6, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 25 survey N=247 H=9 classes=[[1, 0, 0], [2, 0, 0]]
+N=247 H=9 cosets=3360 cusps=48 elliptic=0,0 cycles=561 products=54 rank=47
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 0:1 3:2 4:1 5:2 6:2 8:1 9:1 10:2 11:2 12:1 14:1 15:1 18:2 19:2 22:1 23:2 24:2 25:1 26:2 27:1 29:2 32:1 33:2 34:1 35:1 36:2 37:2 39:1 40:1 42:1 43:1 44:1 46:2 48:1 => 1
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 0:1 3:2 4:1 5:2 6:2 8:1 9:1 10:2 11:2 12:1 14:1 15:1 18:2 19:2 22:1 23:2 24:2 25:1 26:2 27:1 29:2 32:1 33:2 34:1 35:1 36:2 37:2 39:1 40:1 42:1 43:1 44:1 46:2 48:1 => 1
+  positive control: invariant orbit of 1, character_order=4, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 26 survey N=247 H=10 classes=[[1, 0, 1], [2, 0, 0]]
+N=247 H=10 cosets=3360 cusps=48 elliptic=0,0 cycles=561 products=54 rank=47
+  record=(1, 0, 1) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 47)]
+    separator mod 3: 0:2 1:1 3:1 4:2 5:1 6:1 8:2 9:2 11:1 13:2 15:2 16:1 18:2 20:2 21:1 25:2 26:1 27:2 29:2 30:2 31:2 32:2 35:1 36:1 38:2 39:2 40:2 41:1 42:1 44:1 46:2 47:1 => 2
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 47)]
+    separator mod 3: 0:2 1:1 3:1 4:2 5:1 6:1 8:2 9:2 11:1 13:2 15:2 16:1 18:2 20:2 21:1 25:2 26:1 27:2 29:2 30:2 31:2 32:2 35:1 36:1 38:2 39:2 40:2 41:1 42:1 44:1 46:2 47:1 => 2
+  positive control: invariant orbit of 1, character_order=4, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 27 survey N=247 H=3 classes=[[1, 0, 0], [2, 0, 0]]
+N=247 H=3 cosets=1680 cusps=24 elliptic=0,0 cycles=281 products=30 rank=23
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 25)]
+    separator mod 3: 0:2 1:2 4:1 5:2 6:2 8:1 9:2 10:1 12:1 16:2 17:1 18:1 19:1 20:1 21:2 22:1 23:2 24:2 25:1 => 2
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 25)]
+    separator mod 3: 0:2 1:2 4:1 5:2 6:2 8:1 9:2 10:1 12:1 16:2 17:1 18:1 19:1 20:1 21:2 22:1 23:2 24:2 25:1 => 2
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 28 survey N=247 H=17 classes=[[1, 0, 0], [2, 0, 0]]
+N=247 H=17 cosets=1680 cusps=24 elliptic=0,0 cycles=281 products=30 rank=23
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 25)]
+    separator mod 3: 0:2 1:2 2:1 3:1 4:1 6:1 8:2 9:2 10:1 12:2 13:2 14:2 16:2 19:2 20:2 21:1 22:2 25:1 => 2
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 25)]
+    separator mod 3: 0:2 1:2 2:1 3:1 4:1 6:1 8:2 9:2 10:1 12:2 13:2 14:2 16:2 19:2 20:2 21:1 22:2 25:1 => 2
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 29 survey N=247 H=2 classes=[[1, 0, 0], [2, 0, 0]]
+N=247 H=2 cosets=840 cusps=12 elliptic=0,0 cycles=141 products=16 rank=11
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 12)]
+    separator mod 3: 0:2 1:2 3:2 4:1 5:2 7:2 8:1 12:1 => 2
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 12)]
+    separator mod 3: 0:2 1:2 3:2 4:1 5:2 7:2 8:1 12:1 => 2
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 30 survey N=247 H=15 classes=[[1, 0, 0], [2, 0, 0]]
+N=247 H=15 cosets=840 cusps=12 elliptic=0,0 cycles=141 products=16 rank=11
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 11)]
+    separator mod 3: 0:2 1:1 4:1 5:2 6:1 10:2 11:1 => 2
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 11)]
+    separator mod 3: 0:2 1:1 4:1 5:2 6:1 10:2 11:1 => 2
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 31 survey N=255 H=13,38 classes=[[0, 0, 1]]
+N=255 H=13,38 cosets=3456 cusps=64 elliptic=0,0 cycles=577 products=128 rank=63
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 67)]
+    separator mod 2: 1:1 4:1 5:1 7:1 8:1 9:1 10:1 12:1 14:1 15:1 16:1 19:1 20:1 21:1 22:1 23:1 24:1 26:1 28:1 36:1 41:1 43:1 45:1 47:1 49:1 50:1 53:1 59:1 60:1 61:1 67:1 => 1
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=1 all_nonzero_outside_geometric_cusps=True
+RUN 32 survey N=255 H=2,43 classes=[[0, 0, 1]]
+N=255 H=2,43 cosets=1728 cusps=32 elliptic=0,0 cycles=289 products=68 rank=31
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 33)]
+    separator mod 2: 2:1 4:1 5:1 9:1 12:1 14:1 15:1 16:1 17:1 18:1 19:1 20:1 26:1 29:1 30:1 33:1 => 1
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=1 all_nonzero_outside_geometric_cusps=True
+RUN 33 survey N=255 H=7,22 classes=[[0, 0, 1]]
+N=255 H=7,22 cosets=864 cusps=16 elliptic=0,0 cycles=145 products=38 rank=15
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 16)]
+    separator mod 2: 1:1 3:1 8:1 10:1 11:1 15:1 16:1 => 1
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=1 all_nonzero_outside_geometric_cusps=True
+RUN 34 survey N=259 H=3 classes=[[1, 0, 1], [2, 0, 0]]
+N=259 H=3 cosets=3648 cusps=48 elliptic=0,0 cycles=609 products=54 rank=47
+  record=(1, 0, 1) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 1:2 2:1 3:1 5:2 6:2 10:1 11:1 12:2 13:2 14:2 16:1 17:1 22:1 25:2 26:2 27:2 28:1 31:2 32:1 34:1 36:2 40:1 41:2 42:2 43:2 44:1 45:2 47:2 48:1 => 1
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 1:2 2:1 3:1 5:2 6:2 10:1 11:1 12:2 13:2 14:2 16:1 17:1 22:1 25:2 26:2 27:2 28:1 31:2 32:1 34:1 36:2 40:1 41:2 42:2 43:2 44:1 45:2 47:2 48:1 => 1
+  positive control: invariant orbit of 1, character_order=4, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 35 survey N=259 H=40 classes=[[1, 0, 1], [2, 0, 0]]
+N=259 H=40 cosets=3648 cusps=48 elliptic=0,0 cycles=609 products=54 rank=47
+  record=(1, 0, 1) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 44)]
+    separator mod 3: 1:1 3:2 4:2 6:2 7:1 9:2 10:1 11:2 14:2 15:1 16:2 17:2 18:2 19:2 20:1 22:1 23:1 24:1 25:2 26:2 27:2 29:1 31:2 32:2 33:2 34:1 36:2 39:1 41:1 42:1 43:2 44:1 => 1
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 44)]
+    separator mod 3: 1:1 3:2 4:2 6:2 7:1 9:2 10:1 11:2 14:2 15:1 16:2 17:2 18:2 19:2 20:1 22:1 23:1 24:1 25:2 26:2 27:2 29:1 31:2 32:2 33:2 34:1 36:2 39:1 41:1 42:1 43:2 44:1 => 1
+  positive control: invariant orbit of 1, character_order=4, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 36 survey N=259 H=4 classes=[[1, 0, 0], [2, 0, 0]]
+N=259 H=4 cosets=1824 cusps=24 elliptic=0,0 cycles=305 products=30 rank=23
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 26)]
+    separator mod 3: 0:2 1:2 2:1 4:2 5:2 8:1 10:2 12:2 13:1 14:1 16:2 17:2 19:2 20:2 23:2 24:1 26:1 => 1
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 26)]
+    separator mod 3: 0:2 1:2 2:1 4:2 5:2 8:1 10:2 12:2 13:1 14:1 16:2 17:2 19:2 20:2 23:2 24:1 26:1 => 1
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 37 survey N=259 H=25 classes=[[1, 0, 0], [2, 0, 0]]
+N=259 H=25 cosets=1824 cusps=24 elliptic=0,0 cycles=305 products=30 rank=23
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 27)]
+    separator mod 3: 0:1 1:2 2:1 3:1 4:2 5:2 10:2 12:2 15:2 16:1 20:2 23:2 24:2 26:2 27:1 => 2
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 27)]
+    separator mod 3: 0:1 1:2 2:1 3:1 4:2 5:2 10:2 12:2 15:2 16:1 20:2 23:2 24:2 26:2 27:1 => 2
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 38 survey N=259 H=2 classes=[[1, 0, 0], [2, 0, 0]]
+N=259 H=2 cosets=912 cusps=12 elliptic=0,0 cycles=153 products=16 rank=11
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 12)]
+    separator mod 3: 2:2 6:1 7:2 8:1 9:2 10:1 12:1 => 2
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 12)]
+    separator mod 3: 2:2 6:1 7:2 8:1 9:2 10:1 12:1 => 2
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 39 survey N=259 H=5 classes=[[1, 0, 0], [2, 0, 0]]
+N=259 H=5 cosets=912 cusps=12 elliptic=0,0 cycles=153 products=16 rank=11
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(3, 1, 16)]
+    separator mod 3: 0:2 1:2 2:1 4:2 6:1 7:2 8:2 16:1 => 1
+  record=(2, 0, 0) character_order=6 all_cusps=False failed_prime_digit_cycle=[(3, 1, 16)]
+    separator mod 3: 0:2 1:2 2:1 4:2 6:1 7:2 8:2 16:1 => 1
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 40 survey N=260 H=47,57 classes=[[0, 0, 1]]
+N=260 H=47,57 cosets=3024 cusps=72 elliptic=0,0 cycles=505 products=197 rank=71
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 79)]
+    separator mod 2: 0:1 1:1 2:1 4:1 6:1 9:1 10:1 11:1 14:1 16:1 17:1 21:1 22:1 23:1 24:1 25:1 26:1 28:1 34:1 35:1 36:1 40:1 43:1 48:1 59:1 61:1 64:1 68:1 70:1 71:1 75:1 76:1 79:1 => 1
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=1 all_nonzero_outside_geometric_cusps=True
+RUN 41 survey N=260 H=7,33 classes=[[0, 0, 1]]
+N=260 H=7,33 cosets=1008 cusps=24 elliptic=0,0 cycles=169 products=77 rank=23
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 19)]
+    separator mod 2: 0:1 4:1 5:1 6:1 7:1 12:1 14:1 16:1 17:1 19:1 => 1
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=1 all_nonzero_outside_geometric_cusps=True
+RUN 42 survey N=272 H=13,115 classes=[[0, 0, 1]]
+N=272 H=13,115 cosets=3456 cusps=80 elliptic=0,0 cycles=577 products=191 rank=79
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 77)]
+    separator mod 2: 0:1 4:1 6:1 7:1 9:1 13:1 15:1 16:1 18:1 19:1 24:1 25:1 27:1 30:1 32:1 34:1 35:1 36:1 39:1 40:1 41:1 42:1 44:1 46:1 48:1 49:1 50:1 52:1 59:1 60:1 63:1 65:1 67:1 68:1 71:1 72:1 73:1 74:1 75:1 77:1 => 1
+  positive control: invariant orbit of 1, character_order=12, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 43 survey N=272 H=19,53 classes=[[0, 0, 1]]
+N=272 H=19,53 cosets=1728 cusps=40 elliptic=0,0 cycles=289 products=103 rank=39
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 43)]
+    separator mod 2: 0:1 1:1 4:1 5:1 8:1 9:1 11:1 12:1 13:1 14:1 16:1 18:1 20:1 22:1 25:1 27:1 29:1 32:1 33:1 35:1 38:1 39:1 43:1 => 1
+  positive control: invariant orbit of 1, character_order=6, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 44 survey N=272 H=3,5 classes=[[0, 0, 1]]
+N=272 H=3,5 cosets=864 cusps=20 elliptic=0,0 cycles=145 products=59 rank=19
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 18)]
+    separator mod 2: 0:1 6:1 9:1 11:1 13:1 14:1 17:1 18:1 => 1
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 45 survey N=320 H=17,47 classes=[[0, 0, 1]]
+N=320 H=17,47 cosets=4608 cusps=112 elliptic=0,0 cycles=769 products=317 rank=111
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 114)]
+    separator mod 2: 0:1 1:1 4:1 6:1 8:1 9:1 10:1 11:1 15:1 16:1 17:1 19:1 20:1 26:1 28:1 31:1 32:1 33:1 34:1 35:1 36:1 37:1 39:1 43:1 44:1 47:1 50:1 51:1 52:1 53:1 55:1 56:1 58:1 59:1 60:1 62:1 63:1 64:1 66:1 68:1 72:1 73:1 74:1 75:1 77:1 78:1 79:1 81:1 82:1 84:1 86:1 91:1 93:1 95:1 96:1 100:1 101:1 103:1 108:1 114:1 => 1
+  positive control: invariant orbit of 1, character_order=48, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 46 survey N=320 H=7,57 classes=[[0, 0, 1]]
+N=320 H=7,57 cosets=2304 cusps=80 elliptic=0,0 cycles=385 products=241 rank=79
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 79)]
+    separator mod 2: 2:1 4:1 5:1 6:1 9:1 10:1 12:1 13:1 16:1 17:1 20:1 23:1 24:1 26:1 28:1 31:1 33:1 36:1 38:1 39:1 40:1 41:1 42:1 44:1 48:1 49:1 50:1 51:1 55:1 56:1 57:1 58:1 60:1 64:1 66:1 68:1 70:1 71:1 72:1 74:1 75:1 78:1 79:1 => 1
+  positive control: invariant orbit of 1, character_order=24, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 47 survey N=320 H=3,13 classes=[[0, 0, 1]]
+N=320 H=3,13 cosets=1152 cusps=48 elliptic=0,0 cycles=193 products=159 rank=47
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 48)]
+    separator mod 2: 1:1 5:1 6:1 7:1 11:1 13:1 15:1 16:1 17:1 19:1 24:1 25:1 26:1 27:1 28:1 37:1 39:1 42:1 44:1 48:1 => 1
+  positive control: invariant orbit of 1, character_order=12, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 48 survey N=340 H=13,47 classes=[[0, 0, 1]]
+N=340 H=13,47 cosets=5184 cusps=96 elliptic=0,0 cycles=865 products=257 rank=95
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 103)]
+    separator mod 2: 2:1 4:1 8:1 10:1 11:1 12:1 14:1 18:1 23:1 28:1 33:1 34:1 39:1 40:1 44:1 45:1 50:1 53:1 55:1 56:1 57:1 58:1 59:1 61:1 64:1 66:1 69:1 70:1 74:1 75:1 76:1 80:1 81:1 83:1 86:1 87:1 90:1 91:1 93:1 95:1 96:1 97:1 99:1 102:1 103:1 => 1
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=1 all_nonzero_outside_geometric_cusps=True
+RUN 49 survey N=340 H=43,83 classes=[[0, 0, 1]]
+N=340 H=43,83 cosets=2592 cusps=48 elliptic=0,0 cycles=433 products=137 rank=47
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 57)]
+    separator mod 2: 1:1 2:1 4:1 10:1 12:1 13:1 16:1 21:1 24:1 27:1 29:1 30:1 31:1 33:1 38:1 40:1 47:1 56:1 57:1 => 1
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 50 survey N=340 H=3,23 classes=[[0, 0, 1]]
+N=340 H=3,23 cosets=1296 cusps=24 elliptic=0,0 cycles=217 products=77 rank=23
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 26)]
+    separator mod 2: 4:1 7:1 8:1 9:1 10:1 11:1 13:1 14:1 16:1 20:1 22:1 25:1 26:1 => 1
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 51 survey N=365 H=22 classes=[[1, 0, 0]]
+N=365 H=22 cosets=7992 cusps=72 elliptic=0,0 cycles=1333 products=92 rank=71
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 83)]
+    separator mod 4: 0:3 1:2 2:3 3:2 4:1 6:1 9:2 10:3 11:2 12:1 14:2 15:3 17:2 18:1 19:2 20:3 21:1 22:3 24:2 26:3 27:2 28:1 32:3 33:1 34:2 36:2 37:1 38:2 39:2 40:1 41:1 43:3 44:2 46:1 47:2 48:2 49:2 53:3 54:3 55:1 57:2 58:3 59:3 60:2 61:2 62:1 63:1 64:2 65:2 66:1 67:2 68:2 69:3 70:2 71:3 72:1 73:3 80:3 83:1 => 2
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 52 survey N=365 H=7 classes=[[1, 0, 0]]
+N=365 H=7 cosets=2664 cusps=24 elliptic=0,0 cycles=445 products=32 rank=23
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 31)]
+    separator mod 4: 0:2 2:3 3:2 5:1 7:1 8:1 9:2 13:3 15:1 16:1 17:2 19:3 20:3 22:2 23:3 25:1 31:1 => 2
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 53 survey N=365 H=13 classes=[[1, 0, 0]]
+N=365 H=13 cosets=888 cusps=8 elliptic=0,0 cycles=149 products=12 rank=7
+  record=(1, 0, 0) character_order=12 all_cusps=False failed_prime_digit_cycle=[(2, 2, 12)]
+    separator mod 4: 0:1 4:3 7:3 12:1 => 2
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 54 survey N=390 H=47,73 classes=[[0, 0, 1]]
+N=390 H=47,73 cosets=6048 cusps=96 elliptic=0,0 cycles=1009 products=296 rank=95
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 98)]
+    separator mod 2: 0:1 1:1 3:1 5:1 6:1 8:1 11:1 14:1 15:1 16:1 18:1 19:1 20:1 23:1 24:1 25:1 26:1 28:1 29:1 31:1 32:1 35:1 36:1 37:1 38:1 39:1 40:1 42:1 44:1 46:1 47:1 48:1 50:1 55:1 58:1 59:1 60:1 61:1 68:1 69:1 70:1 71:1 73:1 74:1 76:1 84:1 90:1 92:1 93:1 94:1 96:1 98:1 => 1
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+  survey_proper_flags=1 all_nonzero_outside_geometric_cusps=True
+RUN 55 survey N=390 H=7,67 classes=[[0, 0, 1]]
+N=390 H=7,67 cosets=2016 cusps=32 elliptic=0,0 cycles=337 products=116 rank=31
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 34)]
+    separator mod 2: 4:1 5:1 6:1 7:1 8:1 9:1 11:1 12:1 13:1 17:1 18:1 22:1 24:1 25:1 26:1 27:1 29:1 30:1 31:1 32:1 34:1 => 1
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=1 all_nonzero_outside_geometric_cusps=True
+RUN 56 survey N=399 H=4 classes=[[0, 266, 0], [0, 133, 0]]
+N=399 H=4 cosets=7680 cusps=96 elliptic=0,0 cycles=1281 products=142 rank=95
+  record=(0, 266, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 97)]
+    separator mod 3: 4:2 5:2 6:2 7:2 8:2 9:2 10:2 13:2 15:1 16:1 17:1 20:2 22:1 23:2 24:2 25:1 28:2 29:2 31:2 32:1 33:1 35:1 39:2 42:1 44:2 54:1 55:1 57:1 58:2 59:2 61:2 62:2 64:1 65:2 67:2 68:2 69:1 70:2 71:2 73:1 74:1 76:2 77:1 78:1 80:1 81:1 82:2 83:1 84:2 85:2 86:1 87:2 88:1 89:2 91:1 92:1 93:2 94:2 97:1 => 2
+  record=(0, 133, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 97)]
+    separator mod 3: 4:2 5:2 6:2 7:2 8:2 9:2 10:2 13:2 15:1 16:1 17:1 20:2 22:1 23:2 24:2 25:1 28:2 29:2 31:2 32:1 33:1 35:1 39:2 42:1 44:2 54:1 55:1 57:1 58:2 59:2 61:2 62:2 64:1 65:2 67:2 68:2 69:1 70:2 71:2 73:1 74:1 76:2 77:1 78:1 80:1 81:1 82:2 83:1 84:2 85:2 86:1 87:2 88:1 89:2 91:1 92:1 93:2 94:2 97:1 => 1
+  positive control: invariant orbit of 1, character_order=4, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 57 survey N=399 H=59 classes=[[0, 266, 0], [0, 133, 0]]
+N=399 H=59 cosets=7680 cusps=96 elliptic=0,0 cycles=1281 products=142 rank=95
+  record=(0, 266, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 98)]
+    separator mod 3: 0:1 1:1 5:1 7:2 8:2 9:2 10:1 11:1 12:2 13:2 15:1 16:1 18:1 19:2 20:1 21:2 25:2 26:1 27:2 28:1 29:2 31:1 32:1 33:2 34:1 35:2 36:2 37:2 38:2 41:2 43:1 44:2 45:2 46:2 47:2 48:2 49:1 52:1 54:2 55:1 56:1 57:2 58:1 60:1 62:2 63:1 65:2 66:1 67:2 69:2 70:1 72:1 73:2 75:2 76:1 77:2 78:1 80:2 83:2 84:2 86:1 88:2 89:1 91:2 92:1 98:1 => 1
+  record=(0, 133, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 98)]
+    separator mod 3: 0:1 1:1 5:1 7:2 8:2 9:2 10:1 11:1 12:2 13:2 15:1 16:1 18:1 19:2 20:1 21:2 25:2 26:1 27:2 28:1 29:2 31:1 32:1 33:2 34:1 35:2 36:2 37:2 38:2 41:2 43:1 44:2 45:2 46:2 47:2 48:2 49:1 52:1 54:2 55:1 56:1 57:2 58:1 60:1 62:2 63:1 65:2 66:1 67:2 69:2 70:1 72:1 73:2 75:2 76:1 77:2 78:1 80:2 83:2 84:2 86:1 88:2 89:1 91:2 92:1 98:1 => 2
+  positive control: invariant orbit of 1, character_order=4, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 58 survey N=399 H=2 classes=[[0, 266, 0], [0, 133, 0]]
+N=399 H=2 cosets=3840 cusps=48 elliptic=0,0 cycles=641 products=78 rank=47
+  record=(0, 266, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 47)]
+    separator mod 3: 1:2 2:1 3:1 4:2 5:1 8:1 9:2 11:1 12:2 13:2 14:1 15:1 16:2 18:1 19:1 20:1 22:1 25:1 30:2 31:1 34:1 35:2 37:2 38:1 41:1 43:2 44:1 45:2 47:1 => 1
+  record=(0, 133, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 47)]
+    separator mod 3: 1:2 2:1 3:1 4:2 5:1 8:1 9:2 11:1 12:2 13:2 14:1 15:1 16:2 18:1 19:1 20:1 22:1 25:1 30:2 31:1 34:1 35:2 37:2 38:1 41:1 43:2 44:1 45:2 47:1 => 2
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 59 survey N=399 H=5 classes=[[0, 266, 0], [0, 133, 0]]
+N=399 H=5 cosets=3840 cusps=48 elliptic=0,0 cycles=641 products=78 rank=47
+  record=(0, 266, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 3:1 6:2 7:2 9:2 11:2 12:1 13:2 14:1 17:1 18:2 19:1 22:1 23:2 24:2 27:1 28:1 30:2 31:2 32:1 36:2 38:1 39:1 40:1 41:2 42:2 43:2 44:1 45:1 46:1 48:1 => 1
+  record=(0, 133, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 3:1 6:2 7:2 9:2 11:2 12:1 13:2 14:1 17:1 18:2 19:1 22:1 23:2 24:2 27:1 28:1 30:2 31:2 32:1 36:2 38:1 39:1 40:1 41:2 42:2 43:2 44:1 45:1 46:1 48:1 => 2
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 60 survey N=399 H=10 classes=[[0, 266, 0], [0, 133, 0]]
+N=399 H=10 cosets=3840 cusps=48 elliptic=0,0 cycles=641 products=86 rank=47
+  record=(0, 266, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 5:1 7:1 9:1 11:1 12:2 14:1 15:2 21:2 22:2 23:1 31:2 32:2 34:2 35:2 37:1 38:2 39:2 41:1 45:1 48:1 => 1
+  record=(0, 133, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 5:1 7:1 9:1 11:1 12:2 14:1 15:2 21:2 22:2 23:1 31:2 32:2 34:2 35:2 37:1 38:2 39:2 41:1 45:1 48:1 => 2
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 61 survey N=399 H=61 classes=[[0, 266, 0], [0, 133, 0]]
+N=399 H=61 cosets=3840 cusps=48 elliptic=0,0 cycles=641 products=78 rank=47
+  record=(0, 266, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 0:2 1:1 3:2 4:2 5:2 7:2 8:2 10:2 11:1 12:1 13:1 14:2 16:2 17:1 18:1 19:1 21:2 23:2 24:2 25:1 26:2 27:1 29:2 30:1 31:2 32:1 33:2 35:2 36:2 37:2 39:2 40:2 41:2 43:2 45:1 48:1 => 1
+  record=(0, 133, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 0:2 1:1 3:2 4:2 5:2 7:2 8:2 10:2 11:1 12:1 13:1 14:2 16:2 17:1 18:1 19:1 21:2 23:2 24:2 25:1 26:2 27:1 29:2 30:1 31:2 32:1 33:2 35:2 36:2 37:2 39:2 40:2 41:2 43:2 45:1 48:1 => 2
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 62 survey N=399 H=17 classes=[[0, 266, 0], [0, 133, 0]]
+N=399 H=17 cosets=3840 cusps=48 elliptic=0,0 cycles=641 products=78 rank=47
+  record=(0, 266, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 0:2 5:2 6:2 7:1 8:2 9:2 11:2 14:2 15:2 16:2 17:1 18:2 19:1 20:2 21:2 22:1 23:1 25:1 29:1 33:2 34:1 36:2 37:1 40:1 42:1 43:2 47:2 48:1 => 1
+  record=(0, 133, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 0:2 5:2 6:2 7:1 8:2 9:2 11:2 14:2 15:2 16:2 17:1 18:2 19:1 20:2 21:2 22:1 23:1 25:1 29:1 33:2 34:1 36:2 37:1 40:1 42:1 43:2 47:2 48:1 => 2
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 63 survey N=399 H=23 classes=[[0, 266, 0], [0, 133, 0]]
+N=399 H=23 cosets=3840 cusps=48 elliptic=0,0 cycles=641 products=86 rank=47
+  record=(0, 266, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 1:2 2:1 4:2 7:1 9:1 11:1 12:1 14:1 17:1 19:1 21:1 22:2 23:1 24:2 26:2 27:2 29:1 30:1 31:2 34:2 35:1 36:2 37:2 38:1 39:2 40:1 41:2 42:2 43:2 44:1 46:2 48:1 => 1
+  record=(0, 133, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 48)]
+    separator mod 3: 1:2 2:1 4:2 7:1 9:1 11:1 12:1 14:1 17:1 19:1 21:1 22:2 23:1 24:2 26:2 27:2 29:1 30:1 31:2 34:2 35:1 36:2 37:2 38:1 39:2 40:1 41:2 42:2 43:2 44:1 46:2 48:1 => 2
+  positive control: invariant orbit of 1, character_order=2, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 64 survey N=399 H=2,5 classes=[[0, 266, 0], [0, 133, 0]]
+N=399 H=2,5 cosets=1920 cusps=24 elliptic=0,0 cycles=321 products=50 rank=23
+  record=(0, 266, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 26)]
+    separator mod 3: 1:2 2:2 3:1 5:1 7:1 8:2 9:1 11:1 12:2 13:1 15:1 16:2 17:2 18:2 20:1 21:1 24:1 25:2 26:1 => 2
+  record=(0, 133, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 26)]
+    separator mod 3: 1:2 2:2 3:1 5:1 7:1 8:2 9:1 11:1 12:2 13:1 15:1 16:2 17:2 18:2 20:1 21:1 24:1 25:2 26:1 => 1
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 65 survey N=399 H=17,23 classes=[[0, 266, 0], [0, 133, 0]]
+N=399 H=17,23 cosets=1920 cusps=24 elliptic=0,0 cycles=321 products=50 rank=23
+  record=(0, 266, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 22)]
+    separator mod 3: 0:1 2:2 4:2 5:1 6:2 7:1 8:2 9:2 11:2 13:2 16:1 18:2 19:2 20:1 22:1 => 1
+  record=(0, 133, 0) character_order=3 all_cusps=False failed_prime_digit_cycle=[(3, 1, 22)]
+    separator mod 3: 0:1 2:2 4:2 5:1 6:2 7:1 8:2 9:2 11:2 13:2 16:1 18:2 19:2 20:1 22:1 => 2
+  positive control: invariant orbit of 1, character_order=1, all_cusps=True
+  survey_proper_flags=00 all_nonzero_outside_geometric_cusps=True
+RUN 66 survey N=400 H=43,107 classes=[[0, 0, 1]]
+N=400 H=43,107 cosets=7200 cusps=140 elliptic=0,0 cycles=1201 products=367 rank=139
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 134)]
+    separator mod 2: 1:1 2:1 5:1 9:1 10:1 12:1 13:1 15:1 17:1 19:1 20:1 24:1 25:1 28:1 32:1 33:1 36:1 38:1 41:1 42:1 43:1 49:1 50:1 52:1 53:1 54:1 55:1 56:1 57:1 59:1 60:1 61:1 65:1 67:1 68:1 69:1 70:1 76:1 77:1 79:1 85:1 87:1 93:1 95:1 96:1 98:1 102:1 105:1 106:1 107:1 108:1 111:1 112:1 113:1 116:1 117:1 121:1 122:1 123:1 124:1 127:1 128:1 134:1 => 1
+  positive control: invariant orbit of 1, character_order=12, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+RUN 67 survey N=400 H=3,13 classes=[[0, 0, 1]]
+N=400 H=3,13 cosets=1440 cusps=60 elliptic=0,0 cycles=241 products=191 rank=59
+  record=(0, 0, 1) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 59)]
+    separator mod 2: 1:1 3:1 4:1 5:1 6:1 9:1 11:1 12:1 14:1 17:1 18:1 19:1 20:1 21:1 23:1 24:1 27:1 30:1 32:1 33:1 35:1 39:1 42:1 44:1 45:1 50:1 51:1 52:1 53:1 54:1 56:1 58:1 59:1 => 1
+  positive control: invariant orbit of 1, character_order=12, all_cusps=True
+  survey_proper_flags=0 all_nonzero_outside_geometric_cusps=True
+PASS nonzero_survey_rows=67 calibration=False

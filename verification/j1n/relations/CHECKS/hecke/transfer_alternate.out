@@ -1,0 +1,10 @@
+N=85 H=(2, 9) genus=13 cusps=8 C=[2, 2, 4, 32] log2(C,G,Gfixed,GcapU)=(9,12,9,11)
+  bare=[2, 2, 8, 8, 32, 32] order=262144; real=[2, 2, 2, 2, 8, 32] order=4096; U/C=[2, 2, 2]; nonreal_cosets_mod_C=504
+  F3_order=1697280 compact_abs_det=2880759398400 rational_cosets_mod_C=1 real_cosets_excluded=7 J(Q)[2^inf]=[2, 2, 4, 32] order=512
+  period prime=19
+N=160 H=(7, 31) genus=73 cusps=48 C=[2, 2, 2, 4, 4, 16, 16, 32, 32] log2(C,G,Gfixed,GcapU)=(25,54,25,32)
+  bare=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 8, 8, 16, 16, 16, 16, 32, 32, 32, 32] order=18446744073709551616; real=[2, 2, 2, 2, 2, 2, 2, 4, 4, 4, 8, 8, 32, 32, 32, 32] order=549755813888; U/C=[8, 8, 4, 2, 2, 2, 2, 2, 2]; nonreal_cosets_mod_C=549755797504
+  double cover H=(-1,49,31) genus=145 cusps=96 log2(G,G_fixed)=(131,48) images_of_U_mod_(G,G_fixed)=[32, 8192] binary_rank=8
+  weight=0 sign_bits=(0, 0, 1) witness_order=8 U/K=[8, 8, 4, 2, 2, 2, 2, 2] nonzero_order_two_classes_excluded=255
+  rational_cosets_mod_C=2 rejected_real_cosets_by_multiple=[(1, 510), (2, 3584), (4, 12288)] J(Q)[2^inf]=[2, 2, 4, 4, 4, 16, 16, 32, 32] order=67108864
+  period primes base=401 cover=401

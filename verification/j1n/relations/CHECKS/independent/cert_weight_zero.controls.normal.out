@@ -1,0 +1,5 @@
+REJECT matrix entry: cuspidal Smith factors
+REJECT branch divisor: extension Smith factors
+REJECT nonsplit functional: functional does not kill all units
+REJECT missing second moment: full rational-unit lattice
+PASS full lattice, five branch rows, two certificates and controls

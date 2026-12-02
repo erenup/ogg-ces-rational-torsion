@@ -1,0 +1,7 @@
+control level with a prime that is not 1 mod 3 (1727 = 11 * 157) REFUSED as it must: a prime of the level is not 1 mod 3
+control level that is not squarefree (637 = 7 * 7 * 13) REFUSED as it must: level is not squarefree
+control level that is a prime (19) REFUSED as it must: fewer than two primes
+control group with an element of exact order 3 at every prime, given to the row builder REFUSED as it must: the group contains a root of u^2+u+1
+control group with a zero projection: not eligible, as it must
+control level 1729: 50 subgroups of the 3-Sylow subgroup, 8 eligible
+STATUS=PASS

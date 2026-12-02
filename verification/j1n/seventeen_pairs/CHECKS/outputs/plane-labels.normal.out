@@ -1,0 +1,7 @@
+(3,18) g=10 C=[3, 3, 3, 3, 63, 63, 63] |C|=|A^GK|=20253807 |A3|=4782969 |C3|=59049 |CQ3|=729
+  split: 7 13 19 31 37 43 ; inert: 5 11 17 23 29 41
+|C3|, |U|, |delta(C3)|, |delta(U)|: 59049 531441 81 729
+delta(U) lies in C3; delta(C3) + <[D1],[D2]> = delta(U).
+domain index, image index, kernel order: 9 9 1
+coefficient pairs with a[D1]+b[D2] in delta(C3): [(0, 0)] ; distinct images killed by 3: 9
+Full periods and printed divisors: delta(V1)=[D1], delta(V2)=[D2]; each label selects one coset modulo C3.

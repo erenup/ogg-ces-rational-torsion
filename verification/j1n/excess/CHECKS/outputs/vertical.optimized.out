@@ -1,0 +1,20 @@
+KEY 260 adjoin -1 to [7, 9] |H| 48 genus 73 cusps 24 binary rows (conductor,folded,bits) [(2, 1, 3), (5, 2, 2), (13, 6, 2)] |E2|,|2E2| 2 1
+vertical chart divisors through 65 basis width 23
+260 reference section: full-characteristic and vertical algorithms agree on every integral numerator
+PERIOD 260 K=Q Galois orbits 15 Hecke 7 den 2016 log2 geom,delta,fixed,stable (59, 36, 23, 23) fixed/stable 1
+SOCLE 260 modulus 32 log2(C),log2(W),|F[2]| 23 23 1
+KEY 520 adjoin -1 to [9, 37] |H| 48 genus 313 cusps 48 binary rows (conductor,folded,bits) [(2, 1, 1), (4, 1, 5), (5, 2, 4), (13, 6, 4)] |E2|,|2E2| 2 1
+vertical chart divisors through 104 basis width 47
+PERIOD 520 K=Q Galois orbits 24 Hecke 7 den 2822400 log2 geom,delta,fixed,stable (138, 82, 56, 56) fixed/stable 1
+SOCLE 520 modulus 256 log2(C),log2(W),|F[2]| 56 56 1
+KEY 1105 adjoin -1 to [4, 7, 9] |H| 192 genus 489 cusps 32 binary rows (conductor,folded,bits) [(5, 2, 4), (13, 6, 4), (17, 8, 4)] |E2|,|2E2| 4 1
+pairwise common quotients, unsigned then folded: [[2, 2, 2], [2, 2, 2]]
+vertical chart divisors through 221 basis width 31
+PERIOD 1105 K=Q Galois orbits 14 Hecke 7 den 477066240 log2 geom,delta,fixed,stable (126, 79, 47, 47) fixed/stable 1
+SOCLE 1105 modulus 1024 log2(C),log2(W),|F[2]| 47 47 1
+KEY 3485 adjoin -1 to [2, 3] |H| 640 genus 1497 cusps 32 binary rows (conductor,folded,bits) [(5, 2, 6), (17, 8, 4), (41, 20, 4)] |E2|,|2E2| 4 2
+pairwise common quotients, unsigned then folded: [[1, 1, 4], [1, 1, 4]]
+QUARTIC lower 697 H order 160 adjoin -1 to [2, 3] rows [(17, 8, 4), (41, 20, 4)] primitive (weight,mask) (1, 1) pullback (1, 1) upstairs rows [(5, 2, 6), (17, 8, 4), (41, 20, 4)] degree 6 norm of lift & double mod 4 2 0
+vertical chart divisors through 697 basis width 31
+PERIOD 3485 K=Q Galois orbits 14 Hecke 7 den 59435277693237089280 log2 geom,delta,fixed,stable (68, 32, 36, 36) fixed/stable 1
+SOCLE 3485 modulus 1024 log2(C),log2(W),|F[2]| 36 36 1

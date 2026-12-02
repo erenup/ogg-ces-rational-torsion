@@ -1,0 +1,5 @@
+A: oriented strata not separated / total, in increasing support size: [6, 4, 0] / [6, 12, 8].
+B: oriented strata not separated / total, in increasing support size: [8, 20, 0, 0] / [8, 24, 32, 16].
+C: oriented strata not separated / total, in increasing support size: [6, 2, 0] / [6, 12, 8].
+D: n=25988112640387, primes=(73, 1801, 11251, 17569), plane=(x,y,x+y,x-y) mod 9, |S|=81, exp=9. All 12 directed orders have 3-part exactly 3. No elliptic root; every deletion admits one.
+D: [0, 0, 0, 0] / [8, 24, 32, 16]; all 80 oriented strata have zero invariant weight. I3=0 by the character test, not by computing L-invariants.

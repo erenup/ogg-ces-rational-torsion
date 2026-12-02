@@ -1,0 +1,364 @@
+\providecommand{\awpar}[1]{\refstepcounter{equation}\label{#1}(\theequation)}
+
+\section{Cyclotomic fields: where the conclusion persists}\label{aw:sec:away}
+
+\begin{theorem}[away from $M\cdot\varphi(M)$]\label{aw:thm:away}
+Let $d\mid M\mid N$ and $K=\Q(\zeta_M)$. For every prime $\ell\nmid M\cdot\varphi(M)$,
+\[ J_1(d,N)(K)[\ell^\infty]=C_K(d,N)[\ell^\infty]. \]
+\end{theorem}
+
+\begin{lemma}[affine group]\label{aw:lem:affine}
+Let $p$ and $\ell$ be distinct primes. Let $V$ be a discrete $\ell$-primary torsion abelian group with smooth
+actions of the additive group $\Q_p$ and of $D=\Z_p^\times$ by automorphisms of $V$. Write $U(x)$ for the
+automorphism induced by $x\in\Q_p$, and assume $aU(x)a^{-1}=U(ax)$ for $a\in D$. If $V^D=0$, then $\Q_p$ acts
+trivially.
+\end{lemma}
+
+\begin{proof}
+Suppose $U(x)v\ne v$, with $\ell^kv=0$, $x\ne0$. Choose $h\ge1$ such that $p^h\Z_p$ and
+$D(h)=\{a\equiv1\bmod p^h\}$ fix \emph{this vector}. Choose $t\ge0$ so large that $t+v_p(x)\ge h$. On the span of the
+$p^{-t}\Z_p$- and $D$-translates of $v$, translations by the bounded subgroup factor through
+$W=p^{-t}\Z_p/p^h\Z_p$, since both lattices are $D$-stable. Extend $\Z/\ell^k$ to the integers of a finite unramified
+$\ell$-adic extension modulo $\ell^k$ containing the $|W|$-th roots of unity (they lift from a finite residue extension
+since $\ell\ne p$). The extension is finite free, with $D$ acting trivially on the scalars: a basis makes this a direct
+sum of copies, so there are still no $D$-fixed vectors.
+
+The character projectors $e_\lambda=|W|^{-1}\sum_w\lambda(w)^{-1}U(w)$ are orthogonal and sum to $1$; only a power of
+$p$ is inverted. Some $v_\lambda=e_\lambda v\ne0$ has $\lambda(x)\ne1$. If $\lambda(p^{-t})$ has order $p^j$, then
+$j>t+v_p(x)$, by writing $x$ in units of the generator. The stabilizer of $\lambda$ in $D$ is $D(j)\subset D(h)$: it
+fixes \emph{both} $v$ and the projector, hence $v_\lambda$. The sum of $a\,v_\lambda$ over $D/D(j)$ is invariant, but
+projecting it back by $e_\lambda$ gives $v_\lambda$ since the characters in the sum are distinct. Contradiction. No
+division by the number of translates is used.
+\end{proof}
+
+\begin{remark}
+The choice of the depth in this proof cannot be replaced by an argument in a single finite affine group. On $\F_7^2$,
+let a generator of $\Z/9$ act by $\mathfrak t=\mathrm{diag}(2,4)$ and the unit $2\bmod9$ by $\mathfrak s=\mat0210$. Then
+$\mathfrak s\mathfrak t\mathfrak s^{-1}=\mathfrak t^2$, $\mathfrak s^2=2$ and $\mathfrak s^6=1$; no vector other than $0$
+is fixed by the units, yet $\mathfrak t\ne1$.
+\end{remark}
+
+\begin{proof}[Proof of Theorem~\ref{aw:thm:away}]
+\emph{\awpar{aw:N:1} Transfer on representatives.} Write $C(X,L)$ for the classes of $L$-stable degree-zero cusp
+divisors and put
+\[
+A(X,L)=\mathrm{Jac}(X)(L)[\ell^\infty]/C(X,L)[\ell^\infty].
+\]
+Geometric cuspidal differences are torsion (Manin--Drinfeld \cite{Man,Dri}). All groups here are groups of points,
+not quotients of abelian varieties. Taking the primary component of a torsion cusp class preserves representability:
+on its finite cyclic group the primary projection is an integer multiple.
+
+Use a finite map $f\colon Y\to X$ with $f^{-1}(\text{cusps of }X)=\text{cusps of }Y$ set-theoretically. This holds for
+every map below: the rational linear fractional changes preserve both the upper half-plane and its rational boundary
+in both directions; forgetting markings and taking isogenies preserve the smooth and the degenerating loci. Pull and
+push carry stable degree-zero cusp divisors to such divisors. At a closed point $y\mid x$, push has coefficient
+$[\kappa(y):\kappa(x)]$, and the coefficient of $y$ in the pull of $x$ is its ramification index. Thus
+$f_*f^*=[\deg f]$. For a geometric Galois cover with effective group $H$ acting over $L$, $f^*f_*=\sum_{h\in H}h^*$:
+on geometric points the stabilizer gives exactly the ramification multiplicity, and grouping conjugates gives the
+closed-point identity. The formulas descend to $A$.
+
+For a Galois extension $L'/L$, trace on points sums the conjugates, and on cuspidal representatives it sums actual
+divisors. It descends to $A$; trace after extension multiplies by $[L':L]$, and extension after trace is the Galois
+sum. In particular pullback or field extension of degree prime to $\ell$ is injective on $A$. For a \emph{fixed
+coset} upstairs, trace a point representing it, then extend: the resulting coset is $[L':L]$ times the original one.
+This does not descend its chosen representative.
+
+\emph{\awpar{aw:N:2} A tower at one field prime.} First take $d=1$. Fix $\ell$ and induct on the number of primes
+dividing $M$, simultaneously for \emph{every} level divisible by $M$. At $M=1$ the assertion is the stable-divisor
+conclusion of Theorem~B, including $\ell$ dividing the level. Use the multiplicatively marked model of $X_1$ in this
+induction; cyclic duality identifies it with the point-marked model over $\Q$, preserving the cusps
+(Section~\ref{ss:curves}).
+
+Write $M=M_0p^m$, $N=np^e$, where $m=v_p(M)$, $e=v_p(N)$, $p\nmid n$, $M_0\mid n$ and $1\le m\le e$. Put
+$F=\Q(\zeta_{M_0})$, $F_s=F(\zeta_{p^s})$ for $s\ge1$, with compatible roots, so $K=F_m$. The Chinese remainder
+isomorphism gives $\Gal(F_s/F)=(\Z/p^s)^\times$. Since $\ell\nmid M\varphi(M)$, both $p$ and $p-1$ are units at
+$\ell$; also $\ell\nmid M_0\varphi(M_0)$. The induction hypothesis over $F$ applies at $np$ and every $np^{2s}$,
+whether or not these levels divide $N$.
+
+Let $\G_s=\G_1(n)\cap\G(p^s)$ and $t_s=\exp(2\pi iz/p^s)$. For the rational form $Y_s$ use the variable $w=z/p^s$.
+Conjugation takes $\gamma=(\gamma_{ij})$ to $\mat{\gamma_{11}}{\gamma_{12}/p^s}{p^s\gamma_{21}}{\gamma_{22}}$ and takes $\G_s$ \emph{onto}
+$\G_1(np^s)\cap\G_0(np^{2s})$: the diagonal congruences and the lower-left divisibility give the reverse inclusion.
+Proposition~\ref{mx:prop:model} identifies the rational function field by rational expansions in $t_s$, its parameter
+at infinity. Over a number field $L$ the coefficient-fixed subfield in the geometric function field is $L(Y_s)$:
+extend constants then take $G_L$ using injectivity of expansion. This is a coefficient descent to $\Q$, not a rational
+full symplectic basis over $\Q$.
+
+The rational cover $X_1(np^{2s})\to Y_s$ in variable $w$ requires in addition that the top-left entry be $1\bmod p^{2s}$. That
+entry is multiplicative modulo $p^{2s}$ because the lower-left entry is $0$ there, and its possible residues $1\bmod p^s$ form
+a group of order $p^s$. The effective degree divides $p^s$; use $\ell\ne p$ for \eqref{aw:N:1}. Induction gives
+$A(Y_s,F)=0$. Set $V_s=A(Y_s,F_s)$ and $D=\Z_p^\times$ acting through coefficient Galois. Extension after trace on
+$V_s^D$ is both zero and multiplication by $\varphi(p^s)$. Here $\ell\nmid p(p-1)$, so $V_s^D=0$.
+
+Identity in $z$ gives rational maps $Y_{s+1}\to Y_s$, because $t_s=t_{s+1}^p$. Starting at \emph{positive} depth,
+their geometric degrees divide $p^3$ (last principal layer embeds in trace-zero matrices modulo $p$), and the
+constants extensions have degree $p$. Pullback and extension therefore embed $V_s$ in $V_{s+1}$ since $\ell\ne p$.
+These maps respect $D$. In the union $V$, a $D$-fixed vector is already fixed at its own level by injectivity. Hence
+$V^D=0$.
+
+\emph{\awpar{aw:N:3} Translations and the affine-group lemma.} For $b=j/p^r\in\Z[1/p]$, $r\ge0$, translation
+$\tau_b\colon z\mapsto z+b$ maps $Y_h$ to $Y_s$ for $h\ge s+2r$. For $\tau_b\gamma\tau_b^{-1}$, conjugation changes the
+upper right entry of $\gamma=(\gamma_{ij})$ to $\gamma_{12}+b(\gamma_{22}-\gamma_{11})-b^2\gamma_{21}$, and the diagonal entries by
+$\pm b\gamma_{21}$. Thus a matrix of depth $h$ lands
+at depth $s$; at primes of $n$ the translation is integral and normalizes the prescribed upper unipotents. In $t_s$
+its pullback substitutes $\zeta_{p^{s+r}}^j\,t_h^{p^{h-s}}$, so the map is over $F_h$, by the coefficient field
+criterion. At a common deeper level the choices coincide, products add and $\tau_{-b}$ induces the inverse. Pullback
+defines $U(b)$ on the \emph{union}, not an automorphism of each individual curve.
+
+For $v\in V_s$, the integer translations in $p^s\Z$ fix $v$. This is $p^s\Z_p\cap\Z[1/p]$. Approximate any
+$x\in\Q_p$ modulo $p^s\Z_p$ by an element of $\Z[1/p]$ to define $U(x)v$. Commutativity preserves this stabilizer on
+translates, and comparison at a common depth gives the group law and compatibility for sums of vectors. The resulting
+action is smooth (each vector has open stabilizer), as is that of $D$. Coefficient Galois acts on the displayed phase
+by raising it to the unit power, and on the original coefficients in the usual way. Thus $aU(x)a^{-1}=U(ax)$, first
+by the substitution at finite precision and then by approximation.
+
+Apply Lemma~\ref{aw:lem:affine} to $V$. The upper integral unipotent acts trivially on $V_s$, since integer translations give all
+residues modulo $p^s$ and $V_s$ embeds in $V$. Every element of $\SL_2(\Z/p^s)$ lifts to an integral determinant-one
+matrix identical to $I\bmod n$ (the Chinese remainder theorem and surjectivity of reduction, or elementary generators). The lift normalizes
+$\G_s$; different such lifts give the same action. In the notation of Section~\ref{ss:fields}, the subgroup fixing
+$\Q(\zeta_{np^s})(Y_s)$ is the image of
+$G_s=\{\gamma\in\SL_2(\Z/(np^s)):\gamma\equiv I\pmod{p^s},\ \gamma\equiv\mat1*01\pmod n\}$, which the lifts
+congruent to $I\bmod n$ normalize. By \eqref{eq:recip} the coefficient diagonal conjugates the tame identity of a lift
+to itself and does not change its $p$-matrix when $\zeta_{p^s}$ is fixed; hence the action is over $F_s$. For an upper
+translation a lift and the integral translation differ by $\G_s$ because the tame translation is permitted.
+Conjugating the upper subgroup by a Weyl lift gives the lower one. Over $\Z/p^s$ a primitive column has a unit entry:
+interchange entries if necessary and clear the other. Both the interchange and each $\mathrm{diag}(u,u^{-1})$ are
+products of upper and lower elementary matrices (use $w(u)=E_{12}(u)E_{21}(-u^{-1})E_{12}(u)$, and $w(u)w(-1)$). Thus
+the entire geometric group acts trivially on $V_s$; this is a statement on the quotient $A(Y_s,F_s)$, not on the
+points that represent its elements.
+
+\emph{\awpar{aw:N:4} The once-cyclically marked quotient and inertia.} Let $Z$ be the curve over $\Q$ of
+Section~\ref{mx:sec:mixed} for $\G_1(n)\cap\G_0(p)=\G_1(n)\cap\G_0(np)$. The map $Y_s\to Z$ is identity in $z$; on
+expansions $q=t_s^{p^s}$. Over $F_s$ this is the quotient by the effective image $H$ of the inverse image of the upper
+triangular group modulo $p$ in $\SL_2(\Z/p^s)$, by reduction at $p$ keeping the tame marking fixed. All deck maps are
+defined over $F_s$ by \eqref{aw:N:3}. The determinant diagonal preserves the cyclic line; the coefficient action
+downstairs is \emph{ordinary Galois on this rational model}, not Galois followed by a diamond. The order before
+passing to the effective image is
+\[
+p^{3(s-1)}\,p(p-1).
+\]
+
+Indeed the Borel has $p$ upper entries and $p-1$ diagonals; reduction kernels of successive positive depths are the
+trace-zero matrices of order $p^3$. One quotients only by a \emph{common} ineffective sign. Also $X_1(np)\to Z$ over
+$\Q$ forgets the generator of the cyclic subgroup at $p$, of effective degree dividing $p-1$. For example at $p=7$,
+$s=1$, the two effective degrees are $21,3$ for $n=2$, but $42,6$ for $n=4$: changing sign is allowed by the tame
+marking exactly when $-1\equiv1\bmod n$. The Borel index $p+1$ is not the degree to be inverted.
+
+Since $\ell\nmid p-1$, \eqref{aw:N:1} and induction at $np$ give $A(Z,F)=0$. We claim that
+$\mathrm{Jac}(Z)(F_s)[\ell^\infty]=\mathrm{Jac}(Z)(F)[\ell^\infty]$. Fix a place at $p$. Add a full tame marking of
+level $u\ge3$, divisible by $n$ and prime to $p$, and fix its determinant by adjoining $\zeta_u$. The resulting fine
+compact curve has this full tame basis and a cyclic line of order $p$. By Deligne--Rapoport \cite[V.1.16--1.17]{DR}
+its two characteristic-$p$ branches meet at supersingular points; \cite[V.2.19, V.3.1 and V.3.3]{DR}, applied to the group
+$(\Z/p)^\times$ there, give semistable reduction of its Jacobian over the pairing base, without adjoining
+$\zeta_p$. Full tame marking removes generic and special automorphisms, including at $p=2,3$. The forgetful morphism
+$\pi_u\colon X(\G(u)\cap\G_0(p))_{\Q(\zeta_u)}\to Z_{\Q(\zeta_u)}$ from the full tame datum $(E,\alpha_u,C_p)$ to the
+prescribed tame marking is finite and nonconstant. Since $F\subset\Q(\zeta_u)$ (because $M_0\mid n\mid u$) and
+$p\nmid u$, this auxiliary base is unramified over $F$ at the places above $p$, so its inertia group there is that of
+$F$.
+
+For a semistable abelian variety in residue characteristic $p$, $\ell\ne p$ gives $(\sigma-1)^2=0$ on $T_\ell$ for
+every inertia element $\sigma$ (Silverberg--Zarhin \cite[4.1(i),(iii)]{SilZar}). Pullback by the
+auxiliary map is injective on \emph{rational} Tate modules: push after pull is its nonzero degree. Thus the polynomial
+holds on $V_\ell\,\mathrm{Jac}(Z)$, on its integral lattice and on its quotients $T_\ell/\ell^k$. Passing to an
+unramified base did not shrink inertia.
+
+For each place $\mathfrak p$ of $F$ above $p$, $F_{\mathfrak p}/\Q_p$ is unramified; $\Phi_{p^s}(1+X)$ is Eisenstein
+there (modulo $p$ it is the pure power, and its constant is $p$). The local extension therefore has the full global
+degree $\nu=\varphi(p^s)$ and is totally ramified, so inertia surjects onto $\Gal(F_s/F)$. For an \emph{actual point}
+$\xi\in\mathrm{Jac}(Z)(F_s)[\ell^k]$ each inertia element satisfies $\sigma^\nu\xi=\xi$. Writing $\theta=\sigma-1$, the
+square-zero identity gives $0=((1+\theta)^\nu-1)\xi=\nu\theta\xi$. Now $\ell\nmid p(p-1)$ makes $\nu$ invertible, hence
+$\theta\xi=0$. Full inertia image shows $\xi\in\mathrm{Jac}(Z)(F)$. Its $F$-stable cusp representative remains $F_s$-stable, proving
+$A(Z,F_s)=0$. Semistability alone would not imply that all primary torsion was unramified.
+
+For $v\in V_s$, pull after push along $Y_s\to Z$ now gives both zero and $|H|v$ by \eqref{aw:N:1} and
+\eqref{aw:N:3}. Since $\ell\nmid p(p-1)$, $|H|$ is a unit, hence $V_s=0$. Finally at $s=e$, $Y_e\to X_1(np^e)$ forgets
+all but the one wild marking. Its geometric degree divides $p^e$ (the upper unipotent at $p^e$), and the rational
+model of the target is the one with rational $q$-expansions. Extend $K=F_m$ to $F_e$ (degree $p^{e-m}$), then pull
+back. Both steps inject on $A$ since $\ell\ne p$. Thus $A(X_1(N),K)=0$, completing the induction at all levels.
+Nothing in this induction requires $\ell$ to be prime to $n$, or a degree involving $\varphi(n)$ to be a unit.
+
+\emph{\awpar{aw:N:5} The prescribed pairing over the original field.} Return to point markings by cyclic duality.
+Over \emph{$K=\Q(\zeta_M)$} construct $X_1(dN)\to X_1(d,N)$ as follows. Given $R\in E'$ of order $dN$, quotient by
+$\langle NR\rangle$ to get $\psi\colon E'\to E$, and let $\pi\colon E\to E'$ be the dual. Put $Q=\psi R$. It has order
+$N$, and $\pi(kQ)=dkR$ vanishes exactly when $N\mid k$, so $\ker\pi$ meets $\langle Q\rangle$ trivially. In $E[d]$,
+the cyclic group $\ker\pi$ and $\langle(N/d)Q\rangle$ both have order $d$ and are complementary. The perfect
+alternating Weil pairing therefore identifies $\ker\pi$ with $\mu_d$ by pairing against $(N/d)Q$. Take the
+\emph{unique} $P$ paired to $\zeta_M^{M/d}$; it generates the kernel. This selection commutes with base change over
+$K$.
+
+Conversely, from any triple of $X_1(d,N)$ quotient $E$ by $\langle P\rangle$ to form $\pi$, and take a lift $R$
+of $Q$ by its dual $\psi$. There are $d$ lifts geometrically. Each satisfies $dR=\pi Q$ and $NR=\pi((N/d)Q)$ of order
+$d$, by transversality in the triple. Since its image $Q$ has order $N$, $R$ has order exactly $dN$; $NR$ generates
+$\ker\psi$. This recovers the triple and all its preimages, proving that the map is dominant onto $X_1(d,N)$, not onto the
+union over all values of the pairing. The constructions extend to the compactifications; equivalently the rational isogeny
+correspondence preserves cusp and interior loci in both directions. For $N>2$ the generic marked target has no
+automorphism ($-1$ changes $Q$), so the coarse degree is $d$. At $N\le2$ the one-point curves are rational and $X(2)$
+is the lambda line; their Jacobians vanish (also the projective index and cusp formula). For $d=1$ this map is the
+identity.
+
+Apply the one-point result at \emph{level $dN$ over $K$}, then \eqref{aw:N:1} to this degree-$d$ cover;
+$\ell\nmid d$ since $d\mid M$. This gives
+precisely the equality of Theorem~\ref{aw:thm:away}.
+\end{proof}
+
+\begin{proposition}[seventeen pairs]\label{aw:prop:seventeen}
+$J_1(M,N)(\Q(\zeta_M))_{\tors}=C_K(M,N)$ at the seventeen pairs $(M,N)=(3,3)$, $(3,6)$, $(3,9)$, $(3,12)$, $(3,15)$,
+$(3,18)$, $(3,21)$, $(4,4)$, $(4,8)$, $(4,12)$, $(4,16)$, $(5,5)$, $(5,10)$, $(6,6)$, $(6,12)$, $(7,7)$, $(8,8)$.
+\end{proposition}
+
+The equality was known at $(3,9)$, $(4,8)$ and $(6,6)$ \cite[proofs of Theorems~18--20]{Naj4} and at $(3,15)$
+\cite[\S2.1 and Lemma~11.8]{Naj10}. At $(4,16)$ and $(6,12)$ the group $C_K(M,N)$ and a bound for its index in the
+torsion are in \cite[Lemmas~6.8 and~11.2]{Naj10}; at $(3,18)$ the rank of $J_1(3,18)(K)$, which is zero, the number of points of a
+reduction of $J_1(3,18)$ and the absence of points of order two in $J_1(3,18)(K)$ are in \cite[\S6.2]{BruNaj};
+\cite[\S11.3, Lemma~11.13]{Naj10} computes $C_K(3,18)$ and shows that $3\cdot J_1(3,18)(K)\subseteq C_K(3,18)$;
+and \cite[\S7.3]{Naj6} says that the group $J_1(3,18)(K)$ is not known.
+
+\begin{proof}
+\emph{\awpar{aw:V:1} The curve, the lattice and the lower bound.} Put $L=MN$ and $K=\Q(\zeta_M)$. For $N\ge4$ let
+$X=X_{H(N,L)}(L)$, the curve of the group $H(N,L)=\{h\in(\Z/L)^\times:h\equiv\pm1\bmod N\}$ of Corollary~\ref{co:cor:M}:
+by the proof of that corollary it is a form over $\Q$ of $X_1(M,N)$, with which it is identified over $K$, cusps
+corresponding to cusps. In the model of Section~\ref{ss:curves}, $X$ is the quotient of $X_1(L)$ by the diamond operators
+of $H(N,L)$; that is, $X$ is the curve of Section~\ref{mx:sec:mixed} for the group $\G_1(N)\cap\G_0(L)$, with $N$ and
+$L$ in the places of the levels $B$ and $M$ of that section. Its function field over $\Q$ consists of the functions
+invariant under that group with rational expansion at $\infty$ (Proposition~\ref{mx:prop:model}), and its cusps are the
+columns of Lemma~\ref{mx:lem:cusps}; the passage between this model and the model by points used in the proof of
+Corollary~\ref{co:cor:M} is that of Lemma~\ref{sq:lem:models}, in which the subgroup $H(N,L)$ corresponds to itself.
+This model and this group are the ones used below. Let $J$ be the Jacobian of $X$. At $(3,3)$ one works directly on
+$X(3)$: its index in the modular group is $12$, it has four cusps of width three and no elliptic points, so its genus
+is zero.
+
+Write $\Lambda=H_1(X(\C),\Z)$, $A$ for the subgroup of $J$ generated by all the differences of cusps,
+$F_0=A^{\Gal(\Qbar/K)}$ and $T=J(K)_{\tors}$. The torsion subgroup of $J(\C)$ is $\Lambda\otimes\Q/\Z$, and
+\[ C_K(M,N)\subseteq F_0\subseteq T \]
+by Manin--Drinfeld \cite{Man,Dri}. An automorphism of $\Qbar$ over $K$ acts on the cusps through a unit
+$u\equiv1\bmod M$, by $(a,c)\mapsto(a,c/u)$ on the columns of Lemma~\ref{mx:lem:cusps}; this is not the group
+$H(N,L)$ by which $X$ is formed. The cusp $\infty$ is rational over $K$.
+
+The lattice $\Lambda$, the classes of the cusps in $\Lambda\otimes\Q/\Z$ and the groups $A$, $F_0$, $C_K(M,N)$ are
+computed as in \eqref{fa:Y:51}--\eqref{fa:Y:72} of the proof of Proposition~\ref{fa:prop:28}, with the following
+changes. The level is $L$ and the pairs are taken modulo $H(N,L)$: they are the cosets of the image of
+$\G_1(N)\cap\G_0(L)$ in $\PSL_2(\Z)$, which has no element of finite order other than the identity because $N\ge4$ (the
+congruence on the trace of Section~\ref{mx:sec:mixed}). The cusps, the boundary of a symbol and the action of
+$\Gal(\Qbar/K)$ are read on the columns of Lemma~\ref{mx:lem:cusps}, in place of the criterion of \eqref{fa:Y:52}. The
+prime of \eqref{fa:Y:61} is a prime $r_0\equiv1\bmod L$, and the congruences there are taken modulo $L$. Thus the
+symbols present $H_1(X,\text{cusps};\Z)$; the Hecke operator at $r_0$ minus $1+r_0$ maps the paths from $\infty$ into
+$\Lambda\otimes\Q$; this operator is invertible on $\Lambda\otimes\Q$ for the prime used at each pair, which is part of
+the computation of \eqref{aw:V:3}; and solving for the images of the paths gives the class of each cusp modulo
+$\Lambda$, not only its order. Let $\mathcal Y$ be the matrix whose columns are these classes; they generate $A$. The
+sums over the orbits $O$ of the units $u\equiv1\bmod M$ give the classes of the divisors $O-\deg(O)\infty$, which
+generate $C_K(M,N)$; and $|F_0|$ is $|A|$ divided by the order of the image of $\xi\mapsto((\sigma-1)\xi)_\sigma$ on
+$A$, $\sigma$ running through that group of units. The lattice is needed only at the pairs of positive genus. As there
+are no elliptic points, the genus is $1+\mu/12-c_\infty/2$, by the formula cited in \eqref{fa:Y:73}, where $\mu$ is the
+number of the pairs and $c_\infty$ the number of cusps; it is zero at $(3,6)$, $(4,4)$ and $(5,5)$, where
+$(\mu,c_\infty)=(36,8)$, $(24,6)$ and $(60,12)$.
+
+\emph{\awpar{aw:V:2} Integral upper bounds.} The Hecke operators on the symbols are computed by Merel's theorem
+\cite[Theorem~2]{Merel}. For a prime $r$, the right cosets under $\SL_2(\Z)$ of the integral matrices of determinant $r$
+correspond to their column lattices, that is, to the $r+1$ lines modulo $r$. A family of such matrices that satisfies
+his condition $(C_r)$ --- for each of the $r+1$ lines separately, the matrices $\beta$ of the family in its coset have
+$\sum([\beta\infty]-[\beta0])=[\infty]-[0]$ --- gives the operator. At weight two the polynomial in that theorem is
+constant. Both sides preserve $\Lambda$, so the identity of symbols over $\C$ is an identity over $\Z$ there.
+
+At good $r\nmid L$ use the outgoing Hecke operator $\mathcal H_r$ and the diamond $D_r$ which scales both bottom-row entries by $r$. The
+determinant-$r$ paths can be formed by the Heilbronn matrices (Merel \cite[Theorem~2, condition $C_r$]{Merel}).
+The outgoing branches are $\mat1i0r$, $0\le i<r$, and $\sigma_r\,\mathrm{diag}(r,1)$,
+$\sigma_r\equiv\mathrm{diag}(r^{-1},r)\bmod L$. On the multiplicative marking Eichler--Shimura is
+$\mathcal H_r=D_r\mathrm{Fr}+\Ver$, $\Ver\,\mathrm{Fr}=r$: Frobenius sends the marking on $\mu$ to its $r$-th power, whereas
+Verschiebung on the twist carries it back without a diamond. See Diamond--Im \cite[\S10.2, (10.2.3) and
+Variant~10.2.8]{DI}. These operators descend to the quotient by $H(N,L)$. The Jacobian has good reduction away from $L$: it is an
+isogeny factor of $J_1(L)$, and the prime-to-$r$ Tate module criterion for good reduction applies. For odd $r$ the
+reduction map on the points of $J(K)$ is injective on torsion even at $r$, since the cyclotomic field
+in use is unramified there. Indeed in a formal parameter vector of minimum positive valuation $m$, $[r]$ has linear
+term $r$ times the vector, terms of degrees $2,\dots,r-1$ divisible by $r$ (in characteristic $r$ it factors through
+Frobenius), and higher terms of valuation $\ge rm>m+1$. There is no nonzero $r$-torsion in the kernel. At $2$ the
+reduction is used only on the torsion of odd order: an operator at $2$ kills the part of $T$ of odd order. It is
+used multiplied by the largest power of $2$ that divides the gcd of the determinants of the operators at the split
+primes. By the adjugate identity used below, this gcd kills $T$; so that power of $2$ kills the $2$-primary part of
+$T$, and the multiple kills all of $T$.
+
+At a split prime, that is, a prime $r\equiv1\bmod M$, the operator $B_r=\mathcal H_r-D_r-r$ kills $T$. At
+$r\equiv-1\bmod M$, it is $B'_r=\mathcal H_r-(D_r+r)\varsigma$ that kills $T$ if $r$ is odd, and the part of $T$ of odd order if $r=2$, where $\varsigma$ is
+complex conjugation $z\mapsto-\bar z$ on the rational model: on the reduction of a $K$-point both $\mathrm{Fr}$ and
+$\mathrm{Fr}^{-1}$ give $\varsigma$. We call $B'_r$ the \emph{conjugate operator} at $r$. This is \emph{not} a real projector. The
+determinant of $B_r$ has absolute value $\#J(\F_r)^2$. Indeed $B_r=(\mathrm{Fr}-1)(D_r-\Ver)$. The first factor has
+degree $\#J(\F_r)$, and the second has the degree of $1-D_r\mathrm{Fr}$ by Rosati duality ($D_r$ is unitary).
+Evaluation of the multiplicative marking at a primitive root identifies the point-marked Frobenius with
+$D_r\mathrm{Fr}$; point and multiplicative models are themselves isomorphic over the ground field by cyclic duality.
+Thus the two degrees are equal. Determinant on compact homology measures the same degree by comparison at a good prime
+on any auxiliary prime-to-$r$ Tate module. For degree two, use $(\mathcal H_r-D_r-r)(\mathcal H_r+D_r+r)$: expanding gives
+$D_r^2\mathrm{Fr}^2+\Ver^2-D_r^2-r^2$, so the identical reasoning counts $J(\F_{r^2})$. No quotient by an isogenous
+subvariety is used to divide a point count.
+
+Stack the operators used at a pair into one matrix $\mathcal S$, an operator at $2$ multiplied by that power of $2$, and let $U$ be
+its kernel on $\Lambda\otimes\Q/\Z$. It contains $T$: the operators at the odd primes kill $T$, and so does the
+multiple of an operator at $2$. The gcd of the nonzero determinants of the operators at
+the split primes bounds the exponent of $U$, by the adjugate identity. Hence a Smith computation modulo this gcd is
+exhaustive, not an imposed bound on the denominators. The columns of the matrix $\mathcal Y$ of \eqref{aw:V:1} generate
+$A$; so $U\cap A$ has order $|A|$ divided by the order of the group generated by the columns of $\mathcal S\mathcal Y$
+modulo the integral vectors. Both the gcd of the numbers of points at the split primes and
+$|F_0|\cdot|U|/|U\cap A|$ bound $|T|$ by divisibility: the second follows from $T\cap A=F_0$. Two refinements are used:
+\begin{enumerate}
+\item For each remaining prime $\ell$ let $U_\ell$ be the $\ell$-primary part of $U$ and
+$W=\{x\in U_\ell:\ell x\in C_K(M,N)\}$. A coordinate annihilator of $C_K(M,N)$ (ordinary perfect dot product, not the
+Weil pairing) gives this membership test. If $|W|/|W\cap A|=1$, then $W\subseteq A$ and
+$T\cap W\subseteq T\cap A=F_0$; when $F_0=C_K(M,N)$, the group $T/C_K(M,N)$ then has no element of order $\ell$, hence
+no $\ell$-part. This is an embedded \emph{socle} test, not a comparison of abstract groups.
+\item At a good prime $r$ of residue degree $f$ in $K$ put $A_r=A^{\mathrm{Fr}^f}$. These classes are rational over
+the fixed field of $\langle r^f\rangle$ in $\Q(\zeta_L)$, which contains $K$ and has residue field $\F_{r^f}$ at the
+chosen prime. Consequently $T/F_0$ injects into $J(\F_{r^f})/\mathrm{red}(A_r)$, after the $2$-parts are discarded on
+both sides when $r=2$: two classes with the same reduction are equal, by the injectivity of reduction over that
+unramified field. The order of $A_r$ is computed from the action of one permutation on the classes of the cusps. This
+is a quotient of \emph{finite groups of points}, not the group of rational points of a quotient abelian variety.
+\end{enumerate}
+
+\emph{\awpar{aw:V:3} The pairs.} For each pair the quantities named in \eqref{aw:V:1} and \eqref{aw:V:2} are
+computed in exact integer arithmetic: the lattice; the Hecke operator at a prime $r_0\equiv1\bmod L$, the inverse on
+$\Lambda\otimes\Q$ of that operator minus $1+r_0$, and the classes of the cusps; the orders of $A$, $F_0$ and
+$C_K(M,N)$; the operators at the good primes used, with the condition $(C_r)$ for their matrices; the numbers
+$\#J(\F_r)$ and $\#J(\F_{r^2})$ as the square roots of the absolute values of the determinants; the kernels and the two
+refinements; and, at $(3,21)$, the same quantities on the curve $Y$ below and the map from $J$ to its Jacobian. At
+every pair the computation gives $|F_0|=|C_K(M,N)|$, hence $F_0=C_K(M,N)$; so the bounds of \eqref{aw:V:2} for $|T|$
+and for $T/F_0$ bound the index of $C_K(M,N)$ in $T$, called the index below. In no case is the conjugate operator at an
+odd prime $r$ needed for the $r$-primary part, and at $2$ it is used only on the torsion of odd order. The programs and
+their outputs are in the directory \texttt{verification/j1n/seventeen\_pairs/} of the repository named in the Data
+availability declaration. The step that concludes is as follows.
+\begin{center}
+\begin{tabular}{p{0.34\textwidth}p{0.58\textwidth}}
+Pair(s) & Step that concludes\\ \hline
+$(3,3)$, $(3,6)$, $(4,4)$, $(5,5)$ & Genus zero.\\
+$(3,9)$, $(3,12)$, $(4,8)$, $(4,12)$, $(5,10)$, $(6,6)$, $(7,7)$, $(8,8)$ & The gcd of the numbers of points at the
+split primes used equals $|C_K(M,N)|$.\\
+$(6,12)$ & The gcd of the numbers of points at the split primes is $95{,}551{,}488=16|C_K(M,N)|$. With the conjugate
+operator at $5$ in the stack, the bound $|F_0|\cdot|U|/|U\cap A|$ is $53{,}747{,}712=9|C_K(M,N)|$. Both bound $|T|$ by
+divisibility; their gcd is $5{,}971{,}968=|C_K(M,N)|$.\\
+$(4,16)$ & With the conjugate operators in the stack the index divides $4$; in refinement~(1) at $\ell=2$ the ratio
+$|W|/|W\cap A|$ is $1$.\\
+$(3,15)$ & A possible index $3$ is excluded by refinement~(2) at $r=31$.\\
+$(3,21)$ & The index divides $9$; use the quotient of genus $13$ below.\\
+$(3,18)$ & The index divides $9$ (refinement~(2) at $r=19$ lowers the bound from $81$ to $9$). The plane that
+remains is excluded in Appendix~\ref{app:sec:318}.
+\end{tabular}
+\end{center}
+
+\emph{At $(3,21)$.} Use the map of degree two, defined over $\Q$, from $X=X_{H(21,63)}(63)$ to
+$Y=X_{H(7,63)}(63)$ induced by the inclusion of $H(21,63)$, of order $6$, in $H(7,63)$, of order $12$. The curve $Y$ is
+the curve of Section~\ref{mx:sec:mixed} for $\G_1(7)\cap\G_0(63)$; its genus is $13$, and the quantities of
+\eqref{aw:V:1} and \eqref{aw:V:2} are computed on it as on $X$, with the pairs taken modulo $H(7,63)$. Write $J_Y$ for
+its Jacobian. The map $J\to J_Y$ is computed on the homology by the projection of the symbols, from the pairs modulo
+$H(21,63)$ to the pairs modulo $H(7,63)$; it carries the class of each cusp of $X$ to the class of its image, and this
+is verified on the classes computed. On $Y$ the
+subgroup of order a power of $3$ of the group generated by the differences of cusps has order $81$, and its subgroup
+fixed by $\Gal(\Qbar/K)$, which is the group of the stable divisor classes, has order $9$. At the good split prime $13$
+the permutation of the cusps acts trivially on this group of classes, and $D_{13}=1$ on $Y$. One computes
+$\#J_Y(\F_{13})=1{,}255{,}512{,}796{,}102{,}656$, whose $3$-part is exactly $81$. Hence the reductions of the classes
+generated by the cusps exhaust the $3$-Sylow subgroup of $J_Y(\F_{13})$. A class of $J_Y(K)$ of order a power of $3$
+therefore equals a class generated by cusps, by the injectivity of reduction on the torsion of order prime to $13$, and
+lies in the stable group. On $X$, the kernel $U$ of the operators at the good primes has $3$-primary part
+$(\Z/3)^{10}$, and $|C_K(M,N)_3|=3^8$. The exponent of $C_K(M,N)_3$ times the bound for the index is a divisor of
+$243$, so all classes in question have coordinates with denominator dividing $243$. Let $x_1,x_2$ be a basis of that
+$3$-primary part modulo $C_K(M,N)_3$. Two coordinates on the classes of $J_Y$ with such denominators, which vanish on
+the group generated by the cusps of $Y$, take on the image of $\mu_1x_1+\mu_2x_2$, for $\mu_1,\mu_2\in\Z/3$, the values
+$81\cdot(2\mu_1,\mu_1+\mu_2)\bmod243$, and this matrix is invertible modulo $3$. So each of the eight non-zero cosets of
+$C_K(M,N)_3$ in that part has an image in $J_Y$ outside the group generated by the cusps, and none consists of points
+of $J(K)$. Together with \eqref{aw:V:2} and
+Appendix~\ref{app:sec:318} this proves Proposition~\ref{aw:prop:seventeen}.
+\end{proof}

@@ -1,0 +1,314 @@
+\section{Main Theorem (c) and the relations}\label{gr:sec:group}
+
+In this section $N\ge6$, except in the last sentence of Theorem~\ref{gr:thm:c}. We keep the notation of
+Proposition~\ref{sq:prop:presentation} and of the proof of Theorem~\ref{ru:thm:b}: the variable on the upper half-plane
+is $z$, and $q=\exp(2\pi iz)$; for $\gamma=\mat{a}{b}{Nc}{d}$ in $\SL_2(\Z)$, where $c$ is an entry and not the integer $c$ of the rule, we write
+$\gamma_N=\mat{a}{Nb}{c}{d}$, so that
+$N\cdot\gamma z=\gamma_N(Nz)$; $\kappa$ is the multiplier of $\eta^2$, a character of $\SL_2(\Z)$ of order $12$;
+$e_1,\dots,e_\rho$ is the standard basis of $\Pi$; $m=N\cdot\gcd(N,2)$; and $W(v)$, $Q_1(v)$, $Q(v)$, $L_a(v)$ are the sums
+of Step~2 of the proof of Theorem~\ref{ru:thm:b}. An element $g$ of $G$ acts on functions by $gf=f\circ\gamma$, for any
+$\gamma\in\G_H$ whose upper-left entry has class $g$.
+
+\subsection{The Hodge line and its frames}\label{gr:ss:frames}
+The point of $Y'$ with parameter $z$ is the pair $(\C/(Nz\Z+\Z),z)$ \cite[(2.9)]{Streng}. At infinity this is the Tate
+curve with parameter $q^N$ and marked point $q$, and the invariant differential $\omega_{\mathrm{can}}$ of the
+multiplicative group trivializes the Hodge line $\omega$ there, over $\Q$. In this trivialization a section of
+$\omega^{\otimes w}$ over $Y'$ is a function $A$ on the upper half-plane with $A|_w\gamma=A$ for all $\gamma\in\G_1(N)$,
+where $(A|_w\gamma)(z)=(Ncz+d)^{-w}A(\gamma z)$, and $\gamma\in\G_H$ acts on sections by $A\mapsto A|_w\gamma$.
+
+\emph{The differential $\varpi$.} Let $(E,P)$ be a pair classified by $Y'$. In a Weierstrass equation of $E$, with
+coefficients $a_1,\dots,a_6$, move $P$ to the origin and its tangent to the line $y=0$. The tangent is not vertical,
+since $P$ is not a point of order two, and it meets the cubic with multiplicity exactly two, since $P$ is not a point of
+order three. Thus $a_6=a_4=0$ and $a_2,a_3$ are invertible. Scale to $a_2=a_3$, and write $a_2=a_3=-\mathfrak b$,
+$a_1=1-\mathfrak c$. The equation and its invariant differential are
+\begin{equation}\label{gr:eq:H0}
+y^2+(1-\mathfrak c)xy-\mathfrak by=x^3-\mathfrak bx^2,\qquad \varpi=\frac{dx}{2y+(1-\mathfrak c)x-\mathfrak b}.
+\end{equation}
+This normal form is unique: in a change of coordinates the translations vanish because the point is at the origin, the
+shear vanishes because the tangent is $y=0$ and $a_3\ne0$, and the equality of the two nonzero coefficients then forces
+the scale to be one. So $\mathfrak b$ and $\mathfrak c$ are functions on $Y'$, defined over $\Q$, and $\varpi$ is a
+section of $\omega$ over $Y'$, defined over $\Q$, that generates the Hodge line on each fibre. It is a differential on
+the universal elliptic curve, not on the modular curve.
+
+\emph{The frame $A_w$.} Let $\mathbf{x}=3e_1-3e_2+e_3$, as in Step~2 of the proof of Theorem~\ref{ru:thm:b}; thus
+\begin{equation}\label{gr:eq:H1}
+W(\mathbf{x})=1,\qquad Q_1(\mathbf{x})=0,\qquad Q(\mathbf{x})=0.
+\end{equation}
+For an integer $w$ put
+\begin{equation}\label{gr:eq:H2}
+A_w=\eta(Nz)^{2w}/W_{w\mathbf{x}}.
+\end{equation}
+
+\begin{lemma}\label{gr:lem:frames}
+For every integer $w$, the function $A_w$ is a section of $\omega^{\otimes w}$ over $Y'$ without zeros, and
+\[ r_w=\varpi^w/A_w \]
+is a rational unit: $r_w\in\cO(Y')^\times$.
+\end{lemma}
+
+\begin{proof}
+The numerator of \eqref{gr:eq:H2} satisfies $\eta(Nz)^{2w}|_w\gamma=\kappa(\gamma_N)^w\eta(Nz)^{2w}$ for every $\gamma$.
+In the law \eqref{sq:eq:12} for $v=w\mathbf{x}$ and $\gamma\in\G_1(N)$, the two moments vanish by \eqref{gr:eq:H1};
+if $a=1+jN$, the floor at $k$ is $jk$, so the floor sum is $jw\,Q_1(\mathbf{x})=0$ too; and $av=v$. The denominator
+therefore has exactly the same multiplier on $\G_1(N)$, and $A_w|_w\gamma=A_w$. At infinity the order of $W_{w\mathbf{x}}$
+is $wN/12$ by \eqref{gr:eq:H1} and Definition~\ref{sq:def:Ek}, equal to that of the numerator. After cancellation of the
+leading powers, \eqref{gr:eq:H2} is a product of integral powers of the $1-q^j$; so the expansion of $A_w$ lies in
+$1+q\Z[[q]]$. It has no zero and no pole on the upper half-plane and is meromorphic at the cusps.
+
+Put $K=\Q((q))$. The pair $(\mathrm{Tate}(q^N),q)$ is defined over $K$. Moving its marked point and its tangent as for
+\eqref{gr:eq:H0} uses coefficients in $K$, and the final scale $a_3/a_2$ belongs to $K^\times$; hence
+$\varpi=f\cdot\omega_{\mathrm{can}}$ with $f\in K^\times$. In the same trivialization the quotient $\varpi^w/A_w$
+therefore has expansion $f^w/(1+O(q))\in K$. It is a meromorphic modular function for $\G_1(N)$, the weights and the
+multipliers being equal. In the parametrization used here, the field of the functions on $X'$ defined over $\Q$ is the
+field of the meromorphic functions on $\G_1(N)\backslash\mathbb H^*$ whose expansion at the cusp $\infty$ lies in
+$\Q((q))$ \cite[Remark~2.15]{Streng}. Thus $r_w$ is a function on $X'$ defined over $\Q$; having no zero and no pole on
+$Y'$, it is a rational unit.
+\end{proof}
+
+\emph{The cocycle of a pair.} Let $w$ be an integer and $\chi\colon H\to\{\pm1\}$ a character with $\chi(-1)=(-1)^w$.
+Let $L_\chi$ be the trivial line on $Y'$ with basis $e_\chi$. An element $\gamma$ of $\G_H$ with upper-left entry $a$
+acts on the sections of $\omega^{\otimes w}\otimes L_\chi$ by
+\[ A\otimes e_\chi\longmapsto\chi(a)\,(A|_w\gamma)\otimes e_\chi . \]
+The matrix $-1$ acts by $(-1)^w\chi(-1)=1$, so this is an action of $G$ on the line $\omega^{\otimes w}\otimes L_\chi$.
+The two frames
+\[ \varphi_A=A_w\otimes e_\chi,\qquad\varphi_\varpi=\varpi^w\otimes e_\chi=r_w\,\varphi_A \]
+are sections without zeros, defined over $\Q$ by Lemma~\ref{gr:lem:frames}, and for $g\in G$, the class of $a$,
+\begin{align}
+(g\varphi_A)/\varphi_A&=\chi(a)\,\kappa(\gamma_N)^w\,W_{w\mathbf{x}}/(W_{w\mathbf{x}}\circ\gamma),
+\label{gr:eq:H3}\\
+(g\varphi_\varpi)/\varphi_\varpi&=\bigl((gr_w)/r_w\bigr)\cdot(g\varphi_A)/\varphi_A.
+\label{gr:eq:H4}
+\end{align}
+The right side of \eqref{gr:eq:H3} is \eqref{ru:eq:2} of the proof of Theorem~\ref{ru:thm:b} for $v=w\mathbf{x}$, with
+$\chi$ written multiplicatively. So $g\mapsto(g\varphi_A)/\varphi_A$ is a $1$-cocycle of $G$ with values in
+$\cO(Y')^\times$; we call it the \emph{cocycle of the pair} $(w,\chi)$. By \eqref{gr:eq:H4} the frame $\varphi_\varpi$
+gives the product of this cocycle with a coboundary of the rational unit $r_w$. By Step~4 of the proof of
+Theorem~\ref{ru:thm:b}, the value of \eqref{gr:eq:H3} at the fixed point of an elliptic element $\gamma$ of $\G_H$ is
+$\chi(a)\kappa(\gamma_N)^w$, so the condition \eqref{sq:eq:16} for the cocycle of the pair reads
+\begin{equation}\label{gr:eq:H3p}
+\chi(a)\,\kappa(\gamma_N)^w=1\quad\text{for every elliptic element }\gamma=\mat{a}{b}{Nc}{d}\text{ of }\G_H.
+\end{equation}
+
+\begin{lemma}\label{gr:lem:descent}
+Let $w$ be an integer and $\chi$ a character of $H$ with values in $\{\pm1\}$ such that $\chi(-1)=(-1)^w$, so that $G$
+acts on the line $\omega^{\otimes w}\otimes L_\chi$ on $Y'$. The line descends to a line on $Y_H$, defined over $\Q$,
+if and only if the stabilizer in $G$ of every geometric point of $Y'$ acts trivially on its fibre. For a nowhere
+vanishing section $\varphi$, the character by which a stabilizer acts on the fibre is the value at the point of
+$g\mapsto(g\cdot\varphi)/\varphi$; so the condition is the condition \eqref{sq:eq:16} for the cocycle of the pair
+$(w,\chi)$, that is, \eqref{gr:eq:H3p}.
+\end{lemma}
+
+\begin{proof}
+For a finite group acting faithfully on a curve in characteristic zero, a line with an action of the group descends to
+the quotient exactly when the stabilizer of every point acts trivially on the fibre at that point. Indeed, if the
+character of the fibre is trivial, average a local generator at a geometric point over the stabilizer: its image in the
+fibre is unchanged, so the average still generates. In the completed local ring of the quotient the module of the
+invariants is then free on this generator; all other points above the image are its translates. Necessity follows by
+pulling back a local generator. Invariants commute with extension of the field, by averaging, so the descended line is
+defined over $\Q$. The value at a fixed point of $(g\varphi)/\varphi$, for any frame $\varphi$ without zeros, is the
+character of the stabilizer on the fibre; and the stabilizers of the points of $Y'$ are the images of the elliptic
+elements of $\G_H$ and of their conjugates. Thus the condition is \eqref{sq:eq:16} for the cocycle of the pair.
+\end{proof}
+
+\begin{theorem}[Main Theorem (c)]\label{gr:thm:c}
+Let $N\ge1$ and $-1\in H\le(\Z/N)^\times$. Assume $N\ge6$. On $Y'$, let $\omega$ be the Hodge line --- the line
+generated on each fibre by the invariant differential of the elliptic curve --- and for a character
+$\chi\colon H\to\{\pm1\}$ let $L_\chi$ be the trivial line with basis $e_\chi$ and the action $g\,e_\chi=\chi(a)e_\chi$,
+$g$ being the diamond operator of $a\in H$. For an integer $w$ and a character $\chi$ with $\chi(-1)=(-1)^w$ that
+satisfy the condition \eqref{sq:eq:16} of Proposition~\ref{sq:prop:presentation} at every elliptic element of $\G_H$,
+that is, \eqref{gr:eq:H3p} --- equivalently, such that every stabilizer of a point of $Y'$ acts trivially on the fibre of
+$\omega^{\otimes w}\otimes L_\chi$ --- the line $\omega^{\otimes w}\otimes L_\chi$ descends to a line $M_{w,\chi}$ on the
+complement $Y_H$ of the cusps of $X_H(N)$. Such a pair $(w,\chi)$ is called \emph{admissible}. An admissible pair has a
+\emph{label}: the element of $(B/R)\times(\Z/3)^c$ (Section~\ref{ru:ss:labels}) whose first coordinate is the class of
+$(w\bmod 4,\ \chi\text{ written additively})$ and whose second coordinate, present when $c=1$, is $w\bmod3$. The class
+of $M_{w,\chi}$ in $E(N,H)$ under the identification of Theorem~\ref{sq:thm:a} --- the class of the cocycle
+$g\mapsto(g\cdot\varphi)/\varphi$ for a frame $\varphi$ --- is the image of the label under the isomorphism of the group
+of labels with $E(N,H)$ given by the proof of Theorem~\ref{ru:thm:b}, which sends the label of $(w,\chi)$ to the class of
+the cocycle \eqref{ru:eq:2} with $v=w\mathbf{x}$. The classes of the descended lines generate $E(N,H)$, and any rational
+lifts $x_{w,\chi}\in J_H(N)(\Q)$ of degree zero of these classes generate $T(N,H)$ together with $C(N,H)$:
+\[ T(N,H)=C(N,H)+\langle x_{w,\chi}\rangle. \]
+This is a statement of generation, not of splitting. For $N\le5$, $T(N,H)=0$.
+\end{theorem}
+
+\begin{proof}
+For $N\le5$ the curve $X_1(N)$ has genus zero, so $J_H(N)=0$. Let $N\ge6$, and let $(w,\chi)$ be a pair with
+$\chi(-1)=(-1)^w$. The equivalence of the two conditions and the descent are Lemma~\ref{gr:lem:descent}. Let $(w,\chi)$
+be admissible. The pull-back of $M_{w,\chi}$ to $Y'$ is trivial, with the frame $\varphi_A$; so its class lies in the
+kernel of $\pi^*\colon\Pic(Y_H)\to\Pic(Y')$, which is $E(N,H)$ by \eqref{sq:eq:3}.
+
+To find its cocycle, let $\psi$ be a nonzero rational section of $M_{w,\chi}$ and $\varphi$ a frame of its pull-back,
+without zeros and defined over $\Q$, and write $\pi^*\psi=f\varphi$ with $f\in\Q(X')^\times$. The divisor of $\psi$ on
+$Y_H$ represents the class of $M_{w,\chi}$, and its pull-back to $Y'$ is the divisor of $f$. Since $\pi^*\psi$ is fixed
+by $G$, the cocycle assigned to the class by \eqref{sq:eq:5} is
+\[ u_g=f/(gf)=(g\varphi)/\varphi. \]
+For $\varphi=\varphi_A$ this is \eqref{gr:eq:H3}, which is \eqref{ru:eq:2} of the proof of Theorem~\ref{ru:thm:b} with
+$v=+w\mathbf{x}$: the exponent of the Hodge line and the weight in the label have the \emph{same} sign. For
+$\varphi=\varphi_\varpi$ the cocycle changes by a coboundary of the rational unit $r_w$, by \eqref{gr:eq:H4}, and the
+class is the same. This proves the assertion on the label.
+
+By Steps~2 and~3 of the proof of Theorem~\ref{ru:thm:b}, every class in $H^1(G,\cO(Y')^\times)$ is the class of a
+cocycle \eqref{ru:eq:2} with $v=w\mathbf{x}$, for an integer $w$ and a character $\chi$ with $\chi(-1)=(-1)^w$; by Step~4
+of that proof it lies in $E(N,H)$ exactly when \eqref{gr:eq:H3p} holds. So every class of $E(N,H)$ is the class of a line
+$M_{w,\chi}$.
+
+Finally, the closure in $X_H(N)$ of the divisor of $\psi$ is a rational divisor; subtracting its degree at the rational
+cusp $\infty$ gives a class $x_{w,\chi}\in J_H(N)(\Q)$ of degree zero that restricts to the class of $M_{w,\chi}$ on
+$Y_H$, and any two such classes differ by an element of $C(N,H)$. A multiple of $x_{w,\chi}$ restricts to zero on $Y_H$,
+so it is the class of a Galois-stable cuspidal divisor of degree zero, which is torsion by Manin--Drinfeld. Thus
+$x_{w,\chi}\in T(N,H)$. As the images of the $x_{w,\chi}$ in $E(N,H)=T(N,H)/C(N,H)$ are all of $E(N,H)$, they generate
+$T(N,H)$ together with $C(N,H)$.
+\end{proof}
+
+\subsection{The relations}\label{gr:ss:relations}
+Fix an admissible pair $(w,\chi)$, and let $n=n_{w,\chi}$ be the order of its label, given by
+Proposition~\ref{sq:prop:presentation} or by Theorem~\ref{ru:thm:b}.
+
+\emph{The relation vector.} A \emph{relation vector} for $(w,\chi)$ is a vector $I\in\Pi^G$ such that
+\begin{equation}\label{gr:eq:H5}
+W(I)\equiv nw\pmod{12},\qquad Q(I)\equiv0\pmod m,\qquad(-1)^{\sigma_I(a)}=\chi(a)^n\ \text{ for all }a\in H,
+\end{equation}
+where $\sigma_I$ is the character of $H$ defined by \eqref{ru:eq:3}; for the lifts of
+Proposition~\ref{sq:prop:presentation}~(iii) one has $\sigma_I(a)=L_a(I)\bmod2$, by Step~5 of the proof of
+Theorem~\ref{ru:thm:b}. A relation vector is not in $\Lambda$ in general, and $W_I$ need not be a rational unit. For a
+relation vector $I$ put
+\[ \mathfrak u=W_{I-nw\mathbf{x}},\qquad
+\Sigma=\varphi_A^n/\mathfrak u=\frac{\eta(Nz)^{2wn}}{W_I}\otimes e_\chi^{\otimes n}=\varphi_\varpi^n/(r_w^n\mathfrak u). \]
+
+\emph{The line at the cusps.} The Hodge line has the extension $\overline\omega$ to $X'$ whose generator at each cusp is
+the invariant differential of the Tate curve there, and $G$ acts on $\overline\omega^{\otimes w}\otimes L_\chi$. Let
+\[ \overline M=\bigl(\pi_*(\overline\omega^{\otimes w}\otimes L_\chi)\bigr)^G \]
+be the invariant direct image. It is a line on $X_H(N)$, defined over $\Q$, whose restriction to $Y_H$ is $M_{w,\chi}$;
+its local generators at the cusps are described as follows. Let $P$ be a cusp of $X_H(N)$ and $P'$ a cusp of $X'$ above
+it. Let $e_P$ be the ramification index of $\pi$ at $P'$, let $\tilde\tau$ be a uniformizer at $P'$ on which a generator of
+the inertia group acts by $\tilde\tau\mapsto\zeta_{e_P}\tilde\tau$, with $\zeta_{e_P}$ a primitive $e_P$-th root of unity,
+and let $a_P$ be the upper-left entry of the parabolic element of trace two of $\G_H$ that induces this generator. Let
+$k_P$ be the integer with
+\begin{equation}\label{gr:eq:H6}
+0\le k_P<e_P,\qquad\zeta_{e_P}^{k_P}\chi(a_P)=1;
+\end{equation}
+so $k_P=0$ if $\chi(a_P)=1$ and $k_P=e_P/2$ if $\chi(a_P)=-1$.
+
+\emph{The orders at the cusps.} Let the cusp $P'$ be the class of the fraction $\alpha/\delta$ in lowest terms, with
+$\delta=0$ for $\infty$, and put $d_P=\gcd(\delta,N)$; so $d_P=N$ at $\infty$, and the width of $P'$ is $N/d_P$. For
+$I\in\Pi^G$ put
+\begin{equation}\label{gr:eq:H7}
+\beta_P(I)=\frac{d_P}2\sum_jI_jB_2(\{\alpha j/d_P\}),\qquad B_2(t)=t^2-t+\tfrac16,
+\end{equation}
+where $\{t\}$ is the fractional part of $t$. By \cite[Proposition~3]{Yang2} this is the order of $W_I$ at $P'$, in the
+parameter of width $N/d_P$; it depends only on $P$, because $W_I\circ\gamma$ is a constant multiple of $W_I$ for
+$\gamma\in\G_H$ by \eqref{sq:eq:12}.
+
+\begin{proposition}[the relations]\label{gr:prop:relations}
+Let $(w,\chi)$ be an admissible pair and $n$ the order of its label. A relation vector $I$ for $(w,\chi)$ exists. For
+any such $I$, the function $\mathfrak u=W_{I-nw\mathbf{x}}$ is a rational unit, $((g\varphi_A)/\varphi_A)^n=(g\mathfrak u)/\mathfrak u$ for all
+$g\in G$, and $\Sigma$ is a rational section of $\overline M^{\otimes n}$ without zeros or poles on $Y_H$. Let
+\[ x_{w,\chi}=[\overline M]-\deg(\overline M)[\infty], \]
+and let $D_{w,\chi}$ be the divisor of $\Sigma$ as a section of $\overline M^{\otimes n}$. Then $D_{w,\chi}$ is a
+Galois-stable cuspidal divisor, its coefficient at a cusp $P$ is
+\begin{equation}\label{gr:eq:H8}
+\ord_P(D_{w,\chi})=\bigl(nw\cdot d_P/12-\beta_P(I)-nk_P\bigr)/e_P,
+\end{equation}
+$\deg(D_{w,\chi})=n\deg(\overline M)$, and
+\begin{equation}\label{gr:eq:T2}
+n\,x_{w,\chi}=[D_{w,\chi}-\deg(D_{w,\chi})\cdot\infty]\quad\text{in }J_H(N)(\Q).
+\end{equation}
+Consequently the invariant factors of $T(N,H)$ are obtained by adjoining these relations to the relations among the
+Galois-stable cuspidal divisors. Precisely, let $\mathcal D$ be the group of the Galois-stable cuspidal divisors of
+degree zero on $X_H(N)$, and $R_{\mathrm{st}}\subseteq\mathcal D$ the subgroup of the principal ones, so that
+$C(N,H)=\mathcal D/R_{\mathrm{st}}$. Let $(w_i,\chi_i)$, $i\in\mathcal I$, be admissible pairs whose labels generate the
+group of labels, let $x_i\in T(N,H)$ be lifts of their classes, and let $R_E\subseteq\Z^{\mathcal I}$ be the group of the
+relations among these labels. For $r\in R_E$ the point $\sum_ir_ix_i$ lies in $C(N,H)$; let $D(r)\in\mathcal D$ be a
+divisor with this class. Then
+\begin{equation}\label{gr:eq:T2P}
+T(N,H)\isom\bigl(\mathcal D\oplus\Z^{\mathcal I}\bigr)/\bigl\langle (R_{\mathrm{st}},0),\ (-D(r),r):r\in R_E\bigr\rangle.
+\end{equation}
+When the group of labels is the direct sum of the cyclic groups generated by the labels of the $(w_i,\chi_i)$, of orders
+$n_i$, and $x_i=x_{w_i,\chi_i}$, the group $R_E$ is generated by the vectors $n_i\mathbf 1_i$, where $\mathbf 1_i$ is the basis vector of index $i$, and by
+\eqref{gr:eq:T2} one may take $D(n_i\mathbf 1_i)=D_{w_i,\chi_i}-\deg(D_{w_i,\chi_i})\cdot\infty$.
+
+Let now $\chi$ be a nontrivial character with $\chi(-1)=1$ such that the pair $(0,\chi)$ is admissible. Let
+$H_\chi=\ker\chi$, let $X_\chi=X_{H_\chi}(N)$, and let $\pi_\chi\colon X_\chi\to X_H(N)$ be the quotient map, a covering of
+degree two defined over $\Q$. The condition \eqref{gr:eq:H3p} says that $\pi_\chi$ is unramified over $Y_H$; hence all
+its ramification is at cusps, with no additional hypothesis. Let $B_\chi$ be the divisor on $X_H(N)$ with coefficient one
+at each cusp over which $\pi_\chi$ is ramified, that is, at each cusp $P$ with $\chi(a_P)=-1$, and zero elsewhere; it is
+Galois-stable. Let $\cL_\chi$ be the subsheaf of $(\pi_\chi)_*\cO_{X_\chi}$ on which the nontrivial automorphism of $X_\chi$
+over $X_H(N)$ acts by $-1$. Then $\deg(B_\chi)$ is even, $\deg(\cL_\chi)=-\deg(B_\chi)/2$, and
+\begin{equation}\label{gr:eq:B1}
+x_0=[\cL_\chi]+\tfrac12\deg(B_\chi)[\infty]\in J_H(N)(\Q)\quad\text{satisfies}\quad 2x_0=-[B_\chi-\deg(B_\chi)\cdot\infty].
+\end{equation}
+If the label of $(0,\chi)$ is not zero, the set of the points of $T(N,H)$ whose class in $E(N,H)$ is that of the label
+contains a point of order two exactly when
+\begin{equation}\label{gr:eq:B2}
+[B_\chi-\deg(B_\chi)\cdot\infty]\in2C(N,H).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+\emph{The relation vector and the section.} The $n$-th multiple of the class of the cocycle of $(w,\chi)$ is zero. The
+description of \emph{all} relations that follows \eqref{ru:eq:3} in the proof of Theorem~\ref{ru:thm:b} therefore
+supplies a vector $I\in\Pi^G$ with $Q(I)\equiv0\bmod m$, $W(I)\equiv nw\bmod12$ and $\sigma_I$ equal to $\chi^n$ written
+additively: a relation vector. These are congruences on $I$ itself, not the conditions that define $\Lambda$. By
+\eqref{gr:eq:H1} the vector $I-nw\mathbf{x}$ has $W\equiv0\bmod12$ and $Q\equiv0\bmod m$; it lies in $\Lambda$, so
+$\mathfrak u=W_{I-nw\mathbf{x}}$ is a rational unit by Proposition~\ref{sq:prop:presentation}~(i), although $W_I$ itself need not
+be one. By \eqref{ru:eq:3} and \eqref{gr:eq:H5}, since $\kappa$ has order $12$,
+\[ W_I\circ\gamma=\kappa(\gamma_N)^{nw}\chi(a)^n\,W_I\qquad\text{for every }\gamma\in\G_H\text{ with upper-left entry }a. \]
+Dividing by $W_{nw\mathbf{x}}\circ\gamma$ and comparing with the $n$-th power of \eqref{gr:eq:H3} gives
+$((g\varphi_A)/\varphi_A)^n=(g\mathfrak u)/\mathfrak u$. Hence $\Sigma=\varphi_A^n/\mathfrak u$ is fixed by $G$. It equals
+$\eta(Nz)^{2wn}/W_I\otimes e_\chi^{\otimes n}$ because $A_w^n\,W_{nw\mathbf{x}-I}=\eta(Nz)^{2wn}/W_I$, and in the frame
+$\varphi_\varpi$ the numerator and the denominator of $\varphi_A^n/\mathfrak u$ both acquire the factor $r_w^n$. Being fixed by $G$,
+defined over $\Q$ and without zeros or poles on $Y'$, it is a rational section of $M_{w,\chi}^{\otimes n}$ without zeros
+or poles on $Y_H$.
+
+\emph{The line at the cusps.} The invariant direct image specifies the lattice at each cusp, not only the line on $Y_H$.
+At $P'$, in the trivialization by the differential of the Tate curve, the parabolic element of trace two preserves the
+differential, so the inertia group acts on the fibre of $\overline\omega^{\otimes w}\otimes L_\chi$ through $\chi(a_P)$.
+Applying the projector of this character to a local generator gives a local generator $\varepsilon$ on which the
+inertia group acts through $\chi(a_P)$. The module of the invariants over the ring of the parameter
+$\tilde\tau^{e_P}$ of $X_H(N)$ at $P$ is then generated by $\tilde\tau^{k_P}\varepsilon$, with $k_P$ as in
+\eqref{gr:eq:H6}. So $\overline M$ is a line, generated at $P$ by $\tilde\tau^{k_P}\varepsilon$; the construction
+commutes with the action of Galois, so $\overline M$ is defined over $\Q$. Note that $\overline M^{\otimes n}$ is
+generated at $P$ by $(\tilde\tau^{k_P}\varepsilon)^{\otimes n}$; at a cusp with $k_P\ne0$ it differs from the invariant
+direct image of the $n$-th tensor power when $n\ge2$.
+
+\emph{The class.} Let $D_{w,\chi}$ be the divisor of $\Sigma$ in $\overline M^{\otimes n}$. It is supported on the cusps
+by the first step, and it is Galois-stable because the section and the line are defined over $\Q$: its coefficient is
+the same at all the conjugates of a cusp, and the sizes of the orbits enter only in the degree. Taking the class of the
+divisor gives $[\overline M^{\otimes n}]=[D_{w,\chi}]$, hence $\deg D_{w,\chi}=n\deg\overline M$ and, after subtraction
+of the degree at the rational cusp, \eqref{gr:eq:T2}.
+
+\emph{The orders at the cusps.} The order of $W_I$ at $P'$ is \eqref{gr:eq:H7}. For the order of the numerator, let
+$\gamma_{P'}\in\SL_2(\Z)$ have first column $(\alpha,\delta)$. The first column $(N\alpha,\delta)$ of
+$\mat{N}{0}{0}{1}\gamma_{P'}$ has greatest common divisor $d_P$, so this matrix is the product of an element of
+$\SL_2(\Z)$ and an upper triangular matrix with diagonal $(d_P,N/d_P)$, which acts on $z$ with slope $d_P^2/N$; the
+weight factor changes the expansion of $\eta(Nz)^{24}|_{12}\gamma_{P'}$ only by a nonzero constant. Since
+$\Delta=\eta^{24}$ begins with $q$, this expansion begins with $\exp(2\pi id_P^2z/N)$, which has order
+$(N/d_P)(d_P^2/N)=d_P$ in the parameter of width $N/d_P$. Consequently $\eta(Nz)^2$ has order $d_P/12$ at $P'$ --- not
+the width divided by twelve --- and $\Sigma$ has order $nw\cdot d_P/12-\beta_P(I)$ at $P'$ in the frame
+$\varepsilon^{\otimes n}$. The generator of $\overline M^{\otimes n}$ at $P$ has order $nk_P$ in that frame, and the
+parameter of $X_H(N)$ at $P$ has order $e_P$ at $P'$. Comparison gives \eqref{gr:eq:H8}. The quotient is an integer
+because $\Sigma$ and the generator are both fixed by the inertia group. The order of the differential $\varpi$ at the
+cusps is not needed.
+
+\emph{The presentation.} By Theorem~\ref{gr:thm:c} the homomorphism
+$\mathcal D\oplus\Z^{\mathcal I}\to T(N,H)$, $(\vartheta,r)\mapsto[\vartheta]+\sum_ir_ix_i$, is surjective. If
+$(\vartheta,r)$ is in its kernel, the image of $\sum_ir_ix_i$ in $E(N,H)$ is zero, so $r\in R_E$ and
+$[\vartheta+D(r)]=0$, that is, $\vartheta+D(r)\in R_{\mathrm{st}}$; thus $(\vartheta,r)=(\vartheta+D(r),0)+(-D(r),r)$.
+Conversely the elements $(R_{\mathrm{st}},0)$ and $(-D(r),r)$ are in the kernel. This is \eqref{gr:eq:T2P}. Another choice
+of the lifts $x_i$ translates them by elements of $C(N,H)$ and changes the $D(r)$ accordingly; it is a change of
+generators, not a splitting. Changing a relation vector by an element $J$ of $\Lambda\cap\Pi^G$ with $\sigma_J$ trivial
+changes $D_{w,\chi}$ by the divisor of a rational unit of $X_H(N)$.
+
+\emph{The pure sign.} The stabilizers of the points of $Y'$ act trivially on the fibres of $L_\chi$ exactly when they
+lie in the kernel of $\chi$, that is, when $\pi_\chi$ is unramified over $Y_H$; likewise $\pi_\chi$ is ramified over a
+cusp $P$ exactly when $\chi(a_P)=-1$. The set of cusps is Galois-stable and this condition is invariant under Galois, so
+$B_\chi$ is Galois-stable. For $w=0$ the line $\overline M$ is the part of $\pi_*\cO_{X'}$ on which $G$ acts through
+$\chi$, which is $\cL_\chi$; so $x_0=[\cL_\chi]-\deg(\cL_\chi)[\infty]$ is the point $x_{0,\chi}$. The first four steps
+of this proof use of $n$ only that $I$ satisfies \eqref{gr:eq:H5}; for $w=0$ and $n=2$ the vector $I=0$ satisfies it,
+with $\mathfrak u=1$ and $\Sigma=e_\chi^{\otimes2}$. By \eqref{gr:eq:H8} the divisor of $\Sigma$ in $\cL_\chi^{\otimes2}$ has
+coefficient $-2k_P/e_P$ at $P$, which is $-1$ if $\chi(a_P)=-1$ and $0$ otherwise: it is $-B_\chi$. Hence
+$\cL_\chi^{\otimes2}\isom\cO(-B_\chi)$, $\deg(\cL_\chi)=-\deg(B_\chi)/2$, and \eqref{gr:eq:T2} is \eqref{gr:eq:B1}.
+
+On $Y_H$ the restriction of $\cL_\chi$ is $M_{0,\chi}$, so the class of $x_0$ in $E(N,H)$ is that of the label of
+$(0,\chi)$. The points of $T(N,H)$ with this class are the $x_0+y$, $y\in C(N,H)$. If the label is not zero, such a
+point has order two exactly when $2x_0+2y=0$; so one exists exactly when $2x_0\in2C(N,H)$, which by \eqref{gr:eq:B1} is
+\eqref{gr:eq:B2}.
+\end{proof}

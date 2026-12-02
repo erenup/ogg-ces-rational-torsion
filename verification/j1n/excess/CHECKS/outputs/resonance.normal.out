@@ -1,0 +1,14 @@
+133;4: Sylow log generator (1, 2); image order on characteristic-three fixed vectors=3.
+At precision 27=3|S| the total image has order one, hence so does the integral image.
+  oriented stratum (1, 0): integral image order 3
+  oriented stratum (-1, 0): integral image order 3
+  oriented stratum (0, 1): integral image order 1
+  oriented stratum (0, -1): integral image order 1
+  oriented stratum (1, 1): integral image order 1
+  oriented stratum (1, -1): integral image order 1
+  oriented stratum (-1, 1): integral image order 1
+  oriented stratum (-1, -1): integral image order 1
+  all orientations on (1, 0): integral image order 1
+  all orientations on (0, 1): integral image order 1
+  all orientations on (1, 1): integral image order 1
+133;trivial S: modular weight one exists, as does the integral singleton of weight one.

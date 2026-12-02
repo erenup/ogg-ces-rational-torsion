@@ -1,0 +1,5 @@
+N=195 H=8,14 cosets=2016 cusps=48 elliptic=0,0 cycles=337 products=98 rank=47
+  record=(0, 0, 2) character_order=1 all_cusps=True failed_prime_digit_cycle=[]
+  record=(0, 0, 1) character_order=1 all_cusps=True failed_prime_digit_cycle=[]
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+CONTROLLED REFUSAL: 195 outside/inside calibration

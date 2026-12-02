@@ -1,0 +1,10 @@
+# level 1729 primes [7, 13, 19] lengths of the 3-Sylows [3, 3, 9] subgroups 50 eligible 8
+# S of order 27 log generators [(2, 2, 8), (2, 1, 8)] |H| 432 index over X_0 3 sum of H 373464
+# S of order 27 log generators [(1, 2, 8), (1, 1, 8)] |H| 432 index over X_0 3 sum of H 373464
+# S of order 27 log generators [(2, 2, 8), (1, 2, 8)] |H| 432 index over X_0 3 sum of H 373464
+# S of order 27 log generators [(2, 1, 8), (1, 1, 8)] |H| 432 index over X_0 3 sum of H 373464
+# S of order 9 log generators [(2, 2, 8)] |H| 144 index over X_0 9 sum of H 124488
+# S of order 9 log generators [(1, 1, 8)] |H| 144 index over X_0 9 sum of H 124488
+# S of order 9 log generators [(2, 1, 8)] |H| 144 index over X_0 9 sum of H 124488
+# S of order 9 log generators [(1, 2, 8)] |H| 144 index over X_0 9 sum of H 124488
+# done

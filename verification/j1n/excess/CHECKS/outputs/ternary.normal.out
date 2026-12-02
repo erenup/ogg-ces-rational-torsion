@@ -1,0 +1,8 @@
+N 3485 generators with global sign [4, 6, 11, 13] |H| 1280 pair images [64, 160, 640] elliptic roots []
+relations (conductor, folded order, sign mask) [(5, 2, 16), (17, 8, 12), (41, 20, 28)] eligible 16 relations 8 |E2| 2 |2E2| 1 cosets [(0, 0), (1, 7)]
+proper two-prime rational binary orders [1, 1, 1]
+vertical chart divisors through 3485 basis width 15
+genus 749 cusps 16 orbits 9 Hecke 7 denominator 50158080
+log2(geometric,joint displacement,fixed,stable) (37, 9, 28, 28) fixed/stable 1
+socle preimage/stable 1
+label (1, 7) separator (modulus, zero-based dual chords and coefficients, phase mod 4) (2048, [(4, 586), (13, 356), (60, 412), (61, 1), (63, 715), (74, 2046), (75, 1775), (139, 2026), (162, 220), (291, 1137), (432, 77), (983, 1511)], 2)

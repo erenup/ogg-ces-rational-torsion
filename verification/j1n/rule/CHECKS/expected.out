@@ -1,0 +1,21 @@
+All 4446 groups, N=1..400: trivial 4379, C2 41, C3 26. Table SHA-256 4b6c7d5a84b7f6257ae2a5c0db9f83947af1e1b58e60b449b1d8be11402229d6
+Signed relations and open evaluations agree; all 93 nonzero classes separated, 10 with and 83 without a compact-kernel representative.
+Cusp widths, ambient character restrictions, power subgroups and binary rank factors checked.
+N=8, generators=3: detected carry
+N=17, generators=3: detected no-elliptic
+N=7, generators=2: detected no-elliptic
+N=35, generators=2: detected skip-cubic-local
+N=80, generators=3,13: detected skip-cusp
+All five mutations rejected; all five original inputs pass.
+N=3315, folded generators=47,242,268, deck order=16, E=(2, 2), proper image order=4
+N=1443, folded generators=20,50, deck order=72, E=(6,), proper image order=2
+N=50881, folded generators=83,366, deck order=64, E=(4,), proper image order=1
+True-subgroup and separate Sylow type sets agree at each level through 400.
+Least noncompact constant sign 80; binary class with no constant representative 85; cubic class 133; nonzero compact image 195.
+Least-level search up to 7081: 6674 sign-containing binary subgroups evaluated; impossible remaining types excluded arithmetically.
+First E=(2,): N=80, folded generators=3,13, compact image order=1
+First E=(3,): N=133, folded generators=4, compact image order=1
+First E=(4,): N=697, folded generators=3, compact image order=1
+First E=(6,): N=949, folded generators=33, compact image order=1
+First E=(2, 2): N=1040, folded generators=83,187,203, compact image order=2
+First E=(12,): N=7081, folded generators=44, compact image order=1

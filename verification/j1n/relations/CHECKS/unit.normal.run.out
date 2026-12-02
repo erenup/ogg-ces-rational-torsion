@@ -1,0 +1,6 @@
+N=85, <2>: effective order 8; no open branch; actual cyclic norm +1.
+Folded orbit lengths 2,4,4,8,8,8,8: odd total weight cannot be a coboundary.
+Explicit rational units certify order 2 and trivial restriction to <4> (index 2).
+Controls rejected: correct restricted exponents with opposite scalar; scalar 2 in cyclic norm.
+N=5 compact divisor need not be invariant; N=8 admits an odd exponent on the ordinary half-column.
+N=7, g=2: the raw 7Y period has sign -1; suppressing it makes the order-three norm -1.

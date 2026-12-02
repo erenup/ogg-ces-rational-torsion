@@ -1,0 +1,7 @@
+Control: unsaturated weights zero, saturated weight image order 3.
+N=133 primes=(7, 19) signed CRT generators=((3, 3),); compressed rank=107; |S|=9; elements nonzero everywhere=6; fixed rank=11; orbit Smith valuations={0: 10, 1: 1}; cubic weight image order=1
+N=7081 primes=(73, 97) signed CRT generators=((44, 44),); compressed rank=107; |S|=9; elements nonzero everywhere=6; fixed rank=11; orbit Smith valuations={0: 10, 1: 1}; cubic weight image order=1
+N=4921 primes=(7, 19, 37) signed CRT generators=((2, 4, 1), (1, 1, 10)); compressed rank=1943; |S|=27; elements nonzero everywhere=12; fixed rank=71; orbit Smith valuations={0: 68, 1: 3}; cubic weight image order=1
+N=14497 primes=(7, 19, 109) signed CRT generators=((2, 4, 3),); compressed rank=5831; |S|=27; elements nonzero everywhere=18; fixed rank=215; orbit Smith valuations={0: 211, 1: 3, 2: 1}; cubic weight image order=1
+N=121303 primes=(7, 13, 31, 43) signed CRT generators=((2, 1, 5, 6), (1, 3, 5, 36)); compressed rank=1295; |S|=9; elements nonzero everywhere=0; fixed rank=143; orbit Smith valuations={0: 128, 1: 15}; cubic weight image order=1
+N=4254727 primes=(19, 151, 1483) signed CRT generators=((4, 32, 38),); compressed rank=647; |S|=9; elements nonzero everywhere=6; fixed rank=71; orbit Smith valuations={0: 68, 1: 3}; cubic weight image order=1

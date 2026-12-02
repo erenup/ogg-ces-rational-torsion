@@ -1,0 +1,13 @@
+period test: 43 keyed binary rows; fixed/stable index 1
+REJECT fixed/stable count fails
+odd squarefree pairs through 400: {'groups': 281, 'cyclic unequal lift indices': 93, 'actual carries tested': 16, 'nontrivial rational excess': 6}
+named Sylow 85 (2,) (2, 1, 2, 2, ((-6, -36, -864), 0))
+named Sylow 697 (3,) (4, 1, 4, 4, ((-40, -292, -90720), 0))
+named Sylow 949 (33,) (2, 1, 2, 2, ((-42, -1036, -111888), 0))
+named Sylow 7081 (44,) (4, 1, 4, 4, ((-448, -1576, -9398592), 0))
+pure-sign test 1649 (105, 1165) (2, 2, 2, 2, ((-72, -1960, -338688), 0))
+PASS shifted grade origins at 1649: ((-72, -1176, -338688), 0)
+REJECT pure-axis sign fails
+PASS full character enumerator at 1649: ((8, 0), 6, 6, 2, True, 1)
+REJECT forbidden elliptic sign
+REJECT false equality of integral lift indices

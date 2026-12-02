@@ -1,0 +1,22 @@
+B=4 L=256 |G|=64 fixed_square_step=64 quadratic_rank=1
+B=5 L=2560 |G|=256 fixed_square_step=128 quadratic_rank=2
+B=6 L=432 |G|=72 fixed_square_step=36 quadratic_rank=2
+B=8 L=768 |G|=64 fixed_square_step=32 quadratic_rank=2
+B=9 L=648 |G|=36 fixed_square_step=18 quadratic_rank=2
+B=12 L=360 |G|=24 fixed_square_step=30 quadratic_rank=2
+B=15 L=675 |G|=45 fixed_square_step=45 quadratic_rank=0
+B=27 L=216 |G|=4 fixed_square_step=2 quadratic_rank=2
+B=48 L=288 |G|=6 fixed_square_step=6 quadratic_rank=1
+all 732 mixed pairs through L=200 plus 9 higher pairs: moments, actual signs, full signed H1 and inertia agree; sign ranks=[(0, 298), (1, 320), (2, 115), (3, 8)]
+All global orbit sums give zero fixed moment quotient at the same 741 pairs.
+all-orbit contrast B=1 L=5: fixed moment quotient (2,)
+all-orbit contrast B=1 L=7: fixed moment quotient (3,)
+all-orbit contrast B=3 L=21: fixed moment quotient (3,)
+all-orbit contrast B=1 L=12: fixed moment quotient ()
+B=4 L=28: multiplier 5 cycles (4,8,12), sign +1 instead of the required -1.
+REJECT B=4 L=8 halve-even: chosen orbit misses the local fixed square moment
+REJECT B=5 L=40 unfold-square: chosen orbit misses the local fixed square moment
+REJECT B=4 L=28 unanchor: collision of Vandermonde labels up to sign
+REJECT B=4 L=28 folded-unanchor: distinct unanchored orbit gives the wrong quadratic character
+REJECT B=5 L=40 skip-eight: unit signs do not separate the deck group modulo squares
+nonmixed contrast N=85 H=<-1,2>: excess [2]

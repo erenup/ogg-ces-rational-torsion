@@ -1,0 +1,15 @@
+survey prime, tested, level changed, nonzero, nonzero changed: 2 4446 1524 41 6
+signed Sylow transfers, prime, tested, subgroup changed: 2 4446 2667
+survey prime, tested, level changed, nonzero, nonzero changed: 3 1792 1029 26 10
+signed Sylow transfers, prime, tested, subgroup changed: 3 4446 3611
+fibre N M ell degree unit: 170 85 2 3 True
+fibre N M ell degree unit: 399 133 3 8 True
+fibre N M ell degree unit: 425 85 2 5 True
+fibre N M ell degree unit: 931 133 3 7 True
+fibre N M ell degree unit: 53599 133 3 17920 True
+fibre N M ell degree unit: 4921 133 3 456 False
+rejected: degree not a unit at this prime
+rejected: degree not a unit at this prime
+rejected: incorrect primitive-row degree
+fibre N M ell degree unit: 133 19 3 48 False
+rejected: surjectivity not certified

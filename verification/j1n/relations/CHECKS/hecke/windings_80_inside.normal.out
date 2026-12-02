@@ -1,0 +1,4 @@
+N=80 H=3,13 cosets=288 cusps=20 elliptic=0,0 cycles=49 products=59 rank=19
+  record=(0, 0, 1) character_order=12 all_cusps=True failed_prime_digit_cycle=[]
+  positive control: invariant orbit of 1, character_order=12, all_cusps=True
+CONTROLLED REFUSAL: a nonzero class is not separated from the geometric cusps

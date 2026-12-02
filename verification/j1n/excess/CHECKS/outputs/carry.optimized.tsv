@@ -1,0 +1,10 @@
+N	gens	signed_lift	unfolded_lift	carry_label	|orbit_chars|	|all_signed_chars|	unit_kernel	geometric_signed=rational	nonzero_excess_classes_excluded	(weight:signbits)
+85	2	2	2	(6, 0)	12	12	2	True	1	0:0,0:2,2:0,2:2,4:0,4:2,6:0,6:2,8:0,8:2,10:0,10:2
+85	3	2	2	(6, 0)	12	12	2	True	1	0:0,0:2,2:0,2:2,4:0,4:2,6:0,6:2,8:0,8:2,10:0,10:2
+133	4	3	6	(3, 1)	4	4	3	True	2	0:0,3:1,6:0,9:1
+697	3	4	4	(4, 0)	6	6	4	True	3	0:0,0:2,4:0,4:2,8:0,8:2
+949	33	6	6	(6, 0)	4	4	6	True	5	0:0,0:2,6:0,6:2
+7081	44	12	12	(0, 2)	2	2	12	True	11	0:0,0:2
+full signed-lift relation and Fourier phase checked on unsigned slots/generators: 21672
+planted loss of signed orientation: rejected
+planted missing even lift at the claimed prime: rejected

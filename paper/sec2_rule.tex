@@ -1,0 +1,319 @@
+\section{Main Theorem (b): the rule and the labels}\label{ru:sec:rule}
+
+Put $D=(\Z/N)^\times$.
+
+\begin{theorem}[Main Theorem (b)]\label{ru:thm:b}
+Let $N\ge1$ and $-1\in H\le(\Z/N)^\times$. $E(N,H)=0$ for $N\le5$. For $N\ge6$, with the integers $s$, $h$, $c$ of the
+rule (Section~\ref{ru:sec:rule}),
+\[ E(N,H)\isom(\Z/2)^{s-2h}\times(\Z/4)^h\times(\Z/3)^c, \]
+and $h,c\in\{0,1\}$, $s\ge2h$. Here $2^s$ is the order of the binary part and $h$ is the dimension of its subgroup of
+doubles; its number of cyclic factors is $s-h$. Thus $E(N,H)\ne0$ exactly when $s>0$ or $c=1$. For
+divisibility-ordered invariant factors, merge $3$ into the largest binary factor if both are present. In particular
+the exponent divides $12$. This is a formula for the quotient, not a splitting of the rational torsion group.
+\end{theorem}
+
+\begin{lemma}\label{ru:lem:kernel}
+The image in $E(N,H)$ of the kernel of $\pi^*\colon J_H(N)(\Q)\to J_1(N)(\Q)$ is the set of the classes of the constant
+cocycles $\chi\colon G\to\{\pm1\}$ that are trivial on the inertia group of every geometric point of $X'$, the cusps
+included. Here and below a character of $G$ is also regarded as a character of $H$ that is trivial on $-1$; when it is
+compared with the rule it is written additively, with values in $\Z/2$.
+\end{lemma}
+
+\begin{proof}
+Let a point of the kernel of $\pi^*$ be represented by a rational divisor $E$ of degree zero. Then $\pi^*E$ is a rational
+principal divisor, $\pi^*E=\divv(f)$ with $f\in\Q(X')^\times$, and \eqref{sq:eq:5} holds with the zero divisor in the place of the cusp divisor. The function
+$u_g=f/(gf)$ has trivial divisor on the compact curve, so it is a constant in $\Q^\times$; the action on constants is
+trivial, so $g\mapsto u_g$ is a homomorphism from the finite group $G$ to $\Q^\times$, hence has values $\pm1$. At every
+point $P$ the order of $f$ is the ramification index $e_P$ times a coefficient of $E$, so by \eqref{sq:eq:7} the character is
+trivial on $I_P$. Conversely let $\chi$ be such a character. Hilbert 90 gives $f$ with $f/(gf)=\chi(g)$; now $\divv(f)$
+is $G$-invariant on the whole compact curve, and \eqref{sq:eq:7} at every point shows that each coefficient is divisible
+by the ramification index. Hence $\divv(f)=\pi^*E$ for a unique divisor $E$ on $X_H(N)$, which is rational; its degree
+is $\deg(\divv f)/|G|=0$; and $\pi^*[E]=0$. Its cocycle is $\chi$.
+
+The inertia groups at the cusps are computed as follows. A nontrivial element of the stabilizer of a cusp in $\G_H$ is
+parabolic, so after a change of sign it has trace two; if its upper-left entry is $1+x$, the determinant gives
+$(1+x)(1-x)\equiv1$, that is $x^2\equiv0$, modulo $N$. Conversely if $x^2\equiv0$ modulo $N$, the matrix with rows
+$(1+x,-x^2/N)$, $(N,1-x)$ is parabolic, lies in $\G_0(N)$, and has upper-left entry $1+x$. So the union of the cusp
+inertia groups is the set of classes in $G$ of the residues $1+x$ in $H$ with $x^2\equiv0$ modulo $N$, and a sign
+character is trivial on every cusp inertia group exactly when it is trivial on this set.
+\end{proof}
+
+For $N\ge6$, the following test uses only residues in the true group $H$. Write $\F_p=\Z/p$ for a prime $p$, and
+$v_p(N)$ for the largest $n$ with $p^n\mid N$. All vector-space ranks below are over $\F_2$.
+
+\subsection{The cubic test}\label{ru:ss:cubic}
+Let $Z_2=\{a\in H:a^2+1=0\bmod N\}$ and $Z_3=\{a\in H:a^2+a+1=0\bmod N\}$. Set $c=1$ precisely when \emph{all} the
+following hold, and set $c=0$ otherwise:
+\begin{enumerate}
+\item $N$ is odd and $9\nmid N$;
+\item for every prime $p\mid N$, $p\ne3$, the image of $H$ in $\F_p^\times$ has order divisible by $3$;
+\item $Z_3$ is empty.
+\end{enumerate}
+
+\subsection{The binary ranks}\label{ru:ss:binary}
+Use the \emph{true} group in $V=H/H^2$, where $H^2=\{a^2:a\in H\}$, not the sign-folded group. Set $d=\dim V$,
+$L=\Hom(V,\F_2)$ and denote the vector of $a\in H$ by $\bar a$. Characters $\chi\in L$ are written additively on $H$:
+$\chi(a)=\chi(\bar a)$. For $D_0\mid N$ write $t_{D_0}=|\mathrm{im}(H\to(\Z/D_0)^\times/\langle-1\rangle)|$. Form one
+row $(t_i,\theta_i)$ for each odd prime $i=p\mid N$, and one for each $i=2^j$, $1\le j<v_2(N)$. There is \emph{no row
+for the top binary conductor}. The second coordinate is a character $H\to\F_2$, specified as follows:
+\begin{itemize}
+\item Odd $i=p$: $\theta_p(a)=0$ for $a^{t_p}=1\bmod p$, and $1$ for $-1\bmod p$.
+\item $i=2$: $t_2=1$, $\theta_2(a)=(a-1)/2\bmod 2$.
+\item $i=2^j\ge4$: read $a^{t_i}$ modulo $2i$; $\theta_i(a)=0$ for $1,i-1$, and $1$ for $-1,i+1$.
+\end{itemize}
+These are all the possible residues in each test. In particular every modulus used to define a binary character
+divides $N$.
+\begin{itemize}
+\item If $-1\notin H^2$ put $e=0$; otherwise put $e=1+\dim(\mathrm{im}(H[2]\to V))$, where $H[2]=\{a\in H:a^2=1\}$.
+Equivalently in the second case $Z_2$ is nonempty and $e=\mathrm{rank}\{(\bar a,1):a\in Z_2\}$ in $V\oplus\F_2$.
+\item Put $r=\mathrm{rank}\{(t_i\bmod 2,\theta_i)\}$ in $\F_2\oplus L$. If any $t_i$ is odd set $b=1$. If all are even
+put $b=\mathrm{rank}\{(t_i/2\bmod 2,\theta_i)\}-r$. Empty ranks are zero.
+\item Set $s=d+1-e-r-b$. Set $h=1$ precisely when $-1\notin H^2$ and $b=0$; otherwise $h=0$.
+\end{itemize}
+
+\subsection{Labels}\label{ru:ss:labels}
+Let $B$ consist of $(w,\chi)\in\Z/4\oplus L$ such that $\chi(-1)=w\bmod 2$; for each $a\in Z_2$ require $w$ even and
+$\chi(a)=w/2\bmod 2$. Put $R=\langle(t_i\bmod 4,\theta_i)\rangle\le B$. Labels for the group are
+$(B/R)\times(\Z/3)^c$. A label comes from the kernel of the pull-back (Lemma~\ref{ru:lem:kernel}) \emph{if and only
+if} its cubic coordinate is zero and its binary coset contains $(0,\chi)$ with
+\[ \chi(a)=0\text{ for every }a\in H\text{ such that }(a-1)^2=0\bmod N. \]
+This is an existence test for each coset, not a property of every torsion lift. For geometric elliptic points of order
+$j=2,3$ on $X_H(N)$, each $a\in Z_j$ gives $[D:H]$ such points, with inertia in $X_1(N)\to X_H(N)$ generated by the
+image of $a$ in $G$.
+
+\begin{proof}[Proof of Theorem~\ref{ru:thm:b}]
+\emph{Step 1: the starting point.} By Theorem~\ref{sq:thm:a} and Proposition~\ref{sq:prop:presentation}, $E(N,H)$ is the group
+of the classes in $H^1(G,\cO(Y')^\times)$ of the cocycles \eqref{sq:eq:13} that satisfy \eqref{sq:eq:16} at every elliptic
+element of $\G_H$; only the points of $Y'$ enter this test. The classes that come from the kernel of $\pi^*$ are described
+by Lemma~\ref{ru:lem:kernel}, where the inertia at the cusps enters as well. These are different tests.
+
+For $N\le5$ the curve $X_1(N)$ has genus zero, so $J_H(N)=0$ for every $H$ and $E(N,H)=0$; no torsion theorem is
+needed. Henceforth $N\ge6$.
+
+\emph{Step 2: remove the square coordinate without losing an index.} We use the notation of
+Proposition~\ref{sq:prop:presentation}. In Steps~2 to~7 the letters $b$, $c$, $d$ are entries of a matrix
+$\gamma=\mat{a}{b}{Nc}{d}$ of $\SL_2(\Z)$, as in that proposition, and not the integers of the rule. For such $\gamma$ write
+$\gamma_N=(a,Nb;c,d)$, and for $v\in\Pi$ put
+\[ W(v)=\sum_kv_k,\qquad Q_1(v)=\sum_kkv_k,\qquad Q(v)=\sum_kk^2v_k,\qquad L_a(v)=\sum_kv_k\lfloor ak/N\rfloor . \]
+So $\Lambda=\{v:W(v)\equiv0\bmod12,\ Q(v)\equiv0\bmod m\}$, and \eqref{sq:eq:12} reads, for \emph{all} integral $v$,
+\begin{equation}\label{ru:eq:1}
+W_v\circ\gamma=\kappa(\gamma_N)^{W(v)}\exp\bigl(\pi i[bQ_1(v)+abQ(v)/N+L_a(v)]\bigr)W_{av}.
+\end{equation}
+We use $W_v$ as a nowhere-zero analytic function for arbitrary integral $v$, \emph{not} as a rational unit in general.
+
+The action of an integer $a$ prime to $N$ on $\Pi$ leaves $W$ unchanged, and $Q(av)=a^2Q(v)\bmod m$: at even level the
+square of a lift is unchanged modulo $2N$ on adding $N$ or changing its sign. By
+Proposition~\ref{sq:prop:presentation}~(iii) the exponents of a unit cocycle are $v-gv$ for some $v\in\Pi$, determined
+up to $\Pi^G$, with $v-gv\in\Lambda$ for all $g$. Thus the residue $Q(v)$ is fixed under multiplication by every $a^2$,
+$a\in H$.
+
+We prove that the square residues of $\Pi^G$ equal the \emph{entire} fixed subgroup of $\Z/m$. For a prime power $D_0>1$
+dividing $N$, call the orbit of the index $N/D_0$ the \emph{pure orbit} of conductor $D_0$. For each $p^n\parallel N$
+take the pure orbit of conductor $p^n$, that is, the orbit of $k=N/p^n$, of size $t=t_{p^n}$ since its indices are the classes modulo sign of the local
+units in the image of $H$. At other primes dividing $m$ the squares of its indices vanish: even the extra binary digit is
+covered when the indices are divisible by the full $2^n$. Modulo the relevant primary modulus its square sum is a unit
+square times the sum of the squares of one representative for each element of the local image modulo sign.
+\begin{itemize}
+\item Odd $p$: if some $a^2\ne1\bmod p$, no nonzero square residue is fixed at $p$. Otherwise the local image modulo
+signs is a subgroup of the principal units. For a nontrivial image take a generator $a\equiv1\bmod p$, set
+$\alpha=v_p(a-1)<n$. The size is $t=p^{n-\alpha}$; the fixed subgroup modulo $p^n$ is $p^{n-\alpha}\Z/p^n$. The
+geometric sum $\sum_{i=0}^{t-1}a^{2i}$ has valuation $v_p(t)$, so the pure orbit spans it. If the image modulo sign is
+trivial the full primary group is fixed and the one square is a unit. The elementary facts used here follow by
+expanding $(1+p^\alpha y)^p$: its difference from one has valuation $\alpha+1$ if $p\nmid y$. In particular $1+p$
+generates the principal units, and telescoping the geometric sum proves its valuation.
+\item $p=2$: for $n=1,2$ the image modulo sign is trivial; every odd square is $1\bmod 2^{n+1}$. More generally if the
+image modulo sign is trivial then $a\equiv\pm1\bmod 2^n$, hence all of $\Z/2^{n+1}$ is fixed and a singleton suffices. Otherwise
+choose a generator $a\equiv1\bmod4$ of the image modulo sign, with $\alpha=v_2(a-1)\ge2$. Its order is $t=2^{n-\alpha}$,
+$v_2(a^2-1)=\alpha+1$, and the fixed subgroup is $t\Z/2^{n+1}$. The geometric sum of its first $t$ squared powers has
+valuation $v_2(t)$. Indeed $v_2(y^2-1)=v_2(y-1)+1$ for $y\equiv1\bmod4$; starting with $5$ also shows
+that the classes $1\bmod4$ form the cyclic group representing units modulo signs. The square of a representative modulo sign
+mod $2^n$ is unambiguous mod $2^{n+1}$.
+\end{itemize}
+
+Thus subtract an invariant vector from $v$ to make $Q(v)=0\bmod m$, with no condition on the weight subtracted. Let
+$\mathbf x=3e_1-3e_2+e_3$ be the vector of Remark~\ref{sq:rem:computation}. Exactly over the integers,
+$(W(\mathbf x),Q(\mathbf x),Q_1(\mathbf x))=(1,0,0)$. Now $v-w\mathbf x\in\Lambda$ for $w=W(v)\bmod12$; subtract its
+\emph{unit coboundary}, not just its exponent. Every class is now represented by a cocycle \eqref{sq:eq:13} with
+$v=w\mathbf x$, the signs yet to be determined.
+
+\emph{Step 3: the scalar is one character of the true group.} The map $\gamma\mapsto a\bmod N$ from $\G_H$ is onto $H$ with
+kernel $\G_1(N)$; passing to the effective action quotients by the global sign. The values of $\kappa$ on
+$T$, $S$ and the matrix $-1$ are $\zeta_{12},\zeta_{12}^{-3},-1$, where $\zeta_{12}=\exp(2\pi i/12)$.
+
+For $v=w\mathbf x$, define on lifts
+\begin{equation}\label{ru:eq:2}
+u_\gamma=(-1)^{\chi(a)}\kappa(\gamma_N)^wW_v/(W_v\circ\gamma).
+\end{equation}
+Without the $\chi$ factor this is a cocycle on lifts (precomposition is a right action; the deck quotient is abelian).
+Explicitly, put $\xi(\gamma)=\kappa(\gamma_N)^wW_v/(W_v\circ\gamma)$; since $\gamma\mapsto\kappa(\gamma_N)$ is a
+character and $W_v\circ(\gamma\delta)=(W_v\circ\gamma)\circ\delta$, one has
+$\xi(\gamma\delta)=\xi(\delta)\cdot(\xi(\gamma)\circ\delta)$. By \eqref{ru:eq:1} its values are the signs $(-1)^{L_a(v)}$
+times $W_{v-av}\in\cO(Y')^\times$. Since $Q_1(v)=Q(v)=0$ \emph{exactly}, $L_{a+N}(v)=L_a(v)$; for $a=1\bmod N$ it
+vanishes. Thus it factors through $H$; as $H$ is abelian, the identity
+$\xi(\gamma\delta)=\xi(\delta)\cdot(\xi(\gamma)\circ\delta)$ is then the cocycle identity for the action of $H$ on
+$\cO(Y')^\times$. On the matrix $-1$ its value is $(-1)^w$, so \eqref{ru:eq:2} descends to $G$ exactly when $\chi(-1)=w\bmod2$.
+Conversely any normalized cocycle divided by the untwisted expression on lifts is a constant rational character of $H$
+(the unit exponents cancel); finiteness makes it a sign. This proves surjectivity of the weight/sign parametrization.
+Changing $w$ by $12$ changes \eqref{ru:eq:2} by a rational unit coboundary.
+
+Its exact kernel, before the open inertia tests, is particularly useful. For a vector $I\in\Pi^G$ with $Q(I)=0\bmod m$, define $\sigma_I$ by
+\begin{equation}\label{ru:eq:3}
+W_I\circ\gamma=\kappa(\gamma_N)^{W(I)}(-1)^{\sigma_I(a)}W_I.
+\end{equation}
+This is a well-defined character of $H$: apply \eqref{ru:eq:2} without $\chi$ to $W(I)\mathbf x$, divide by the coboundary of
+the unit $W_{W(I)\mathbf x-I}$, whose exponent lies in $\Lambda$, and use invariance of $I$. The relations on pairs are \emph{exactly}
+$(W(I)\bmod12,\sigma_I)$ for these $I$. In one direction use that same coboundary. Conversely, if \eqref{ru:eq:2} is the
+coboundary of a rational unit $W_\lambda$, equality of exponents forces $I=w\mathbf x-\lambda$ invariant, and comparing the
+functions in \eqref{ru:eq:2} gives \eqref{ru:eq:3} with $\sigma_I=\chi$; $Q(I)=0\bmod m$. This argument keeps both the
+linearization and the integral lattice.
+
+\emph{Step 4: elliptic and cuspidal evaluation.} An elliptic element $\gamma$ of $\G_H$ with fixed point $z_0$ makes the
+ratio of functions in \eqref{ru:eq:2} equal to one at $z_0$. Thus the evaluation is
+$(-1)^{\chi(a)}\kappa(\gamma_N)^w$, also for each conjugate of $\gamma$; no independent choice of signs on different
+fibres is allowed. Indeed \eqref{ru:eq:1} and \eqref{ru:eq:2} hold for every $\gamma\in\G_H$, in particular for every
+elliptic element; and $\kappa$ is a character of $\SL_2(\Z)$, so $\kappa(\gamma')^2=\kappa(-1)=-1$ for every element
+$\gamma'$ of order four. The order-two test is therefore the same at all $[D:H]$ points with a given residue. By the
+classification of the stabilizers \cite[VII, \S1.2, Theorem~1(3), p.~78]{Serre}, for $\gamma$ of trace zero
+$\kappa(\gamma_N)=\pm i$, and for $\gamma$ of trace $-1$ the value $\kappa(\gamma_N)$ is a primitive cube root of unity
+(use $S$, $ST$ and the value on the matrix $-1$). The divisibility of the lower-left entry in $\G_H$ gives
+$a^2-\mathrm{tr}(\gamma)a+1=0\bmod N$. Conversely each such root gives the elliptic element $\gamma$ with
+$\gamma_N=(a,a(\mathrm{tr}-a)-1;1,\mathrm{tr}-a)$ of the stated trace. At order two one needs $w$ even and
+$\chi(a)=w/2\bmod2$. At order three $a^3=1$, so $\chi(a)=0$ automatically; one needs $3\mid w$.
+
+By Proposition~\ref{sq:prop:presentation}~(iv) and its proof, above the elliptic point of $X_0(N)$ given by a root $a$
+there are $[D:H]$ elliptic points of $X_H(N)$ if $a\in H$ and none otherwise, and the inertia group of the points of $Y'$
+above them is generated by the class of $a$.
+
+The inertia at the cusps enters only for the classes that come from the kernel of $\pi^*$. By the proof of
+Lemma~\ref{ru:lem:kernel}, a sign character $\chi$ with $\chi(-1)=0$ is trivial on it exactly when it vanishes on the
+residues $a\in H$ with $(a-1)^2=0\bmod N$, that is, with $a=1\bmod\prod_{p^n\parallel N}p^{\lceil n/2\rceil}$.
+
+\emph{Step 5: evaluate the sign of an orbit norm.} The group of pairs has exponent dividing $12$. Its binary projection retains
+$(W\bmod4,\chi)$; its cubic projection retains $W\bmod3$. Projections of the subgroup of relations of
+Step~3 are the actual primary subgroups (multiply by $9$ and $4$, respectively). We first compute the binary
+projection.
+
+For a prescribed element of $H$ choose an \emph{odd} integer lift $a$, take $d$ its inverse mod $2N$ and
+$b=(ad-1)/N$, which is even, and $\gamma=\mat{a}{b}{N}{d}$, as in Proposition~\ref{sq:prop:presentation}~(iii). In
+\eqref{ru:eq:1} the first two terms in brackets are even for $I\in\Pi^G$ with $N\mid Q(I)$. Thus
+$\sigma_I(a)=L_a(I)\bmod2$. This permits us to compute the floor sums one orbit at a time, although
+the separate orbit indicators need not have zero square moment. Any sign assigned to a single top binary orbit will be
+used on these chosen integer lifts only.
+
+Fix an orbit $O$ of indices of conductor $D_0=N/\gcd(k,N)>1$ and size $t=t_{D_0}$. Divide out
+$N/D_0$ from the indices. The remaining positive integers $\ell\le D_0/2$ are units mod $D_0$, forming a coset
+of the image of $H$ in the units modulo sign. For multiplication by $a$ write
+\[ a\ell=\eps_\ell\ell'+D_0x_\ell,\qquad\eps_\ell\in\{\pm1\}, \]
+with $\ell\mapsto\ell'$ a permutation.
+
+Choose $\eps=+1$ at conductor $2$. The floor contribution is $x_\ell-1_{\eps_\ell=-1}$. The multiplicative sign of this orbit
+is therefore $\prod\eps_\ell\cdot(-1)^{\sum x_\ell}$.
+\begin{itemize}
+\item If $D_0$ is odd, reduction mod $2$ of the sum of the displayed identities shows $\sum x_\ell$ even (the lift $a$ is
+odd). Taking products mod $D_0$ gives $a^t=\prod\eps_\ell\bmod D_0$. For \emph{any} odd $p\mid D_0$, reduction to $p$
+distinguishes the two signs and $t_p\mid t$. The orbit row $(t\bmod4,\text{floor sign})$ is exactly $t/t_p$ times
+$(t_p,\theta_p)$.
+\item Suppose $D_0$ even. All $\ell$ are odd, so $a\ell\equiv\eps_\ell\ell'(1+D_0x_\ell)\bmod2D_0$. Taking products gives
+\begin{equation}\label{ru:eq:4}
+a^t\equiv\Bigl(\prod\eps_\ell\Bigr)\Bigl(1+D_0\sum x_\ell\Bigr)\pmod{2D_0}.
+\end{equation}
+If $v_2(D_0)=1$, reduction mod $4$ gives precisely the multiplicative floor sign, since
+$1+D_0x\equiv(-1)^x\bmod4$. Thus the orbit row is $t(1,\theta_2)$ on the chosen lift, including
+$D_0=2$ itself. If $v_2(D_0)=j\ge2$, reduce \eqref{ru:eq:4} mod $2^{j+1}$. The four residues
+$1,-1,1+2^j,-1+2^j$ distinguish the two signs in \eqref{ru:eq:4}; the resulting floor sign is positive on $1,2^j-1$ and
+negative on $-1,2^j+1$. This sign map on the four residues is a homomorphism: they are generated by $-1$ and $1+2^j$,
+each sent to minus. Consequently the orbit row is $t/t_{2^j}$ times the row for pure conductor $2^j$. The same
+computation with $t_{2^j}$ defines that row, as $a^{t_{2^j}}=\pm1\bmod2^j$.
+\end{itemize}
+
+This is a transfer on the local image \emph{modulo sign}. For each listed (non-top) binary conductor it is a character
+on $H$, since $2^{j+1}\mid N$. Odd prime rows are characters by multiplicativity of the power. It remains to impose
+$Q(I)=0\bmod m$: treating every orbit in \eqref{ru:eq:4} as an available relation would be incorrect.
+
+\emph{Step 6: why the top binary conductor is omitted, and every listed row is attained.} All odd primary obstructions to
+$Q=0\bmod m$ can be cleared for a binary row by multiplying its invariant vector by an integer $k_0\equiv1\bmod4$,
+$k_0\equiv0\bmod(\text{odd part of }m)$. Weight mod $4$ and floor signs are unchanged. Thus if $N$ is odd all odd-prime
+rows are available (take their pure orbits), and all rows are generated by them by Step~5. For $N$ even
+write $2^n\parallel N$.
+
+At $n=1$ every odd index has square $1\bmod4$, and every even index has square $0\bmod4$. The odd
+indices are exactly the orbits whose conductor contains the top $2$. Their rows by Step~5 total a multiple of
+$(1,\theta_2)$ with coefficient equal to their total weight. That coefficient is $0\bmod4$ for $Q=0\bmod4$, so their
+entire binary relation is zero, independent of the lift defining $\theta_2$. Odd-prime pure orbits have even indices and
+remain available.
+
+Take $n\ge2$. Write $t=t_{2^n}=2^\beta$ and call the formal row for pure conductor $2^n$ on chosen lifts
+$A_n$. For an orbit $O$ with top conductor, of size $t_O$, the map reducing odd indices to signed units mod
+$2^n$ has image a translate of the pure local orbit, each fibre of size $t_O/t$. The square modulo $2^{n+1}$ is constant
+on each fibre. By the geometric sum in Step~2 the pure local square sum is $t$ times an odd integer;
+translation multiplies it by an odd square. Hence
+\begin{equation}\label{ru:eq:5}
+Q(1_O)/t\equiv t_O/t\pmod2\quad\text{for every top orbit.}
+\end{equation}
+In particular the pure top square spans $t\Z/2^{n+1}$. At lower conductor $v_2(D_0)=j$, $1\le j<n$, the
+index has valuation $n-j$. After division by $2^{n-j}$ the reduced signed units mod $2^j$ again
+describe a translate of the pure image with equal fibre sizes. By the same square-sum argument their squared sum is
+divisible by $t_{2^j}$ (this assertion needs only divisibility, not equality). Thus
+\begin{equation}\label{ru:eq:6}
+v_2(Q(1_O))\ge2(n-j)+v_2(t_{2^j})\ge\beta+1.
+\end{equation}
+For the last inequality reduction of the group modulo sign from $2^n$ to $2^j$ has kernel order at most $2^{n-j}$.
+Odd-conductor indices are divisible by $2^n$ and give zero square mod $2^{n+1}$. It follows from
+\eqref{ru:eq:5}--\eqref{ru:eq:6} that for an invariant $I$ passing the square test, the sum of all top row multiples
+$(t_O/t)A_n$, with their coefficients in $I$, has \emph{even} total coefficient of $A_n$.
+
+If $\beta\ge1$, $2A_n=(2t\bmod4,0)=0$; if $\beta=0$, $2A_n=(2,0)=2(1,\theta_2)$ and the conductor-two row is on the lower list.
+This proves that every permitted binary relation lies in the proposed row span. In particular we have not assumed $A_n$
+is a character on $H$.
+
+For the reverse inclusion, start with any pure lower row. Cancel its binary square by a multiple of the pure top orbit,
+which can always be done by its primitivity. If $\beta\ge1$, the top multiplier is even --- the pure top square has
+valuation exactly $\beta$, and by \eqref{ru:eq:6} the lower square has valuation at least $\beta+1$ --- and its binary row is
+zero. If $\beta=0$, every lower index is even, so its square sum is divisible by $4$; the top square is odd
+and the multiplier can be chosen divisible by $4$ (also for $n=2$). Again the correction changes no row. Odd-prime pure
+orbits at even level already have zero binary square. Finally apply the multiplier $k_0$ to clear all odd parts.
+Every listed row is therefore the projection of an \emph{actual} relation with zero full square moment. This proves the
+binary relation formula in both directions, without saturation or a rational change of basis.
+
+\emph{Step 7: cubic projection.} Signs vanish on projection to $3$; before elliptic evaluation the numerator is all of $\Z/3$
+(take total weight $4$ and trivial sign). The relation subgroup is the weights modulo $3$ of invariant vectors with
+$Q=0\bmod m$.
+\begin{itemize}
+\item If $N$ is even, the singleton $k=N/2$ has weight one. Multiplying it by $2^{v_2(N)+1}$ clears its possible binary
+square and preserves nonzero weight mod $3$; every odd primary square already vanishes.
+\item If $9\mid N$, the singleton $k=N/3$ has square divisible by the entire $3$-part ($2(n-1)\ge n$ for
+$n=v_3(N)\ge2$); squares at other primes also vanish, including the extra binary digit if present. It has weight one.
+\item If some $p\mid N$, $p\ne2,3$, has $3\nmid t_p$, the pure conductor-$p$ orbit has weight $t_p$; multiplying by
+$p^{v_p(N)}$ clears its remaining square without killing this weight mod $3$.
+\end{itemize}
+
+Otherwise $N$ is odd, $9\nmid N$, and $3\mid t_p$ at each $p\mid N$ other than $3$. Every orbit whose conductor contains
+one such $p$ has size divisible by $3$. If $3\nmid N$ these are all orbits. If $3\parallel N$, the only other possible
+conductor is $3$. Each index of that conductor is a $3$-unit, and its square mod $3$ equals one. On
+every other orbit square mod $3$ is constant (unit or zero), so the orbit contributes zero square \emph{and} weight mod
+$3$. For any total $I$ with $Q(I)=0$, its contribution from conductor $3$ has weight zero mod $3$ as well. The cubic
+weight therefore survives precisely in the stated arithmetic cases, subject only to the elliptic $Z_3$ test of
+Step~4. No class of order three comes from the kernel of $\pi^*$.
+
+\emph{Step 8: read off the group.} Here $b$ and $d$ are again the integers of the rule. After Step~4 the binary numerator is exactly $B$ in
+Section~\ref{ru:ss:labels}, and Steps~5 and~6 show its denominator is $R$. If $Z_2$ is empty, every one of the
+$2^d$ characters has two compatible weights; otherwise put $w=2w'$, solve $\chi(-1)=0$, $\chi(a)=w'$ on
+$L\oplus\F_2$. Thus $\log_2|B|=d+1-e$. Project $R$ to weight parity and character. Its image has dimension $r$; the only
+possible nontrivial kernel element is $(2,0)$. If one weight is odd its double supplies this element. If all are even,
+$R$ is elementary and keeping the extra bit $t_i/2\bmod2$ instead increases the rank exactly by $b$. Hence
+$\log_2|R|=r+b$, with $b$ the indicator of $(2,0)\in R$. An odd weight exists in $B$ exactly if there are no order-two
+roots and the vector of $-1$ in $H/H^2$ is nonzero. Doubling $B/R$ is then nontrivial only if $(2,0)\notin R$; it has
+order at most two. Thus there is exactly $h$ factor of order four and the remaining $s-2h$ factors have order two.
+Together with Step~7 this proves the claimed invariant factors and nonvanishing criterion.
+
+To see the root-free rank expression, $Z_2$ is empty exactly when $-1\notin H^2$ (the square map on the abelian group is
+a homomorphism). Otherwise $\overline{-1}=0$ and $Z_2=a_0H[2]$ for any one root $a_0$. Subtracting the single row
+$(\bar a_0,1)$ from the other rows shows $e=1+\dim(\mathrm{im}(H[2]\to V))$.
+\end{proof}
+
+\begin{proof}[Proof of the test in Section~\ref{ru:ss:labels}]
+The weight of a label $((w,\chi),u)$ is $9w+4u\bmod12$, where $u=0$ if the cubic part is absent. By
+Lemma~\ref{ru:lem:kernel} a class that comes from the kernel of $\pi^*$ is the class of a constant sign cocycle, so its
+label has a representative of weight zero; conversely, for such a representative Lemma~\ref{ru:lem:kernel} and Step~4 of
+the proof of Theorem~\ref{ru:thm:b} give precisely the test of Section~\ref{ru:ss:labels}.
+\end{proof}

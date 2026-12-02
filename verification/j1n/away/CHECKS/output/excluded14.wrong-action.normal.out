@@ -1,0 +1,4 @@
+Phi_7 basis 1,z,...,z^5: delta = (1, 2, 2, 0, 2, 0) ; delta^2=-7, conjugate=-delta
+8*x = (4, 2, 2, 0, 2, 0) ; 16*y = (-12, -2, -2, 0, -2, 0) ; nonreal affine point of order 2
+primitive-column orbits = 12 ; coefficient kernel = [1] ; conjugation fixes 6
+REFUSED: coefficient action does not fix every geometric cusp

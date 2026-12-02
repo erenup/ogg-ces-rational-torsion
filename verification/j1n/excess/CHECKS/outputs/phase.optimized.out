@@ -1,0 +1,10 @@
+binary 80 on [-1,*gens] [3, 13] same weight: (0, 0) trivial; (0, 2) nontrivial; relations [(2, 1, 3), (4, 1, 5), (5, 2, 6), (8, 2, 6)]
+binary 195 on [-1,*gens] [8, 47] same weight: (0, 0) trivial; (0, 2) nontrivial; relations [(3, 1, 7), (5, 2, 6), (13, 2, 6)]
+80 and its control: same true H modulo rad(80)=10, E2 orders (2, 1)
+literal dyadic slot at p=2: empty-support relation has augmentation 1 mod 2; not well defined
+p=5: signed vertical h norm is two unsigned slots, raw weight 0; binary T^5 phase zeta12^9 has order 4
+COMMON 80 [3, 13] ell 2 T 7 den 336 C,W,|F[ell]| 512 512 1
+COMMON 85 [2] ell 2 T 7 den 212160 C,W,|F[ell]| 2048 2048 1
+COMMON 133 [4] ell 3 T 11 den 4306537995480 C,W,|F[ell]| 27 27 1
+COMMON 195 [8, 47] ell 2 T 7 den 235959360 C,W,|F[ell]| 274877906944 274877906944 1
+free 1-mod-4 prime: all label classes transport bijectively; 25 pairs, with elliptic roots 5 without 20
