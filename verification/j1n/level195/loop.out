@@ -1,0 +1,3 @@
+M = [[506692876379, 156567976710], [-1879869533490, -580879232881]] = [[14, 15], [0, 14]] mod 195; 14 lies in <-1,187,181> but not in <-1,187>
+M = -(T^k1 S)(T^k2 S)...(T^k37 S) with k1,...,k37 = -1 -2 -2 -3 -2 -4 -2 -2 -2 -4 -2 -3 -3 -2 -2 -6 -3 -2 -3 -2 -4 -5 -2 -3 -5 -3 -2 -2 -3 -4 -2 -2 -6 -2 -2 -2 -4
+PASS windings 0 for all 98 orbit products along the loop from z to Mz; character of kernel <-1,187> = -1

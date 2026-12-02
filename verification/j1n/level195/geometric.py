@@ -1,4 +1,4 @@
-"""Geometric Siegel-unit periods vs. two specified diamond characters at 195."""
+"""Geometric Siegel-unit periods vs. two specified diamond characters at 195, and the cycle gamma_0 of the paper."""
 
 from collections import deque
 from math import gcd
@@ -192,7 +192,7 @@ def belongs(vector, basis):
 def main():
     need(len(argv) <= 2, 'unknown control')
     control = argv[1] if len(argv) == 2 else None
-    need(control in (None, '--bad-edge', '--flip-s', '--no-saturation', '--companion-as-target', '--missing-orbits'), 'unknown control')
+    need(control in (None, '--bad-edge', '--flip-s', '--no-saturation', '--companion-as-target', '--missing-orbits', '--wrong-cycle'), 'unknown control')
     names, cusps, cycles, chars = paths(control)
     if control == '--missing-orbits':
         cusps = [row[:20] for row in cusps]
@@ -220,6 +220,10 @@ def main():
     need(divisions+len(chosen) == extra and [other for _, _, other in basis] == [other for _, _, other in doubled], 'index-two scaling saturation')
     need(not belongs([(sign >> 1) & 1 for sign in chars], []), 'empty unit span accepted a nontrivial character')
     print('PASS doubled period columns give the same saturated space; empty span rejects known cusp character')
+    gamma = {115: 1, 138: 1, 143: 1, 198: 1, 273: 1, 91: -1, 165: 1 if control == '--wrong-cycle' else -1}
+    need(not any(sum(coef*cycles[pos][col] for pos, coef in gamma.items()) for col in range(len(names))), 'cycle windings')
+    need(sum(chars[pos] & 1 for pos in gamma) % 2 == 1, 'cycle character')
+    print('PASS cycle c115+c138+c143+c198+c273-c91-c165: windings 0 for all', len(names), 'orbit products; character of kernel <-1,187> = -1')
 
 
 if __name__ == '__main__':

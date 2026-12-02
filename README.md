@@ -105,6 +105,7 @@ python3 -I verification/j1n/check_cuspidal_table.py --controls
 python3 -I verification/j1n/check_index_matrices.py
 python3 -I verification/j1n/level195/geometric.py
 python3 -I verification/j1n/level195/characters.py
+python3 -I verification/j1n/level195/loop.py
 python3 -I verification/j1n/level195/replay.py
 ```
 

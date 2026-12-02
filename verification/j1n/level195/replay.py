@@ -1,4 +1,4 @@
-"""Replay both certificates and require the intended rejection of each mutation."""
+"""Replay the three certificates and require the intended rejection of each mutation."""
 
 from pathlib import Path
 from subprocess import run
@@ -9,8 +9,9 @@ def main():
     directory = Path(__file__).resolve().parent
     controls = {'geometric': [('bad-edge', 'S relation'), ('flip-s', 'R relation'),
                               ('no-saturation', 'independent known cuspidal character'), ('companion-as-target', 'character separation'),
-                              ('missing-orbits', 'incomplete geometric divisor span')],
-                'characters': [('wrong-sign', 'unit sign'), ('omit-ramification', 'exhaustive signed step list')]}
+                              ('missing-orbits', 'incomplete geometric divisor span'), ('wrong-cycle', 'cycle windings')],
+                'characters': [('wrong-sign', 'unit sign'), ('omit-ramification', 'exhaustive signed step list')],
+                'loop': [('wrong-matrix', 'loop windings'), ('companion-as-target', 'loop character')]}
     for name, changes in controls.items():
         expected = (directory/(name+'.out')).read_bytes()
         for flags in (['-I'], ['-I', '-O']):
