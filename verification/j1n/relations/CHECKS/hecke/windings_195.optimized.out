@@ -1,0 +1,6 @@
+N=195 H=8,14 cosets=2016 cusps=48 elliptic=0,0 cycles=337 products=98 rank=47
+  record=(0, 0, 2) character_order=2 all_cusps=False failed_prime_digit_cycle=[(2, 1, 50)]
+    separator mod 2: 1:1 5:1 6:1 7:1 8:1 11:1 14:1 16:1 17:1 19:1 20:1 21:1 28:1 30:1 31:1 33:1 35:1 37:1 39:1 40:1 43:1 45:1 46:1 48:1 49:1 50:1 => 1
+  record=(0, 0, 1) character_order=2 all_cusps=True failed_prime_digit_cycle=[]
+  positive control: invariant orbit of 1, character_order=3, all_cusps=True
+PASS rows=1 (195, when included, is the outside/inside control)

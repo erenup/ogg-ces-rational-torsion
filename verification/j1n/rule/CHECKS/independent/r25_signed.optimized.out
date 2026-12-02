@@ -1,0 +1,26 @@
+N=1..400: 4446 groups; [((), 4379), ((2,), 41), ((3,), 26)]; disagreements=0; noncompact/compact labels=[83, 10]
+Geometric elliptic lifts (nonidentity covers)=[13750, 7922]; rows changed by open evaluations=732
+N=1..1040 (inclusive), no level or subgroup sieve: 20533 groups; first exact types=[((), 1), ((2,), 80), ((2, 2), 1040), ((3,), 133), ((4,), 697), ((6,), 949)]
+comparison table SHA256 4b6c7d5a84b7f6257ae2a5c0db9f83947af1e1b58e60b449b1d8be11402229d6
+witness 697 (3,): E=4, compact=1, |G|=16, elliptic=(0, 0)
+witness 949 (33,): E=6, compact=1, |G|=72, elliptic=(0, 0)
+witness 1040 (83, 187, 203): E=2x2, compact=2, |G|=16, elliptic=(0, 0)
+witness 7081 (44,): E=12, compact=1, |G|=144, elliptic=(0, 0)
+clause 512 (5,): E=1, compact=1, |G|=128, elliptic=(0, 0)
+clause 625 (2,): E=1, compact=1, |G|=250, elliptic=(2, 0)
+clause 729 (2,): E=1, compact=1, |G|=243, elliptic=(0, 0)
+clause 1197 (10,): E=1, compact=1, |G|=18, elliptic=(0, 0)
+clause 399 (4,): E=3, compact=1, |G|=9, elliptic=(0, 0)
+clause 35 (2,): E=1, compact=1, |G|=12, elliptic=(0, 0)
+clause 17 (3,): E=1, compact=1, |G|=8, elliptic=(2, 0)
+clause 7 (2,): E=1, compact=1, |G|=3, elliptic=(0, 2)
+clause 1280 (3, 13): E=2, compact=2, |G|=128, elliptic=(0, 0)
+clause 1394 (3,): E=4, compact=1, |G|=16, elliptic=(0, 0)
+clause 464 (17,): E=1, compact=1, |G|=4, elliptic=(0, 0)
+clause 45 (4,): E=1, compact=1, |G|=6, elliptic=(0, 0)
+16 external pairs compared class-by-class; disagreements=0
+REJECT ignore-open at 7 (2,)
+REJECT ignore-open at 17 (3,)
+REJECT omitted cusp inertia at 80
+REJECT stripped invariant-unit signs at 195
+REJECT planted projective flag at 80

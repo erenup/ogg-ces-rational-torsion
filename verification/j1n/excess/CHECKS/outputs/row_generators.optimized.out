@@ -1,0 +1,8 @@
+A: n=176149 primes=(19, 73, 127) least primitive roots=(2, 5, 3) lengths=(9, 9, 9) log generators=((1, 1, 3), (0, 3, 0)) CRT residues=((17, 37, 19), (1, 64, 1)) (+global sign)
+B: n=1932091 primes=(7, 19, 73, 199) least primitive roots=(3, 2, 5, 3) lengths=(3, 9, 9, 9) log generators=((0, 1, 1, 1), (1, 0, 3, -3)) CRT residues=((1, 17, 37, 180), (4, 1, 64, 92)) (+global sign)
+C: n=10621 primes=(13, 19, 43) least primitive roots=(2, 2, 3) lengths=(3, 9, 3) log generators=((1, 1, 0), (0, 0, 1)) CRT residues=((3, 17, 1), (1, 1, 6)) (+global sign)
+D: n=25988112640387 primes=(73, 1801, 11251, 17569) least primitive roots=(5, 11, 13, 11) lengths=(9, 9, 9, 9) log generators=((1, 0, 1, 1), (0, 1, 1, -1)) CRT residues=((37, 1, 4953, 7498), (1, 1789, 4953, 16456)) (+global sign); integers modulo n=(2017542781149, 7034534325066)
+D: |S|=81; each of the four projections is onto Z/9; no element has all coordinates of exact order 3; each prime is a cube and not a ninth power modulo each of the others (12 ordered pairs).
+E: n=647881 primes=(13, 19, 43, 61) least primitive roots=(2, 2, 3, 2) lengths=(3, 9, 3, 3) log generators=((1, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)) CRT residues=((3, 17, 1, 1), (1, 1, 6, 1), (1, 1, 1, 13)) (+global sign)
+E: the first generator is that of C with 1 at 61; the axes at 43 and at 61 are those printed by transfer_four.py.
+PASS five keys

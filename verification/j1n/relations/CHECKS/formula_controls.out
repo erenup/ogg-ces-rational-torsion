@@ -1,0 +1,4 @@
+REJECT unsigned: level 195 two package signs
+REJECT no-inertia: full endpoint N=5
+REJECT flat-elliptic-multiplier: full endpoint N=7
+REJECT rational-cusps-only: stable degrees versus cusp cycles

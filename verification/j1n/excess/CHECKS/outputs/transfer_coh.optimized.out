@@ -1,0 +1,4 @@
+C: H at 10621 has order 54. At 247, H=<−1,55> has order 18; axis kernel=3, degree=616, both rational cubic tests pass.
+247: genus=257; cusps=48; Hecke=7; period denominator=77820140489934468964579002976258800; index P=117821969551950609721863351533796714543014901199321471350239484826182032160000000000000; rank coboundaries=32; local divisors=[(2, []), (3, [])].
+C: H1(Gamma,P_H)=0: direct period/coboundary result downstairs, prime-to-3 transfer upstairs; the signed 2-Sylow is just global sign.
+Control: swap on the index-four congruence lattice gives H1=C2.

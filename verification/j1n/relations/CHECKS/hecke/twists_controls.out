@@ -1,0 +1,3 @@
+REJECT 170 trivial: witness does not have the indicated order modulo geometric cusps
+REJECT 133 boundary: unstable integral residue lift
+REJECT 170 galois: inconsistent embedded primary groups

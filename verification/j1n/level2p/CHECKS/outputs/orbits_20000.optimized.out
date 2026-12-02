@@ -1,0 +1,10 @@
+p=7 points_k1=0 points_k3=2 order_of_sp_c=2 n=2
+p=23 points_k1=2 points_k3=0 order_of_sp_c=2 n=22
+p=31 points_k1=2 points_k3=2 order_of_sp_c=8 n=40
+p=47 points_k1=4 points_k3=0 order_of_sp_c=4 n=92
+p=71 points_k1=6 points_k3=0 order_of_sp_c=6 n=210
+p=79 points_k1=6 points_k3=2 order_of_sp_c=20 n=260
+p=5903 points_k1=492 points_k3=0 order_of_sp_c=492 n=1451892
+p=13327 points_k1=1110 points_k3=2 order_of_sp_c=3332 n=7400372
+primes_checked=565 below 20000
+STATUS=ALL_HOLD

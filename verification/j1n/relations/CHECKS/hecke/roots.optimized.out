@@ -1,0 +1,6 @@
+  witness weight=0 signs=(0, 0, 1) coset=(2, 1, 1, 1) relative_order=2
+N=80 ell=2 C=512 U=16384 U/C=[4, 2, 2, 2] rational_cosets=[(0, 0, 0, 0), (2, 1, 1, 1)] rejected_by_multiple=[(1, 14), (2, 16)] J(Q)_primary=1024 factors=[8, 8, 16]
+  witness weight=1 signs=(1, 0) coset=(1, 0, 0, 0, 0, 1, 0) relative_order=2
+N=85 ell=2 C=2048 U=262144 U/C=[2, 2, 2, 2, 2, 2, 2] rational_cosets=[(0, 0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 1, 0)] rejected_by_multiple=[(1, 126)] J(Q)_primary=4096 factors=[2, 2, 2, 2, 8, 32]
+  witness weight=1 signs=(1, 1) coset=(1,) relative_order=3
+N=133 ell=3 C=27 U=81 U/C=[3] rational_cosets=[(0,), (1,), (2,)] rejected_by_multiple=[] J(Q)_primary=81 factors=[3, 27]

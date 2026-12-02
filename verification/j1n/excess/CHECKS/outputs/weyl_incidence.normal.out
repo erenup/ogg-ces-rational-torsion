@@ -1,0 +1,31 @@
+N	generators	|H|	local_folded_orders	common_quotient_order	geometric_exclusion
+133	3	18	3,9	3	Weyl + principal lattice
+133	4	18	3,9	3	Weyl + principal lattice
+133	2	36	3,9	3	Weyl + principal lattice
+133	17	36	3,9	3	Weyl + principal lattice
+247	9	18	3,9	3	Weyl + principal lattice
+247	10	18	3,9	3	Weyl + principal lattice
+247	3	36	3,9	3	Weyl + principal lattice
+247	17	36	3,9	3	Weyl + principal lattice
+247	2	72	6,9	3	Weyl + principal lattice
+247	15	72	6,9	3	Weyl + principal lattice
+259	3	18	3,9	3	Weyl + principal lattice
+259	40	18	3,9	3	Weyl + principal lattice
+259	4	36	3,9	3	Weyl + principal lattice
+259	25	36	3,9	3	Weyl + principal lattice
+259	2	72	3,18	3	Weyl + principal lattice
+259	5	72	3,18	3	Weyl + principal lattice
+399	4	18	1,3,9	-	in-level; principal lattice
+399	59	18	1,3,9	-	in-level; principal lattice
+399	2	36	1,3,9	-	in-level; principal lattice
+399	5	36	1,3,9	-	in-level; principal lattice
+399	10	36	1,3,9	-	in-level; principal lattice
+399	61	36	1,3,9	-	in-level; principal lattice
+399	17	36	1,3,9	-	in-level; principal lattice
+399	23	36	1,3,9	-	in-level; principal lattice
+399	2,5	72	1,3,9	-	in-level; principal lattice
+399	17,23	72	1,3,9	-	in-level; principal lattice
+949	33	144	6,36	6	Weyl + principal lattice
+7081	44	288	36,24	12	Weyl
+control N=15: 16 individual distribution fibres, both single-conductor norms, altered fibre rejected
+planted nontrivial fixed/stable index: rejected

@@ -1,0 +1,4 @@
+control level=11 rank=2 scalars_modulo_4=T_3=3,T_5=1,T_7=2,T_13=0,T_17=2,T_19=0,T_23=3 PASS
+control level=14 rank=2 scalars_modulo_4=T_3=2,T_5=0,T_11=0,T_13=0,T_17=2,T_19=2,T_23=0 PASS
+control level=46 rank=10 commutation_of_T_3_T_5_T_7_and_conjugation PASS
+STATUS=PASS

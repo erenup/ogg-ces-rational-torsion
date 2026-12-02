@@ -1,0 +1,4 @@
+N M d ell 32 4 1 3 ; source level 32 genus 17 ; degree to component 1 ; [K:Q(zeta_d)] 2
+period primes 97 193 ; geometric denominator 23280 ; conductor used 4 ; cusps 32 ; orbits 20 ; stable factors [2, 2, 2, 2, 4, 4, 4, 120, 23280]
+r 5 points 8879446425600 residue 0
+primary upper = stable lower 9 ; invariant factors [3, 3]

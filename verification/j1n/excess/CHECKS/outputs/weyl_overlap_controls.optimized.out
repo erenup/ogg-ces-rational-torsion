@@ -1,0 +1,4 @@
+census: status=1, REFUSED: bounded census differs
+weyl: status=1, REFUSED: nonzero Weyl-fixed obstruction character
+frobenius: status=1, REFUSED: mixed distribution lost the scalar Frobenius
+degree: status=1, REFUSED: forgetful degree not prime to three

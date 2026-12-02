@@ -1,0 +1,328 @@
+\section{The pair \texorpdfstring{$(3,18)$}{(3,18)}}\label{app:sec:318}
+
+This appendix completes the proof of Proposition~\ref{aw:prop:seventeen} at the pair $(M,N)=(3,18)$, in the notation of
+that proof.
+
+\subsection*{A normalized norm on a cyclic cover of prime degree}
+\begin{proposition}\label{aw:C}
+Let $\pi\colon X\to Z$ be a geometrically
+connected cyclic cover of degree $p$, a prime, between smooth proper geometrically integral curves over a number
+field $K$. Let $g$ generate the deck group over $K$, let $R\in X(K)$ be totally ramified, and let $P$ be its image.
+Put $F=K(Z)$, $F'=K(X)$, $\delta=g-1$ and $S=1+g+\dots+g^{p-1}$. On divisors $g$ acts by transport of
+points. Suppose $D$ is a degree-zero $K$-divisor with $S[D]=0$ in $J_X$. Then $\pi_*D=\divv(w)$ over
+$K$, and
+\begin{equation}\label{aw:C:1}
+[D]\in\delta J_X(K)\iff\kappa w\in N_{F'/F}F'^\times\ \text{for some }\kappa\in K^\times.
+\end{equation}
+The scalar in \eqref{aw:C:1} has a unique possible class modulo $K^{\times p}$. Write $F'=F(y)$, $y^p=f$, and at $P$
+choose a $K$-parameter $t$, with $f=t^m(\alpha+\dots)$, $w=t^n(\beta+\dots)$. Here $p\nmid m$. Put
+$\eps=(-1)^{p-1}$ and choose $j$ with $mj\equiv n\pmod p$. The class is
+\begin{equation}\label{aw:C:2}
+\kappa\equiv(\eps\alpha)^j/\beta\pmod{K^{\times p}}.
+\end{equation}
+The function $\kappa w$, with $\kappa$ as in \eqref{aw:C:2}, is called the normalized function; it is determined up
+to a $p$-th power of $K^\times$. For a monic simple pole of $f$, that is, for $m=-1$ and $\alpha=1$, one may take
+$\kappa=\eps^n/\beta$, and the normalized function is $b=\eps^nw/\beta$. The criterion is the single global norm of
+the normalized function, not a choice of a different constant at each point.
+\end{proposition}
+
+\begin{proof}
+\emph{Tangent lemma.} A finite group of $K$-automorphisms of a smooth integral curve in characteristic zero fixing a
+$K$-point acts faithfully on its cotangent line. Indeed, in the completed local ring $K[[t]]$, an element of order $d$
+with linear term $t$ either fixes $t$ or has first difference $ct^j$ ($j\ge2$, $c\ne0$). In the latter case its $d$-th
+iterate has first difference $dct^j$, a contradiction. In the former case it fixes the completion and hence the
+function field, so is the identity. The order-$p$ deck generator at $R$ therefore has multiplier a primitive $p$-th
+root in $K$. Cyclic Kummer theory applies (equivalently, decompose $F'$ under $g$ over $F$ and take a nonconstant
+eigenvector); a totally ramified place of residue characteristic zero must have $p\nmid m$ by the unit test below.
+
+\emph{Proof of \eqref{aw:C:1}.} The rational points $R,P$ allow us to represent rational degree-zero classes by
+$K$-divisors: rigidify a line bundle at the point and take a rational section. A principal divisor defined over $K$
+has a generator over $K$ (constant descent, or Hilbert 90). On closed-point divisors $\pi^*\pi_*D=SD$: the stabilizer
+multiplicity is the ramification index times the residue degree. Hence $\pi^*\pi_*D=\divv(a)$ on $X$. The ratio
+$g(a)/a$ is constant. The order of $a$ at $R$ is divisible by $p$; the action on its leading coefficient is trivial on
+the residue field, and its tangent multiplier raised to this order is $1$. Thus the constant is $1$, $a$ descends, and
+pullback is injective on divisors. This proves the asserted principality downstairs.
+
+If $[D]=\delta[E]$, represent $E$ over $K$. Then $D-\delta E=\divv(\phi)$ with $\phi\in F'^\times$, so
+$\pi_*D=\divv(\mathrm{Nm}\,\phi)$, where $\mathrm{Nm}$ is the norm from $F'$ to $F$. Conversely if
+$\mathrm{Nm}\,\phi=\kappa w$, then $D-\divv(\phi)$ has zero push. Above each closed point the group acts transitively on primes and their
+residue degrees are equal. Zero push means that the sum of the coefficients is zero, so this integral divisor is a
+difference $\delta E$ on each orbit (successive partial sums give $E$). Subtract $\deg(E)R$ to give $E$ degree zero.
+This proves the equivalence over $K$. Changing $D$ in its class changes $w$ only by a norm and a scalar. The argument
+works for either sign of $\delta$.
+
+\emph{Which torsion?} Write $T=J_X(K)_{\tors}$. For a $g$-stable subgroup $C\subset T$ the fixed
+cosets map onto $(C\cap\delta T)/\delta C$ by $t+C\mapsto\delta t$; the kernel is $T^g/(T^g\cap C)$. Thus, if
+$T^g\subset C$, this is an isomorphism. Nonzero $p$-primary growth gives a fixed vector on $(T/C)[p]$ because
+$(g-1)^p=0$ there. A fixed prime-to-$p$ coset lifts to a fixed element by averaging on that primary subgroup; without
+a separate bound prime-to-$p$ growth need not be seen. Moreover \eqref{aw:C:1} tests $\delta J_X(K)$, not $\delta T$.
+These agree on torsion if $J_Z(K)$ has rank zero: $\delta a$ torsion implies $Sa\equiv pa$ modulo torsion, and
+$Sa=\pi^*\pi_*a$ is then torsion. More generally the needed condition is $T\cap\delta J_X(K)=\delta T$, equivalently
+the invariants of the torsion-free quotient lift to invariant points. No rank hypothesis is needed for exclusions.
+Even $\delta t=0$ cannot detect a new fixed point by itself.
+
+In particular, under $T^g\subset C$ and $T\cap\delta J_X(K)=\delta T$, the index $[T:C]$ is divisible by $p$
+\emph{if and only if} some $c\in C\cap\ker S$ outside $\delta C$ has a divisor representative whose normalized push is
+a global norm. Indeed \eqref{aw:C:1} and the second hypothesis identify such a witness with a nonzero fixed coset by
+the first hypothesis. Every fixed coset $t+C$ is killed by $p$, since $St\in T^g\subset C$ and $St+C=p(t+C)$;
+conversely every nonzero $p$-part supplies a fixed vector as above. This does not test all growth away from $p$. For
+example the involution $[-1]$ on $y^2+y=x^3$ over $\Q$ has totally ramified rational origin and no rational points of
+order $2$ (it would require $x^3=-1/4$), but $(0,0)$ has order $3$ by its triple tangent $y=0$. With $C=0$, this
+prime-to-$2$ growth cannot be seen by the test.
+
+For the version used below take an actual $g$-stable embedded upper group $U$ of geometric $p$-primary torsion
+containing $T_p$ and $C_p$; one may first intersect conjugates of an upper bound under $g$. For $v+C_p$ in
+$((U/C_p)[p])^g$, represent $\delta v\in C_p$ by a $K$-divisor $D$. The three choices $v\bmod C_p$, $D$ and $w$ leave
+the normalized global norm class unchanged: adding $\delta$ of a $K$-divisor has zero push, a principal divisor pushes
+to the divisor of a norm, and \eqref{aw:C:2} normalizes a norm by a scalar $p$-th power. Multiplication of functions
+shows that this obstruction is a homomorphism. If $v+C_p$ is rationally realized then $v$ itself is rational ($C_p$
+consists of $K$-points), so its obstruction must vanish. If only zero passes a collection of necessary tests,
+$T_p=C_p$ by the fixed-vector argument. This inference requires neither rationality of $U$ nor the converse ``a
+passing coset is rational.'' To conclude $T=C$ one must account for the other primes.
+
+\emph{Horizontal tests, including the proof of \eqref{aw:C:2}.} At a closed point of $Z$ with residue field $k$, work
+in its complete discrete valuation ring with parameter $t$. For a function $b\in F^\times$ write $f=t^m(\alpha+\dots)$,
+$b=t^n(\beta+\dots)$ with
+$\alpha,\beta\in k^\times$. The following conditions are necessary and sufficient for $b$ to be a norm \emph{over that completion}.
+\begin{itemize}
+\item If $p\nmid m$, the extension is totally ramified. Divide by $\mathrm{Nm}(y)^j=(\eps f)^j$ and the norm of
+$t^{(n-mj)/p}$, with $mj\equiv n\bmod p$. The remaining unit must have residue a $p$-th power: conjugates have the same
+residue. Conversely lift a $p$-th root of the residue; the remaining principal unit is a $p$-th power by Hensel in
+residue characteristic zero. The condition is $\beta/(\eps\alpha)^j\in k^{\times p}$. Applying it to $\kappa w$ at $P$
+gives \eqref{aw:C:2}, including the quadratic sign.
+\item If $p\mid m$, remove $t^m$ from $f$. When $\alpha$ is a $p$-th power the algebra splits and there is no
+condition. Otherwise the field is unramified of degree $p$ with residue extension $k'=k(\sqrt[p]{\alpha})$. Both
+$p\mid n$ \emph{and} $\beta\in N_{k'/k}k'^\times$ are necessary. Conversely divide by $\mathrm{Nm}(t^{n/p})=t^n$, and lift a
+residue norm witness; the principal-unit discrepancy is a $p$-th power. Divisibility of the order alone is not a norm
+test.
+\end{itemize}
+
+\emph{Wild precision and specialization.} For a nonsplit field $k_2/k_1$ of degree $p$ over a complete
+discretely valued field $k_1$ of characteristic zero, use the integral closure, an integral basis and a uniformizer $\pi_2$.
+With normalized base valuation, $d$ the residue degree, and $n=v_1(b)$, require $d\mid n$ (the norm from $k_2$ to
+$k_1$, also written $\mathrm{Nm}$, has $v_1(\mathrm{Nm}\,\pi_2)=d$). For the resulting unit
+$b_0=b/(\mathrm{Nm}\,\pi_2)^{n/d}$, take $n_0=2v_1(p)+1$. It suffices and is necessary that a multiplication
+determinant of an integral unit equal $b_0\bmod\pi_1^{n_0}$. Indeed an integral unit in the residue algebra lifts to a
+unit, and $1+\pi_1^{n_0}\cO_1$ consists of $p$-th powers by strong Hensel at $1$. The test assumes a verified integral
+basis, not necessarily the obvious power basis. For a local number field the residue algebra is finite; for an
+infinite residue field this is a finite-\emph{precision} equation, not necessarily a finite search. At a real place
+complex norms are positive. A smaller precision requires its own proof.
+
+At an ordinary closed point, or after base change at a local-field point, where $f$ and $b$ are units and the fibre
+is a field, a global norm specializes to a fibre norm: in the horizontal completion its single factor has valuation
+zero and reduces to a unit. In a split fibre there is no restriction. One failed local norm suffices for
+exclusion. Passing the listed tests is \emph{not} a local--global principle for $F$; if one applies the cyclic Hasse
+norm theorem to a residue \emph{number field}, it concerns only that residue extension.
+\end{proof}
+
+\subsection*{The plane left by the cusps}
+Let $\zeta=\zeta_3$, $K=\Q(\zeta)$, $\lambda=1-\zeta$, and let $X$, $J$, $\Lambda$, $T$, $A$, $F_0$ and the matrix
+$\mathcal Y$ be as in \eqref{aw:V:1} for the pair $(3,18)$, and $\mathcal H_r$, $D_r$, $\varsigma$, $B'_r$ as in
+\eqref{aw:V:2}. The computation of \eqref{aw:V:1}--\eqref{aw:V:3} gives $C_K(3,18)=F_0$, of order $20{,}253{,}807$, and
+$[T:C_K(3,18)]\mid9$. Below, $C_K(3,18)_3$ and $T_3$ are the $3$-primary subgroups. The computations named in this
+section are in the directory \texttt{verification/j1n/seventeen\_pairs/} of the repository named in the Data availability
+declaration.
+
+\emph{Embedded upper plane.} On $X$ with coordinate $z$ the map to $Z=X_1(18)$ is $u=3z$.
+Conjugating the group $\G_1(18)\cap\G_0(54)$ of $X$ by this scaling gives the subgroup of $\G_1(18)$ whose upper-right
+entry is $0\bmod3$. The entry mod $3$ is additive and translation $g\colon z\mapsto z+1/3$ generates the quotient,
+defined over $K$ by its action on the infinity expansion. The cover has degree three and the rational infinity is
+totally ramified. Complex conjugation $\varsigma$ of the rational model satisfies $\varsigma g\varsigma=g^{-1}$. Both
+$(1+\varsigma)\xi$ and $(1+\varsigma)g\xi$ are rational torsion when $\xi\in T_3$; by Corollary~\ref{co:cor:M} for the
+group $H(18,54)$ both belong to $C_{\Q,3}$, the $3$-primary part of the group $C(54,H(18,54))$ of that corollary. From
+the integral cusp orbits $C_K(3,18)_3$ has factors $3^4,9^3$ and $C_{\Q,3}$ has factors $3^2,9^2$ (exponents here denote
+multiplicity).
+
+The basis of $\Lambda$ uses the pairs at the level $54$ modulo $H(18,54)=\{1,17,19,\allowbreak35,37,53\}$; there are
+$36$ cusps, and $\Lambda$ has rank $20$. At the inert prime $5$ the conjugate operator is
+$B'_5=\mathcal H_5-(D_5+5)\varsigma$. The $3$-primary part of its kernel on $\Lambda\otimes\Q/\Z$ has order $3^{16}$:
+its determinant is $81{,}030{,}458{,}862{,}864=3^{16}\cdot1{,}882{,}384$. The elements of that kernel killed by $243$
+already form a group of that order. Add the conditions that the two traces just stated lie in $C_{\Q,3}$.
+The successive orders of the groups are $43{,}046{,}721$; $4{,}782{,}969$; $531{,}441$. The last has factors
+$3^4,9^4$. To form the operators $\varsigma$ and $g$ on paths, apply the conjugation or the translation
+to both ends and join by continued fractions. For both maps, the matrix of the map on $\Lambda$ takes the class of
+each cusp to the class of its image, minus the class of the image of $\infty$.
+
+In this basis the following are numerators with common denominator \emph{$9$}, not the integer multiples of points
+in the torus:
+\[
+\setlength{\arraycolsep}{2.5pt}
+\begin{array}{l*{20}{c}}
+V_1\colon&1&7&7&4&1&8&8&4&5&1&7&8&2&2&3&1&0&0&0&0\\
+V_2\colon&3&0&0&0&0&3&6&0&3&0&6&3&0&0&0&0&3&0&0&0
+\end{array}
+\]
+
+$C_K(3,18)_3+\langle V_1,V_2\rangle$ has order $531{,}441$. Its generators satisfy all constraints, the nine cosets
+modulo $C_K(3,18)_3$ are distinct, and $3V_i\in C_K(3,18)_3$. Thus $T_3/C_K(3,18)_3$ is embedded in
+this particular plane, not merely bounded in size.
+
+\emph{Radicand and divisors.} Write $\eta_d=\eta(du)$. Use
+\[
+f=\frac{\eta_3^3\eta_6^9}{\eta_1^6\eta_9^3\eta_{18}^3},\qquad
+h=\frac{\eta(9z)\eta(18z)^3}{\eta(3z)^2\eta(27z)\eta(54z)}.
+\]
+
+The eta exponents have weight zero; the two weighted sums and square product are $(-24,-72,64)$ at level $18$ and
+$(-24,-24,4)$ at level $54$. Thus these are modular units with rational expansions on the indicated models by (Lig) of
+Section~\ref{ss:inputs}. One has $h^3=f(3z)$ and $h(z+1/3)=\zeta^{-1}h(z)$ from its leading exponent and the
+Euler factors, so $K(X)=K(Z)(h)$. In the variable $\exp(2\pi iu)$, $f$ has order $-1$ and leading coefficient
+$1$. The constant of Proposition~\ref{aw:C} is consequently fixed in $K^\times/K^{\times3}$ by normalizing the leading
+coefficient of each pushed function to one.
+
+A key $(a,c)$ is the primitive cusp column reduced by $c$ mod the level and $a$ mod $\gcd(c,\text{level})$, then by
+the signed diamonds. In these coordinates $\delta=g_*-1$ acts by $(a,c)\mapsto(3a+c,3c)$, and $\pi$ pushes to the key
+of $(3a,c)$, both \emph{after primitive reduction}. Take the following $K$-stable degree-zero divisors $\mathfrak D_i$ (the
+entries displayed must be multiplied by \emph{$28$}):
+\begin{center}
+\begin{tabular}{cl}
+ & Nonzero coefficients of $\mathfrak D_i/28$ on geometric keys\\ \hline
+$1$ & $-12$ at $\infty$; $+3$ at $(1,2),(1,4),(1,8)$; $+2$ at $(1,9),(2,9)$; $-1$ at $(1,27)$\\
+$2$ & $-15$ at $\infty$; $+3$ at $(0,1),(0,5),(0,7),(1,9),(1,18)$
+\end{tabular}
+\end{center}
+
+\emph{Recognizing the cosets without coordinates on homology.} Let $U'$ be the group of order $531{,}441$ just
+obtained, cut out by $B'_5$ and the two traces. Then $\delta$ induces an injection
+$U'/C_K(3,18)_3\to C_K(3,18)_3/\delta(C_K(3,18)_3)$. Its image has basis the classes of $\mathfrak D_1$ and
+$\mathfrak D_2$ modulo $\delta(C_K(3,18)_3)$; $V_i+C_K(3,18)_3$ is the unique preimage of the corresponding class.
+Applying the integral deck difference to generators gives $\delta(U')\subseteq C_K(3,18)_3$ and orders $81$ and $729$
+for $\delta(C_K(3,18)_3)$ and $\delta(U')$, respectively. Their index is nine, the full order of $U'/C_K(3,18)_3$, so
+the induced map has trivial kernel. Multiplying the two displayed divisors by the matrix $\mathcal Y$ of the classes of
+the cusps gives $[\mathfrak D_i]=\delta V_i$. In particular $3[\mathfrak D_i]=\delta(3V_i)\in\delta(C_K(3,18)_3)$ for
+both $i$. Of the nine pairs $(\mu_1,\mu_2)$ modulo three, only $(0,0)$ gives $\mu_1[\mathfrak D_1]+\mu_2[\mathfrak D_2]$
+in $\delta(C_K(3,18)_3)$. This identifies both cosets using divisors on the curve, without specifying any basis of
+homology.
+
+The common denominators of the classes of the cusps of $X$ and of $Z$ are $189$ and $21$. The exponent of $C_K(3,18)$
+is $63$, and $28\equiv1\bmod9$, $28\equiv0\bmod7$; so the factor $28$ is the projection of $C_K(3,18)$ onto its
+$3$-primary part. The pushed divisors, with their coefficients at the sixteen cusps of $Z$, have class zero, and the
+functions below have exactly those divisors. This projection is essential: without the factor $28$ the $7$-primary
+components of the classes need not vanish.
+
+\emph{The algebraic functions.} Put $\theta=\zeta-1$, $\mathfrak a=3\theta$,
+$\mathfrak b=3\bar\theta$, $\Delta=(\mathfrak b-\mathfrak a)/3$, and use overbars for conjugation. On $X_0(18)$ put
+$x=\eta_1^2\eta_6\eta_9/(\eta_2\eta_3\eta_{18}^2)$, $s_0=(\eta_1/\eta_9)^3$, $s_1=s_0(2u)$. In denominator types
+$1,2,3,6,9,18$ their orders are $(1,0,0,0,0,-1)$, $(2,1,0,0,-2,-1)$, $(1,2,0,0,-1,-2)$ respectively; $f$ has
+$(-3,0,1,2,-2,-1)$. Thus $x$ is a coordinate. At $1/2,1/3,1/6,1/9,1/12,1/15$ its respective values are
+$-3,2\bar\theta,\bar\theta,-2,\theta,2\theta$. These values come from the Dedekind eta
+transformation, not just the orders: the squared amplitudes are $9,12,3,4,3,12$, and phases in units of $\pi$ are
+$1,7/6,7/6,1,5/6,5/6$. The same transformation gives $s_0=\mathfrak b,\mathfrak a$ at $1/3,2/3$ on $X_0(9)$. Equality of
+divisors and the infinity coefficients now gives
+\[
+s_0=\frac{x^2(x+3)}{(x+2)^2},\qquad s_1=\frac{x(x+3)^2}{x+2},\qquad
+f=\frac{(x^2+6x+12)(x^2+3x+3)^2}{x^3(x+2)^2}.
+\]
+
+Let $r^3=(s_0-\mathfrak a)/(s_0-\mathfrak b)$, with $r(\infty)=1$. To identify this field, $X_1(9)\to X_0(9)$ has signed degree
+three, total ramification at its two denominator-three cusps and nowhere else (compare widths; there are no elliptic
+points). Both curves have genus zero by the index and cusp formula. Hence on $X_1(9)$ the ratio is the cube of a
+function up to scalar; normalize at infinity. The resulting unique formal root is over $K$ and descends by the
+$q$-expansion principle. The compositum of the $X_0(18)$ and $X_1(9)$ function fields over $X_0(9)$ on this
+component is $K(Z)$: the two subgroups intersect in $\G_0(18)\cap(\pm\G_1(9))=\pm\G_1(18)$ (an odd diagonal entry
+congruent to $\pm1$ modulo $9$ has the same sign modulo $18$). The maps are defined over $K$, and the degree of the
+compositum is unchanged after extending constants, since these are geometrically integral function fields. Pulled
+back to $X_1(18)$, its cube has orders on the $x$-line not divisible by $3$, so $K(Z)=K(x,r)$ by degree. For the
+lower-right diamond the character sends $7$ to $\zeta$: at $2/3$ the width-one positive stabilizer has lower right $7$
+and the ratio has a simple zero. Put $r_2=r(2u)$, $v=r(x-2\bar\theta)/(x-2\theta)$. Matching cubes and infinity values
+gives
+\[
+\begin{gathered}
+r^3=\frac{(x-2\theta)^2(x-\bar\theta)}{(x-2\bar\theta)^2(x-\theta)},\\
+\frac{r_2}{r}=\frac{(x-\theta)(x-2\bar\theta)}{(x-\bar\theta)(x-2\theta)},\qquad
+v^3=\frac{(x-2\bar\theta)(x-\bar\theta)}{(x-2\theta)(x-\theta)}.
+\end{gathered}
+\]
+
+Use this order of nineteen functions:
+\[
+\begin{gathered}
+x,\ x+3,\ x+2,\ x-2\theta,\ x-2\bar\theta,\ x-\theta,\ x-\bar\theta,\ r,\ r_2,\\
+r-1,\ r-\zeta,\ r-\zeta^2,\ r_2-1,\ r_2-\zeta,\ r_2-\zeta^2,\ v,\ v-1,\ v-\zeta,\ v-\zeta^2.
+\end{gathered}
+\]
+
+They have no zeros or poles off the cusps: the shifts of a cubic root vanish only where its cube is $1$; here
+$r^3-1=(\mathfrak b-\mathfrak a)/(s_0-\mathfrak b)$, similarly for $r_2$, and $v^3-1=-3\Delta(x+2)/[(x-2\theta)(x-\theta)]$. At $\infty$ and
+$-2$ the matching shifts of $r$ have orders $1,2$; those of $r_2$ have $2,1$; those of $v$ have $1,1$. Define $b_1,b_2$
+by the two exponent rows, each divided by the leading coefficient of the product at $\infty$:
+\[
+\setlength{\arraycolsep}{2pt}
+\begin{array}{*{19}{r}}
+0&84&0&-12&40&26&-92&0&0&-14&46&0&-138&0&0&0&0&0&46\\
+84&0&0&0&28&20&-12&0&0&0&0&0&-120&60&0&0&-60&0&120
+\end{array}
+\]
+
+The unnormalized leading coefficients in $1/x$ are $3^{-30}$ and $1$. For these and for the
+following table: at $\infty$ the matching shifts have coefficients $r\Delta,r_2\Delta,-v\Delta$ ($r,r_2,v$ here mean their
+limiting roots of unity); at $-2$ in $t=x+2$ they are $r\Delta/4,-r_2\Delta/2,v\Delta/2$. Nonmatching shifts use their
+values. At a branch $x=-2$ or $\infty$ the limit of $r$ is the character of $a^{-1}$ modulo $9$, for the key $(a,c)$ of the point. At
+$x=-2$, $r_2/r=\zeta^2$ and $v/r=\zeta$; at $\infty$ both ratios are $1$. The table gives the orders of $f,b_1,b_2$, with
+repeated keys denoting an entry \emph{per geometric point}. The last column is the complete local norm condition on
+$b_1^{\mu_1}b_2^{\mu_2}$ after normalization at infinity.
+\begin{center}
+\begin{tabular}{llrrrl}
+Key(s) & $x$ & $\ord f$ & $\ord b_1$ & $\ord b_2$ & Condition\\ \hline
+$(1,0)=\infty$ & $\infty$ & $-1$ & $-336$ & $-420$ & none after anchor\\
+$(5,0)$ & $\infty$ & $-1$ & $0$ & $0$ & none\\
+$(7,0)$ & $\infty$ & $-1$ & $0$ & $0$ & none\\
+$(1,9)$ & $-2$ & $-2$ & $-28$ & $0$ & $\mu_1+\mu_2=0$\\
+$(2,9)$ & $-2$ & $-2$ & $0$ & $0$ & $\mu_1+\mu_2=0$\\
+$(4,9)$ & $-2$ & $-2$ & $0$ & $0$ & $\mu_1+\mu_2=0$\\
+$(1,3)$ & $2\bar\theta$ & $3$ & $56$ & $84$ & split\\
+$(1,6)$ & $\bar\theta$ & $6$ & $0$ & $84$ & split\\
+$(1,12)$ & $\theta$ & $6$ & $0$ & $0$ & split\\
+$(1,15)$ & $2\theta$ & $3$ & $56$ & $0$ & split\\
+$(0,1),(0,5),(0,7)$ & $0$ & $-3$ & $0$ & $84$ & split\\
+$(1,2),(1,4),(1,8)$ & $-3$ & $0$ & $84$ & $0$ & split
+\end{tabular}
+\end{center}
+
+The exponent rows and the orders of the nineteen functions give $\divv(b_i)=\pi_*\mathfrak D_i$ at every key. At $-2$
+the leading coefficient of $f$ in $x+2$ is $-1/2$; at $\infty$ in $1/x$ it is $1$. In the ramified test
+$\beta/(\eps\alpha)^j$ of the proof of Proposition~\ref{aw:C} (\emph{Horizontal tests}; here $\eps=1$), the exponents of
+$2$ and of $\lambda$ and the remaining root of unity $\pm\zeta^e$ give the three coordinates $(v_2,v_\lambda,e)\bmod3$
+of a class modulo cubes. Each of the two
+products has signature $(1,0,0)$ at each $-2$ point and $(0,0,0)$ at the three infinity points. Only
+units outside $2$ and $\lambda$ occur in these six evaluations; the infinity restriction on the arbitrary scalar is in
+\emph{all} $K^\times/K^{\times3}$. Splitting in the last six closed fibres can also be seen without a choice of
+analytic local parameter: the three source primes above each target geometric key have the same $K$-orbit length as
+that key. Thus the ten rational and two degree-three closed cusps
+leave precisely the pairs $(\mu_1,\mu_2)=(0,0),(1,2),(2,1)$. The quotient of two functions, rather than its separate factors, is tested on the
+remaining line.
+
+\emph{The closed point.} Modulo global cubes one reads from the normalized exponents
+\[
+b_2\equiv\Phi=\frac{x-2\bar\theta}{x-\theta},\qquad b_1\equiv\Phi G,\qquad
+G=\frac{(x-\bar\theta)(r-1)(r-\zeta)(v-\zeta^2)}{\lambda^3}.
+\]
+
+The second expression uses $\Delta(1-\zeta)(1-\zeta^2)=\lambda^3$ for its anchor. The residual line tests $G$ and
+$G^{-1}$. At $x=\zeta^2$ one obtains $r^3=\rho_0=(-19-99\zeta)/98$, $v/r=(9+10\zeta)/13$,
+$f=(-20-44\zeta)/3$ and $\Phi=1+3\zeta/2$. As $v_2(\rho_0)=-1$ this is one degree-three closed point with residue field
+$k=K(r)$, not a $K$-rational point. Its fibre norm is the norm over $k(\sqrt[3]{f})/k$. Use the place of $k$ above
+$\lambda$ with $r$ near $r_\ast=-6+7\zeta$: $v_\lambda(r_\ast^3-\rho_0)=11$ and $v_\lambda(3r_\ast^2)=2$, so a root lies within
+valuation $\ge9$. The three small factors $r-1,r-\zeta,v-\zeta^2$ have valuations $1,3,2$. Substitution thus loses at
+most $3$ in relative precision and gives $v_\lambda(G)=3$. Put $\varpi=4+5\zeta$; $v_\lambda(\varpi)=1$ and
+$f\lambda^3/\varpi\equiv\pm1\bmod9$. The residue field at this number-field place is tested in its completion $K_\lambda$.
+The corresponding cubic extension is $K_\lambda(y_0)$, $y_0^3=\varpi$.
+
+\emph{A lemma on cubes.} The group $1+\lambda^4\cO$ consists of cubes: insert $1+\lambda^2y$, divide the
+cubing equation by $\lambda^4$ and use the nonzero derivative $3/\lambda^2\bmod\lambda$. Also $(9)=(\lambda^4)$.
+Eisenstein and distinct valuations mod $3$ of the terms $c_0,c_1y_0,c_2y_0^2$ give the full integral basis
+$1,y_0,y_0^2$. Divide a proposed norm $\nu$ by $\varpi^{v_\lambda(\nu)}$. For a unit the determinant is
+$c_0^3+\varpi c_1^3+\varpi^2c_2^3-3\varpi c_0c_1c_2$
+with $c_0$ a unit. Enumerating all $54\cdot81^2$ triples mod $9$ and choosing the sign whose residue mod $\lambda$ is $1$
+gives exactly
+\[
+(0,7)\ (1,0)\ (1,3)\ (1,6)\ (2,5)\ (3,1)\ (5,5)\ (6,4)\ (8,5),
+\]
+in coefficient pairs for $1,\zeta$. A lifted witness suffices to this precision by the lemma on cubes; the sign is itself a
+cube. For the pair $(\mu_1,\mu_2)=(1,2)$ the normalized unit has the coefficients $(0,1)$, not on the list; for $(2,1)$
+it has $(8,8)$, also
+absent. Thus the residue norm fails at this one completion of $k$. A global norm in $K(Z)$ would have survived the
+specialization at this closed point and this completion (\emph{Wild precision and specialization} in the proof of
+Proposition~\ref{aw:C}). Both nonzero cosets on the line are excluded, so only the zero coset of $U'/C_K(3,18)_3$
+passes the tests. By the paragraph \emph{Which torsion?} of that proof, applied to the group $U'$,
+$T_3=C_K(3,18)_3$, and with $[T:C_K(3,18)]\mid9$ this gives $T=C_K(3,18)$.

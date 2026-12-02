@@ -1,0 +1,28 @@
+N M d ell 14 7 1 2 ; tame 2 ; [F:Q]=1, [K:Q]= 6 ; mixed source level 98
+  mixed-cover: 7 (odd)
+  field-trace: 6 (even)
+  local-inertia-quotient: 6 (even)
+  next-geometric-layer: 343 (odd)
+  next-field-layer: 7 (odd)
+  Fourier-denominator(depths 1,1): 49 (odd)
+  Iwahori-cover: 21 (odd)
+  diamond-cover: 3 (odd)
+  full-to-one: 7 (odd)
+  field F_e/K: 1 (odd)
+  final marked cover: 1 (odd)
+  all positive depths s: field/inertia 6 * 7^(s-1); Iwahori 21 * 7^(3(s-1)); mixed and Fourier degrees are powers of 7
+  not inverted on torsion: index of Borel in full group 8
+N M d ell 28 7 1 2 ; tame 4 ; [F:Q]=1, [K:Q]= 6 ; mixed source level 196
+  mixed-cover: 7 (odd)
+  field-trace: 6 (even)
+  local-inertia-quotient: 6 (even)
+  next-geometric-layer: 343 (odd)
+  next-field-layer: 7 (odd)
+  Fourier-denominator(depths 1,1): 49 (odd)
+  Iwahori-cover: 42 (even)
+  diamond-cover: 6 (even)
+  full-to-one: 7 (odd)
+  field F_e/K: 1 (odd)
+  final marked cover: 1 (odd)
+  all positive depths s: field/inertia 6 * 7^(s-1); Iwahori 42 * 7^(3(s-1)); mixed and Fourier degrees are powers of 7
+  not inverted on torsion: index of Borel in full group 8

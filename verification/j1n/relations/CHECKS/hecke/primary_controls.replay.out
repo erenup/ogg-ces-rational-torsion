@@ -1,0 +1,4 @@
+REJECT periods.py --level 80 --power 1 : period precision too small
+REJECT roots.py --level 85 --mutate boundary : unstable integral residue lift
+REJECT roots.py --level 80 --mutate drop-roots : upper coset remains undecided: (0, 0, 0, 1)
+REJECT screen.py --mutate : Farey Frobenius determinant disagrees

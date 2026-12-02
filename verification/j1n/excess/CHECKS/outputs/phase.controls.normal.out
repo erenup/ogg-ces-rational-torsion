@@ -1,0 +1,3 @@
+binary 80 on [-1,*gens] [3, 13] same weight: (0, 0) trivial; (0, 2) nontrivial; relations [(2, 1, 3), (4, 1, 5), (5, 2, 6), (8, 2, 6)]
+REJECT scalar augmentation identified unequal labels
+POSITIVE cubic control: C,W (3, 9) divisor [-7, 7, 0, 0]

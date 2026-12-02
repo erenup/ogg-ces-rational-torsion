@@ -1,0 +1,4 @@
+POSITIVE toy [[1, -1]] C,W 1 2 divisor [-2, 2, 0]
+POSITIVE toy [[1, 1]] C,W 2 4 divisor [-3, 3, 0]
+REJECT testing only order-two lifts: misses fixed odd residue mod 4
+REJECT principal relations not Galois-stable

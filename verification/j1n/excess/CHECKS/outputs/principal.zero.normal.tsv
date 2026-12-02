@@ -1,0 +1,7 @@
+N	gens_plus_sign	genus	cusps	orbits	Hecke	period_denominator	p:A:image_delta:stable:F/stable	verdict
+11	-	1	10	6	7	25	5:25:5:5:1	EQUAL
+16	7	0	10	7	7	1	-	EQUAL
+24	5,7	1	8	8	7	4	2:8:1:8:1	EQUAL
+33	2	5	8	5	7	60	2:8:4:2:1;5:25:1:25:1	EQUAL
+80	3	35	28	14	7	73934112	2:134217728:4096:32768:1	EQUAL
+85	4	57	32	15	7	11554657920	2:34359738368:524288:65536:1	EQUAL

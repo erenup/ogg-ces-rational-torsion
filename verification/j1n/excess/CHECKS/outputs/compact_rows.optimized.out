@@ -1,0 +1,5 @@
+N generator genus cusps Hecke denominator (log2 geometric, movement, fixed, stable): 85 2 29 16 (89, 101) 212160 (22, 11, 11, 11)
+REJECT omit Galois : fixed and stable cusp groups differ
+REJECT individual cusps : stable classes not fixed
+N generator genus cusps Hecke denominator (log2 geometric, movement, fixed, stable): 445 3 87 8 (11, 71) 2640 (11, 5, 6, 6)
+697 <sign,3> after degree 5: genus cusps binary denominator, group logs: 245 16 128 (24, 13, 11, 11)

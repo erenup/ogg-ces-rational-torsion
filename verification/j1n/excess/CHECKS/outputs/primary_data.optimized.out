@@ -1,0 +1,5 @@
+admissible one-prime forgetful maps, fixed-level Sylow comparisons: 792 1364
+399 -> 133, all ten cubic rows by degree: [4, 4, 4, 4, 8, 8, 8, 8, 8, 8]
+7081, <sign,44>: binary order/exponent, cubic order: (4, 4, 3)
+REJECT deleting a nonremovable prime: 133 7 3
+REJECT deleting a nonremovable prime: 85 5 2

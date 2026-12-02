@@ -1,0 +1,4 @@
+REJECT 85 count: Frobenius determinant is not a square
+REJECT 160 sign: sign point is geometrically cuspidal
+REJECT 160 transfer: push-pull is not degree two
+REJECT 160 skip-cover: last multiples escape the geometric cusp group

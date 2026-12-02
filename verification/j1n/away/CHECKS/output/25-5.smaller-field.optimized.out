@@ -1,0 +1,6 @@
+N M d ell 25 5 1 all ; source level 25 genus 12 ; degree to component 1 ; [K:Q(zeta_d)] 4
+period primes 101 151 ; geometric denominator 227555 ; conductor used 1 ; cusps 28 ; orbits 13 ; stable factors [227555]
+r 11 points 5014032203125
+r 31 points 952449408722828125
+r 41 points 19391820867060640625
+REFUSED: stable cusp order does not attain the split-count gcd

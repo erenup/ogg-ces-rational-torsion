@@ -114,42 +114,6 @@ The exponent of $1-q^m$ is $e_{m/r}$ in the first line, $[r\mid m](re_m+[r\nmid 
 second, and $[r\nmid m]e_m+re_{rm}=(U_re)_m$ in the third.
 \end{proof}
 
-\begin{lemma}\label{lem:ops}
-Let $f\in A_\ell(N)$ and $r$ a prime.
-\begin{enumerate}
-\item[(a)] $f(rz)$ lies in $A_\ell(Nr)$ and $\pat(f(rz))=B_r\pat(f)$.
-\item[(b)] If $r\mid N$, then $f^{(r)}(z):=\prod_{j\bmod r}f(z+j/r)$ lies in $A_\ell(\lcm(N,r^2))$ and
-$\pat(f^{(r)})=B_rU_r\pat(f)$.
-\item[(c)] If $r^2\mid N$, then $(U_rf)(z):=\prod_{j\bmod r}f((z+j)/r)$ lies in $A_\ell(N/r)$,
-$\pat(U_rf)=U_r\pat(f)$, and $f^{(r)}(z)=(U_rf)(rz)$.
-\end{enumerate}
-\end{lemma}
-\begin{proof}
-(a) is clear. (b) For $\gamma=\mat abcd\in\G_0(\lcm(N,r^2))$ and $j\bmod r$ put $j'=jda^{-1}\bmod r$. With
-$\tau_j=\mat1{j/r}01$ the matrix $\tau_j\gamma\tau_{j'}^{-1}$ has entries
-\[ a+jc/r,\qquad b+(jd-j'a)/r-jj'c/r^2,\qquad c,\qquad d-j'c/r; \]
-it is integral and lies in $\G_0(N)$. As $j\mapsto j'$ is a bijection, the product is invariant. Its
-$q$-expansion $\prod_jf(\zeta_r^jq)$ is fixed by $\Gal(\Q(\zeta_r)/\Q)$, which permutes the factors.
-(c) $U_rf$ is the norm of $f(z/r)$ from $\G_0(N/r)\cap\G^0(r)=\delta\G_0(N)\delta^{-1}$, $\delta=\mat r001$, to
-$\G_0(N/r)$: for $\gamma=\mat abcd\in\G_0(N/r)$, $r\mid N/r$ makes $a$ a unit modulo $r$, and
-$\gamma T^{-j}$ lies in the subgroup exactly when $j\equiv b/a\bmod r$. Thus the $r$ matrices $T^j$ are coset
-representatives. Its expansion $\prod_jf(\zeta_r^jq^{1/r})$ has rational coefficients.
-In all cases the function is meromorphic at the cusps and its order at a point of $\HH$ is a sum of orders of
-$f$. The patterns are given by Lemma~\ref{lem:formal}.
-\end{proof}
-
-\begin{corollary}[Depletion]\label{cor:depletion}
-Let $r\ne\ell$ be a prime with $r\mid N$, $f\in A_\ell(N)$, and $m$ an integer with $mr\equiv1\bmod\ell$. Then
-$f^\flat:=f\cdot(f^{(r)})^{-m}$ lies in $A_\ell(\lcm(N,r^2))$ and, with $e=\pat(f)$,
-\[ \pat(f^\flat)_n=e_n\ \ (r\nmid n),\qquad =-e_{n/r}/r\ \ (r\,\|\,n),\qquad =0\ \ (r^2\mid n). \]
-In particular $U_r\pat(f^\flat)=0$, and $\pat(f^\flat)$ agrees with $\pat(f)$ on the $n$ prime to $r$.
-\end{corollary}
-\begin{proof}
-$\pat(f^\flat)=(1-mB_rU_r)e$. At $n$ with $r\nmid n$ this is $e_n$; for $n=rn'$, $r\nmid n'$, it is
-$e_n-m(re_n+e_{n'})=-e_{n'}/r$; for $r^2\mid n$ it is $e_n-mre_n=0$. Then $(U_r\pat(f^\flat))_n$ is
-$r(-e_n/r)+e_n=0$ for $r\nmid n$ and $0$ for $r\mid n$.
-\end{proof}
-
 If $e\in\Pat$ is killed by $U_r$ $(r\ne\ell)$, then for every $k$ prime to $r$
 \begin{equation}\label{eq:lambda}
 e_{kr^i}=\lambda_r(i)\,e_k,\qquad \lambda_r(0)=1,\ \ \lambda_r(1)=-1/r,\ \ \lambda_r(i)=0\ \ (i\ge2).

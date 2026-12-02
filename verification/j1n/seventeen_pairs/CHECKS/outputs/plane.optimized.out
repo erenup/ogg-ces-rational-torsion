@@ -1,0 +1,8 @@
+compact rank, geometric cusps, geometric denominator: 20 36 189
+source stable K, source stable Q: [3, 3, 3, 3, 9, 9, 9] [3, 3, 9, 9]
+inert E5, determinant: 81030458862864 kernel factors [3, 3, 9, 9, 9, 9, 27, 27] order 43046721
+after quadratic trace [3, 3, 3, 9, 9, 9, 9, 27] order 4782969
+after quadratic trace after deck [3, 3, 3, 3, 9, 9, 9, 9] order 531441
+generated candidate group [3, 3, 3, 3, 9, 9, 9, 9] order 531441 index 9
+distinct candidate cosets, all killed by three: 9
+alternate split 7 + inert 11 and both traces give the same plane; inert 5 treated as split loses a stable cusp

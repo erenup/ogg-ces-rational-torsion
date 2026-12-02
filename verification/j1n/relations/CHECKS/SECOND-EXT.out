@@ -1,0 +1,7 @@
+REJECT wrong Smith order: Smith determinant or chain
+REJECT missing orbit relation: inconsistent orbit target
+REJECT nonunit generator: invalid modular input
+REJECT same-order split impostor: raw versus reduced torsion presentation
+REJECT unscaled eta at 170: nontrivial frame translation
+REJECT width in eta term: nonintegral cusp obstruction
+REJECT omit cusp saturation: degree of saturated tensor power

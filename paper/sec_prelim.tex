@@ -69,7 +69,7 @@ Jacobian is $J_1(N)$, and the statements on rational torsion and on
 classes of cuspidal divisors proved below do not depend on the choice between the two models; they are
 formulated in the model just described, in which the cusp $\infty$ is rational.
 
-In the rest of this section, in Sections~\ref{sec:patterns}--\ref{sec:l2d} and in Section~\ref{sec:j1}, $\G$ is $\G_0(N)$ $(N\ge1)$ or
+In the rest of this section, in Sections~\ref{sec:patterns}--\ref{sec:common} and in Section~\ref{sec:j1}, $\G$ is $\G_0(N)$ $(N\ge1)$ or
 $\G_1(p)$ with $p\ge5$ a prime; the groups $\G_1(N)$ of arbitrary level, and more generally the groups
 $\G_1(B)\cap\G_0(M)$, are treated from Section~\ref{mx:sec:mixed} on. We let $\cF_\G$, $X_\G$,
 $Y_\G=X_\G\smallsetminus\{\text{cusps}\}$, $J_\G$ denote the corresponding function field, curve, affine curve and
@@ -114,21 +114,6 @@ $f\in A'_\ell(\G)$, $f=c\,u\,h^\ell$, and $\ell(D-\divv(h))=E+\divv(u)$; so $D-\
 cuspidal divisor representing $P$.
 \end{proof}
 
-Conversely, we shall use the following remark.
-
-\begin{lemma}\label{lem:R8}
-Assume that $J_\G(\Q)[\ell^\infty]$ consists of classes of $G_\Q$-stable cuspidal divisors. Then
-$A'_\ell(\G)=\Q^\times U(\G)\cF_\G^{\times\ell}$.
-\end{lemma}
-\begin{proof}
-Let $f\in A'_\ell(\G)$, $\divv(f)=\ell D+E$ with $D$ a divisor on $Y_\G$ and $E$ cuspidal, both $G_\Q$-stable, and
-$P=[D-\deg(D)(\infty)]\in J_\G(\Q)$. Then $\ell P$ is a cuspidal class, so $P$ is a torsion point (MD). Write
-$P=P_\ell+P'$ with $P_\ell$ of $\ell$-power order and $P'$ of order $n'$ prime to $\ell$. $P_\ell$ is a
-cuspidal class by hypothesis, and $P'=k(\ell P')$ for an integer $k$ with $\ell k\equiv1\bmod n'$, where
-$\ell P'$ is a multiple of $\ell P$. So $D-\deg(D)(\infty)=D_c+\divv(h)$ with $D_c$ a $G_\Q$-stable cuspidal
-divisor and $h\in\cF_\G^\times$, and $f/h^\ell$ has a cuspidal divisor.
-\end{proof}
-
 \subsection{Inputs}\label{ss:inputs}
 \begin{itemize}
 \item[(CDT)] \cite[Theorem 1.0.1]{CDT}. Let $f$ be a holomorphic function on $\HH$ with an expansion in
@@ -143,8 +128,6 @@ a uniformiser. Every nonzero $f\in\cO[[q]]$ is uniquely $\pi^aP(q)V(q)$ with $P$
 a unit of $\cO[[q]]$. If $g\in\cO[[q]]$ vanishes at every root of a distinguished polynomial $P$ (in the open
 unit disc of an algebraic closure, with multiplicities), then $P$ divides $g$ in $\cO[[q]]$.
 \item[(H90)] Hilbert's theorem 90: $H^1(\Gal(L/K),L^\times)=0$ for a finite Galois extension $L/K$.
-\item[(Inn)] For a group $G$, a trivial $G$-module $A$ and $t\in G$, conjugation by $t$ induces the identity on
-$H^i(G,A)$.
 \item[(MD)] Manin--Drinfeld \cite{Man,Dri}: classes of cuspidal divisors of degree $0$ on $X_\G$ are torsion.
 \item[(ES)] Eichler--Shimura; see Section~\ref{ss:ES}.
 \item[(Lig)] \cite[\S3.2]{Lig}, \cite{New}, \cite[Theorem 1.64]{Ono}. For $d\mid N$ the cusps of $X_0(N)$
@@ -153,10 +136,4 @@ of $\eta(\delta z)$, $\delta\mid N$, at each of them is $N\gcd(d,\delta)^2/(24\g
 $r_\delta$ $(\delta\mid N)$ satisfy $\sum r_\delta=0$, $\sum\delta r_\delta\equiv0\bmod 24$,
 $\sum(N/\delta)r_\delta\equiv0\bmod24$, and $\prod\delta^{r_\delta}$ is a rational square, then
 $\prod_\delta\eta(\delta z)^{r_\delta}$ lies in $\cF_0(N)$.
-\item[(Yoo)] \cite[Theorem 1.4]{Yoo2} for $\ell=3$: if $9\nmid N$ and $N$ has a prime divisor
-$\equiv2\bmod3$, then $J_0(N)(\Q)_{\tors}[3^\infty]=C(N)[3^\infty]$. (The theorem is stated in \cite{Yoo2} for
-$\ell=3$ under the assumption that $9\nmid N$, and that $3\nmid N$ or $N$ has a prime divisor $\equiv2\bmod3$, and
-its proof in
-\cite[\S6]{Yoo2} is written under the assumption that $N$ has a prime divisor $\equiv2\bmod3$; we use it only at
-levels that have such a prime divisor, so both readings suffice. Used in Section~\ref{sec:l3b}.)
 \end{itemize}

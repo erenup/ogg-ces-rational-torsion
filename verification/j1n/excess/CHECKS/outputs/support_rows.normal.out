@@ -1,0 +1,6 @@
+A: n=176149 primes=(19, 73, 127) pure CRT generators=((17, 37, 19), (1, 64, 1)) (+global sign); ambient=(9, 9, 9), images=(9, 9, 3), |S|=27, exp=9; directed shifts=(8, 3, 4, 3, 5, 8); root after deleting each prime=(False, False, True)
+A: rank L=5831; rank fixed=215; orbit Smith valuations={0: 212, 1: 3}; |I3|=1
+B: n=1932091 primes=(7, 19, 73, 199) pure CRT generators=((1, 17, 37, 180), (4, 1, 64, 92)) (+global sign); ambient=(3, 9, 9, 9), images=(3, 9, 9, 9), |S|=27, exp=9; directed shifts=(6, 6, 7, 2, 8, 1, 1, 4, 7, 1, 8, 8); root after deleting each prime=(True, True, True, True)
+B: rank L=34991; rank fixed=1295; orbit Smith valuations={0: 1277, 1: 15, 2: 3}; |I3|=1
+C: n=10621 primes=(13, 19, 43) pure CRT generators=((3, 17, 1), (1, 1, 6)) (+global sign); ambient=(3, 9, 3), images=(3, 9, 3), |S|=27, exp=9; directed shifts=(5, 2, 2, 1, 2, 7); root after deleting each prime=(True, True, False)
+C: rank L=647; rank fixed=23; orbit Smith valuations={0: 21, 1: 2}; |I3|=1
