@@ -95,7 +95,7 @@ References cited above:
   - Proposition 26.4 (the seventeen pairs): `seventeen_pairs/`.
   - Proposition 27.12 (the ninety-two pairs, and the class at level $`28`$): `fixed_classes/`.
 - **Open:** Question 1, Problem 2 and Question 3 of the paper.
-- **No Lean:** no formal Lean development is included.
+- **Lean:** the unbounded denominators theorem of Calegari, Dimitrov and Tang and Theorems A, B, B′ and C of version 1.0 are formalized in Lean 4 in [`lean/`](lean/README.md), and Lean checks the proofs using only its standard axioms. The remaining results of version 3.0 are being formalized.
 
 ## Where to read
 
@@ -140,11 +140,12 @@ Finally run the checks of Parts II and III: the commands of the section “Check
 - `verification/core/checkers/`: exact checkers, fixtures, and recorded outputs of the version v1.0.
 - `verification/reviews/`: public copies of the reviews of the version v1.0, and the source-review table.
 - `verification/screening/`: computations requiring PARI/GP, floating point, or another external tool; these are not run by `verification/run.py`.
+- `lean/`: the Lean formalization: the unbounded denominators theorem (`lean/unbounded-denominators/`) and the main theorems of version 1.0 (`lean/ogg-ces/`).
 - `tools/`: the GitHub-safe Markdown math checker (documented exemptions: `verification/reviews/README.md`, section “Markdown math checker”).
 
 ## License and citation
 
-Files outside `paper/` are available under the [MIT license](LICENSE). The files in `paper/`, including the manuscript source and PDF, are licensed under [CC BY-SA 4.0](paper/LICENSE). `verification/core/checkers/paper_j1/yang2_excerpt.txt` and `dehmz_excerpt.txt` contain short quotations from arXiv:0712.0629 and arXiv:2007.13929, reproduced for verification; copyright remains with their authors, and they are not covered by the MIT license. Citation metadata is in `CITATION.cff`.
+Files outside `paper/` and `lean/` are available under the [MIT license](LICENSE). The files in `lean/` are licensed under the Apache License 2.0; see the `LICENSE` and `NOTICE` files in its subfolders. The files in `paper/`, including the manuscript source and PDF, are licensed under [CC BY-SA 4.0](paper/LICENSE). `verification/core/checkers/paper_j1/yang2_excerpt.txt` and `dehmz_excerpt.txt` contain short quotations from arXiv:0712.0629 and arXiv:2007.13929, reproduced for verification; copyright remains with their authors, and they are not covered by the MIT license. Citation metadata is in `CITATION.cff`.
 
 ## Acknowledgements
 

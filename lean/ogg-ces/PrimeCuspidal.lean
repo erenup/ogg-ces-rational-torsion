@@ -1,0 +1,132 @@
+/-
+SPDX-License-Identifier: Apache-2.0
+-/
+import RationalCuspidal
+import Theorems.Thm_ModularCurve_addOrderOf_cuspidalClass_eq_eisensteinNumerator
+import Theorems.Thm_ModularCurve_arithmeticGalois_smul_cuspInftyBar
+import Theorems.Thm_ModularCurve_arithmeticGalois_smul_cuspZeroBar
+import Theorems.Thm_ModularCurve_cuspZeroBar_ne_cuspInftyBar
+import Theorems.Thm_ModularCurve_deg_cuspInftyBar
+import Theorems.Thm_ModularCurve_deg_cuspZeroBar
+import Theorems.Thm_ModularCurve_eq_cuspInftyBar_or_eq_cuspZeroBar
+import Theorems.Thm_ModularCurve_isCusp_cuspInftyBar
+import Theorems.Thm_ModularCurve_isCusp_cuspZeroBar
+import Theorems.Thm_ModularCurve_isCusp_iff_ord_neg
+import Theorems.Thm_ModularCurve_isFrickeAutFull_frickeInvolutionFull_prime
+import Theorems.Thm_ModularCurve_sharpUnitInvariant
+import Theorems.Thm_ModularCurve_sharpUnitNecessary
+
+/-!
+# Rational cuspidal classes of prime level
+
+The two cusps of a prime level are rational and have degree one. Consequently
+every degree-zero cuspidal divisor is a multiple of their difference. The order
+of this generator is the numerator of `(p - 1) / 12`.
+-/
+
+noncomputable section
+
+namespace ModularCurve.Cuspidal
+
+open AlgebraicCurve
+
+variable (p : ℕ) [Fact p.Prime]
+
+local notation "Qbar" => AlgebraicClosure ℚ
+local notation "D₀" => Divisor.degZero (K := Qbar) (F := modularFunctionFieldBar p)
+
+private theorem fixed_cuspidalDivisor (σ : Gal(Qbar/ℚ)) :
+    arithmeticGalois (modularFunctionFieldFull p) σ • cuspidalDivisor p = cuspidalDivisor p := by
+  rw [cuspidalDivisor_def, smul_sub, SemilinearAut.smul_single, SemilinearAut.smul_single,
+    arithmeticGalois_smul_cuspZeroBar, arithmeticGalois_smul_cuspInftyBar]
+
+/-- The rational point represented by the difference of the zero and infinity cusps. -/
+def rationalCuspClass : rationalPoints p :=
+  ⟨cuspidalClass p, fun σ ↦ by
+    change arithmeticGalois (modularFunctionFieldFull p) σ • Pic0.mk (cuspidalDivisor₀ p) = _
+    rw [SemilinearAut.pic0_smul_mk]
+    exact congrArg Pic0.mk (Subtype.ext (fixed_cuspidalDivisor p σ))⟩
+
+private theorem cuspDivisor_mem : cuspidalDivisor₀ p ∈ geometricDivisors p := by
+  intro v h
+  have h0 := (isCusp_iff_ord_neg (CharPModel.jBar p) (cuspZeroBar p)).mp
+    (isCusp_cuspZeroBar p (isFrickeAutFull_frickeInvolutionFull_prime p))
+  have hinfty := (isCusp_iff_ord_neg (CharPModel.jBar p) (cuspInftyBar p)).mp (isCusp_cuspInftyBar p)
+  have hz : v ≠ cuspZeroBar p := fun hv ↦ (not_lt_of_ge h) (hv ▸ h0)
+  have hi : v ≠ cuspInftyBar p := fun hv ↦ (not_lt_of_ge h) (hv ▸ hinfty)
+  simp [coe_cuspidalDivisor₀, cuspidalDivisor_def, Ne.symm hz, Ne.symm hi]
+
+/-- At a prime level every degree-zero divisor supported on the cusps is an
+integer multiple of the difference of those cusps. -/
+theorem exists_zsmul_cuspidalDivisor {D : D₀} (hD : D ∈ geometricDivisors p) :
+    ∃ n : ℤ, D = n • cuspidalDivisor₀ p := by
+  classical
+  have hne := cuspZeroBar_ne_cuspInftyBar p (isFrickeAutFull_frickeInvolutionFull_prime p)
+    (Fact.out : p.Prime).one_lt
+  have split : D.val = Finsupp.single (cuspZeroBar p) (D.val (cuspZeroBar p)) +
+      Finsupp.single (cuspInftyBar p) (D.val (cuspInftyBar p)) := by
+    ext v
+    by_cases hz : v = cuspZeroBar p
+    · subst v
+      simp [hne.symm]
+    by_cases hi : v = cuspInftyBar p
+    · subst v
+      simp [hne]
+    have hv : 0 ≤ v.ord (CharPModel.jBar p) := by
+      by_contra! hn
+      exact (eq_cuspInftyBar_or_eq_cuspZeroBar p v
+        ((isCusp_iff_ord_neg (CharPModel.jBar p) v).mpr hn)).elim hi hz
+    simp [hD v hv, Ne.symm hz, Ne.symm hi]
+  have degree := Divisor.mem_degZero.mp D.property
+  rw [split, map_add, Divisor.degree_single, Divisor.degree_single,
+    deg_cuspZeroBar, deg_cuspInftyBar] at degree
+  simp only [Nat.cast_one, mul_one] at degree
+  have hneg : D.val (cuspInftyBar p) = -D.val (cuspZeroBar p) := by omega
+  refine ⟨D.val (cuspZeroBar p), Subtype.ext ?_⟩
+  change D.val = D.val (cuspZeroBar p) • cuspidalDivisor p
+  conv_lhs => rw [split]
+  simp [hneg, cuspidalDivisor_def, Finsupp.smul_single, Finsupp.single_neg,
+    sub_eq_add_neg]
+
+/-- The geometric and rational cuspidal divisor subgroups agree at prime level. -/
+theorem geometricDivisors_eq_rationalDivisors_of_prime :
+    geometricDivisors p = rationalDivisors p := by
+  ext D
+  constructor
+  · intro hD
+    refine ⟨hD, ?_⟩
+    obtain ⟨n, rfl⟩ := exists_zsmul_cuspidalDivisor p hD
+    intro σ
+    change _ • (n • cuspidalDivisor p) = n • cuspidalDivisor p
+    exact ((DistribSMul.toAddMonoidHom _ (arithmeticGalois (modularFunctionFieldFull p) σ)).map_zsmul
+      n (cuspidalDivisor p)).trans (congrArg (n • ·) (fixed_cuspidalDivisor p σ))
+  · exact fun h ↦ h.1
+
+/-- The second equality of Theorem A at every prime level, on the full groups. -/
+theorem geometricClasses_eq_rationalClasses_of_prime : geometricClasses p = rationalClasses p := by
+  unfold geometricClasses rationalClasses
+  rw [geometricDivisors_eq_rationalDivisors_of_prime]
+
+/-- The full cuspidal subgroup at prime level is generated by the cusp difference. -/
+theorem rationalClasses_eq_zmultiples : rationalClasses p = AddSubgroup.zmultiples (rationalCuspClass p) := by
+  rw [← geometricClasses_eq_rationalClasses_of_prime]
+  ext x
+  constructor
+  · rintro ⟨D, hD, hx⟩
+    obtain ⟨n, rfl⟩ := exists_zsmul_cuspidalDivisor p hD
+    refine ⟨n, Subtype.ext ?_⟩
+    exact ((QuotientAddGroup.mk' _).map_zsmul n (cuspidalDivisor₀ p)).symm.trans hx
+  · rintro ⟨n, rfl⟩
+    exact (geometricClasses p).zsmul_mem ⟨cuspidalDivisor₀ p, cuspDivisor_mem p, rfl⟩ n
+
+/-- The order of the prime-level rational cuspidal subgroup. -/
+theorem natCard_rationalClasses_of_prime :
+    Nat.card (rationalClasses p) = (p - 1) / Nat.gcd (p - 1) 12 := by
+  rw [rationalClasses_eq_zmultiples, Nat.card_zmultiples, ← AddSubgroup.addOrderOf_coe]
+  exact addOrderOf_cuspidalClass_eq_eisensteinNumerator p (sharpUnitInvariant p) (sharpUnitNecessary p)
+
+#print axioms geometricClasses_eq_rationalClasses_of_prime
+#print axioms rationalClasses_eq_zmultiples
+#print axioms natCard_rationalClasses_of_prime
+
+end ModularCurve.Cuspidal
