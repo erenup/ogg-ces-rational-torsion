@@ -1,0 +1,100 @@
+name = "OggCESUpstreamChecks"
+version = "0.1.0"
+defaultTargets = [
+  "UnifiedTheoremA",
+  "RationalHecke", "RationalHeckeAtChar", "RationalHeckeNorm",
+  "RationalHeckeDescent", "RationalTorsionClasses", "FourierPrincipalDivisors",
+  "GenusZeroTorsion", "PrimeCuspidal", "AffineCuspidalCriterion", "GoodPrimeTorsionBound",
+  "GoodFibreWeilBound", "LevelElevenTorsion", "RationalTorsionPatterns", "FourierTranslatedOrders", "OggCES"
+]
+
+[[require]]
+name = "flt_e2e"
+git = "https://github.com/anthropics/fermats-last-theorem"
+rev = "6e837e75355538c7f80bab5b956861e86c4eacc2"
+
+[[lean_lib]]
+name = "RationalHecke"
+
+[[lean_lib]]
+name = "OggCES"
+roots = ["OggCES.RationalGoodReduction", "OggCES.SupportedDescent"]
+globs = ["OggCES.+"]
+
+[[lean_lib]]
+name = "RelativeRationalGood"
+
+[[lean_lib]]
+name = "RationalHeckeAtChar"
+
+[[lean_lib]]
+name = "GenusZeroTorsion"
+
+[[lean_lib]]
+name = "RationalHeckeDivisor"
+
+[[lean_lib]]
+name = "RationalCuspidal"
+
+[[lean_lib]]
+name = "PrimeCuspidal"
+
+[[lean_lib]]
+name = "RationalHeckeNorm"
+
+[[lean_lib]]
+name = "RationalModularFunctions"
+
+[[lean_lib]]
+name = "RationalHeckeDescent"
+
+[[lean_lib]]
+name = "FourierLevelDegree"
+
+[[lean_lib]]
+name = "RationalTorsionFunctions"
+
+[[lean_lib]]
+name = "RationalTorsionClasses"
+
+[[lean_lib]]
+name = "FourierGaussProlongation"
+
+[[lean_lib]]
+name = "FourierPrincipalDivisors"
+
+[[lean_lib]]
+name = "AffineCuspidalCriterion"
+
+[[lean_lib]]
+name = "GoodPrimeTorsionBound"
+
+[[lean_lib]]
+name = "GoodFibreWeilBound"
+
+[[lean_lib]]
+name = "LevelElevenTorsion"
+
+[[lean_lib]]
+name = "RationalFourierCoordinates"
+
+[[lean_lib]]
+name = "RationalFourierTorsion"
+
+[[lean_lib]]
+name = "RationalFourierPatterns"
+
+[[lean_lib]]
+name = "RationalTorsionPatterns"
+
+[[lean_lib]]
+name = "FourierScalarExtension"
+
+[[lean_lib]]
+name = "FourierGeometricOrders"
+
+[[lean_lib]]
+name = "FourierTranslatedOrders"
+
+[[lean_lib]]
+name = "UnifiedTheoremA"

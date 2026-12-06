@@ -1,0 +1,17 @@
+name = "UnboundedDenominators"
+version = "0.1.0"
+defaultTargets = ["UnboundedDenominators"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "5d3d31c50c7b58ed18150f0b58034c12cf3c6afa"
+
+[[lean_lib]]
+name = "UnboundedDenominators"
+roots = ["UnboundedDenominators"]
+
+[[lean_lib]]
+name = "OggCES"
+globs = ["OggCES.+"]

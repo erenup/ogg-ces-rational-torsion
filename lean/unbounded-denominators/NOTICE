@@ -1,0 +1,13 @@
+The unbounded denominators theorem in Lean 4
+Copyright 2026 The authors
+
+This work is licensed under the Apache License, Version 2.0 (see the file LICENSE).
+
+It depends on Mathlib (https://github.com/leanprover-community/mathlib4), which is also licensed under the
+Apache License, Version 2.0.
+
+The Lean files in OggCES/Vendor/Ihara/ are adapted from a public Lean formalization of Fermat's Last Theorem,
+licensed under the Apache License, Version 2.0. Its copyright notice, the attribution notices of the works it
+derives from, and a description of the changes made in this port are reproduced in OggCES/Vendor/Ihara/LICENSE,
+OggCES/Vendor/Ihara/NOTICE, OggCES/Vendor/Ihara/ATTRIBUTION.md and OggCES/Vendor/Ihara/PORT.md. They apply to
+the files in that folder.

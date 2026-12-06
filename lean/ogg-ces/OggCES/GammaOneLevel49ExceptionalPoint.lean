@@ -1,0 +1,106 @@
+import OggCES.GammaOneActualAppendixQuotients
+import OggCES.GammaOneLevel49UnitDivisor
+import OggCES.GammaOneCompactKummer
+
+/-! # An actual rational point of order two outside the rational cusp differences at level 49 -/
+
+noncomputable section
+namespace OggCES.J1.Cuspidal
+
+open AlgebraicCurve ModularCurve OggCES.J1.Yang
+variable {N : ℕ} [NeZero N] {ι : Type*}
+
+/-- A divisor whose class is represented by rational cusp differences has the
+same nonrational orbit coefficients as a principal Yang divisor. -/
+theorem projection_mem_of_class_in_differences (odd : Odd N) (cop : N.Coprime 12)
+    (L : ι → ProperCuspLabel N) (A : invariantPoleDivisors N) (cls : invariantClass N A ∈ rationalCuspDifferences N) :
+    cuspOrbitProjection (fun i ↦ (L i).val.cusp) A ∈ (labeledYangOrders odd L).range := by
+  let f := cuspOrbitProjection (fun i ↦ (L i).val.cusp)
+  have six := cop.of_dvd_right (by decide : 6 ∣ 12)
+  have vanish : (differenceDivisors N).map f = ⊥ := by
+    apply (AddSubgroup.map_eq_bot_iff (differenceDivisors N)).mpr
+    rw [differenceDivisors,AddSubgroup.closure_le]
+    rintro _ ⟨v,w,rfl⟩
+    change f (cuspDifference N v w) = 0
+    funext i
+    have ne (t : RationalCusp N) : (L i).val.cusp.val ≠ t.val := by
+      intro eqn
+      apply (L i).property
+      apply (label_fixed_iff_denominator six _).mp
+      rw [eqn]
+      exact t.property.2
+    change (Finsupp.single v.val (1:ℤ) - Finsupp.single w.val 1 : GeometricPlace N →₀ ℤ) (L i).val.cusp.val = 0
+    rw [Finsupp.sub_apply,Finsupp.single_eq_of_ne (ne v),Finsupp.single_eq_of_ne (ne w),sub_zero]
+  have member : A ∈ differenceDivisors N ⊔ (yangDivisor odd).range := (cuspDifferences_comap odd cop) ▸ cls
+  have image : f A ∈ (differenceDivisors N ⊔ (yangDivisor odd).range).map f := ⟨A,member,rfl⟩
+  rw [AddSubgroup.map_sup,vanish,sup_of_le_right bot_le,AddMonoidHom.map_range] at image
+  exact image
+
+namespace At49
+
+/-- The divisor Z₀−Z∞ in Proposition (ppindex)(b). At the orbits above zero
+its coefficient is one, at rational cusps it is minus one, and at intermediate
+cusps it is zero. Its class has exact order two and is outside C∞(49). -/
+theorem marked_fricke_cusp_class :
+    ∃ A : invariantPoleDivisors 49,
+      (∀ l : SignedCuspLabel 49, A.val.val l.cusp.val =
+        if l.denominator = 1 then 1 else if l.denominator = 49 then -1 else 0) ∧
+      addOrderOf (invariantClass 49 A) = 2 ∧ invariantClass 49 A ∉ rationalCuspDifferences 49 := by
+  obtain ⟨D,fixed,killed,mult⟩ := divide_compact_divisor 49 2 (by decide) allFactors allFactors_even
+  have supported : D ∈ OggCES.J0.UpstreamModular.poleDivisors (k:=AlgebraicClosure ℚ) (geometricJ 49) := by
+    intro v reg
+    have e := mult v
+    have zero := rationalFunction_open_unit 49 (by decide) (fun _ ↦ 1) ((admissible_iff_yangLattice 49 _).mp Level49.ones_divisor.1) v reg
+    change v.ord (rationalFunctionHom (x1FunctionField 49) allFactors.val) = 0 at zero
+    rw [zero] at e
+    omega
+  let A : invariantPoleDivisors 49 := ⟨D,supported,fixed⟩
+  have coeff (l : SignedCuspLabel 49) : A.val.val l.cusp.val =
+      if l.denominator = 1 then 1 else if l.denominator = 49 then -1 else 0 := by
+    have e := mult l.cusp.val
+    rw [allFactors_order] at e
+    change (2 : ℤ) * A.val.val l.cusp.val = _ at e
+    split_ifs at e ⊢ <;> omega
+  let L : Fin 4 → ProperCuspLabel 49 := squareCuspLabel (p:=7) (by decide) (by decide)
+  let coords := cuspOrbitProjection (fun i ↦ (L i).val.cusp)
+  let v0 (i : Fin 4) : ℤ := if i.val=0 then 1 else 0
+  have vector : coords A = v0 := by
+    funext i
+    have e := mult (L i).val.cusp.val
+    rw [allFactors_order] at e
+    change (2:ℤ)*coords A i = _ at e
+    have den : (L i).val.denominator = if i.val=0 then 1 else 7 := squareCuspLabel_denominator (p:=7) (by decide) (by decide) i
+    by_cases z : i.val=0
+    · rw [if_pos (den.trans (if_pos z))] at e
+      change coords A i = if i.val=0 then 1 else 0
+      rw [if_pos z]
+      omega
+    · have seven := den.trans (if_neg z)
+      rw [if_neg (by omega : (L i).val.denominator ≠ 1),if_neg (L i).property] at e
+      change coords A i = if i.val=0 then 1 else 0
+      rw [if_neg z]
+      omega
+  let x := invariantClass 49 A
+  have outside : x ∉ rationalCuspDifferences 49 := by
+    intro h
+    have mem := projection_mem_of_class_in_differences (N:=49) (by decide) (by decide) L A h
+    change coords A ∈ (labeledYangOrders (N:=49) (by decide) L).range at mem
+    have inLat : coords A ∈ Level49.lattice := At49.orders_range.le mem
+    rw [vector] at inLat
+    have even := (Level49.inProjection_iff _).mp ((Level49.mem_lattice v0).mp inLat)
+    change (2:ℤ) ∣ 1+0+0+0 at even
+    norm_num at even
+  have two : (2:ℕ) • x = 0 := Subtype.ext killed
+  have nonzero : x ≠ 0 := fun e ↦ outside (e.symm ▸ (rationalCuspDifferences 49).zero_mem)
+  exact ⟨A, coeff, addOrderOf_eq_prime two nonzero, outside⟩
+
+/-- Proposition (ppindex)(b) gives a rational point of exact order two
+outside the group generated by differences of rational cusps. -/
+theorem exists_order_two_outside_differences :
+    ∃ x : rationalJOne 49, addOrderOf x = 2 ∧ x ∈ rationalCuspidalClasses 49 ∧ x ∉ rationalCuspDifferences 49 := by
+  obtain ⟨A, _, order, outside⟩ := marked_fricke_cusp_class
+  exact ⟨invariantClass 49 A, order, ⟨A, rfl⟩, outside⟩
+
+end At49
+end OggCES.J1.Cuspidal
+

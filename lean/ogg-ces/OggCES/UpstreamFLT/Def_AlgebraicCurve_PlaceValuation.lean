@@ -1,0 +1,1 @@
+import Definitions.Def_AlgebraicCurve_RatFuncPlaces
