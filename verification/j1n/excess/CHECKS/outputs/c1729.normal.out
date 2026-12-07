@@ -1,0 +1,9 @@
+|S|=9 logarithm generators=[(1, 1, 1)] residues mod 7,13,19=[(3, 2, 2)]; fixed rank=71; orbit Smith valuations={0: 68, 1: 3}; weight image order=1
+|S|=9 logarithm generators=[(1, 1, 2)] residues mod 7,13,19=[(3, 2, 4)]; fixed rank=71; orbit Smith valuations={0: 68, 1: 3}; weight image order=1
+|S|=9 logarithm generators=[(1, 2, 1)] residues mod 7,13,19=[(3, 4, 2)]; fixed rank=71; orbit Smith valuations={0: 68, 1: 3}; weight image order=1
+|S|=9 logarithm generators=[(1, 2, 2)] residues mod 7,13,19=[(3, 4, 4)]; fixed rank=71; orbit Smith valuations={0: 68, 1: 3}; weight image order=1
+|S|=27 logarithm generators=[(1, 2, 1), (0, 1, 0)] residues mod 7,13,19=[(3, 4, 2), (1, 2, 1)]; fixed rank=23; orbit Smith valuations={0: 21, 1: 2}; weight image order=1
+|S|=27 logarithm generators=[(1, 2, 2), (0, 1, 0)] residues mod 7,13,19=[(3, 4, 4), (1, 2, 1)]; fixed rank=23; orbit Smith valuations={0: 21, 1: 2}; weight image order=1
+|S|=27 logarithm generators=[(1, 2, 2), (0, 1, 1)] residues mod 7,13,19=[(3, 4, 4), (1, 2, 2)]; fixed rank=23; orbit Smith valuations={0: 21, 1: 2}; weight image order=1
+|S|=27 logarithm generators=[(1, 2, 1), (0, 1, 2)] residues mod 7,13,19=[(3, 4, 2), (1, 2, 4)]; fixed rank=23; orbit Smith valuations={0: 21, 1: 2}; weight image order=1
+N=1729: 50 subgroups, c=1 for 8 of them, W(T^S)=0 for all 8

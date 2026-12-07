@@ -27,6 +27,7 @@ ordinary = {
     'orbital_index.controls': ('orbital_index', '--controls'),
     'second_method.1729': ('second_method', '1729'), 'second_method.1729.list': ('second_method', '1729 list'),
     'second_method.controls': ('second_method', 'controls'), 'row_generators': ('row_generators', ''),
+    'c1729': ('c1729', ''),
 }
 negative = {
     'loop_195_edge': ('loops/windings', '--level 195 --mutate edge', 1),
@@ -39,6 +40,7 @@ negative = {
     'strata_scalar': ('strata', '--mutate scalar', 1), 'resonance_bad': ('resonance', '--mutate', 1),
     'winding.plant': ('winding', '--plant-sign', 2), 'ternary.plant': ('ternary', '--drop-face', 2),
     'eta_character_bad': ('eta_character', '--mutate', 1), 'row_generators_residue': ('row_generators', '--mutate residue', 1),
+    'c1729_roots': ('c1729', '--mutate keep-roots', 1), 'c1729_frobenius': ('c1729', '--mutate frobenius', 1),
 }
 
 

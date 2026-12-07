@@ -1,6 +1,6 @@
 # excess
 
-Computations for: Theorems 25.1, 25.3, 25.5 and 25.6; Proposition 25.7 (the pairs computed).
+Computations for: Theorems 25.1, 25.3, 25.5 and 25.6; Proposition 25.7 (the pairs computed); the weight images at level $1729$ for the eight subgroups with $c=1$ (`CHECKS/c1729.py`).
 
 Run each command from the working directory listed, with `python3 -I -B` and with `python3 -I -B -O`. It must exit with the status listed in `../COMMANDS.tsv` and, where a recorded output is listed, print exactly that file: on standard output, or, for a command that must refuse, on standard error (the column `stream` of `../COMMANDS.tsv` says which). Some commands of the larger folders run for several minutes.
 
@@ -51,6 +51,9 @@ Run each command from the working directory listed, with `python3 -I -B` and wit
 | `.` | `CHECKS/second_method.py 1729` | `CHECKS/outputs/second_method.1729.normal.out` | `CHECKS/outputs/second_method.1729.optimized.out` |
 | `.` | `CHECKS/second_method.py 1729 list` | `CHECKS/outputs/second_method.1729.list.normal.out` | `CHECKS/outputs/second_method.1729.list.optimized.out` |
 | `.` | `CHECKS/second_method.py controls` | `CHECKS/outputs/second_method.controls.normal.out` | `CHECKS/outputs/second_method.controls.optimized.out` |
+| `.` | `CHECKS/c1729.py` | `CHECKS/outputs/c1729.normal.out` | `CHECKS/outputs/c1729.optimized.out` |
+| `.` | `CHECKS/c1729.py --mutate keep-roots` | `CHECKS/outputs/c1729_roots.normal.out` | `CHECKS/outputs/c1729_roots.optimized.out` |
+| `.` | `CHECKS/c1729.py --mutate frobenius` | `CHECKS/outputs/c1729_frobenius.normal.out` | `CHECKS/outputs/c1729_frobenius.optimized.out` |
 | `.` | `CHECKS/row_generators.py` | `CHECKS/outputs/row_generators.normal.out` | `CHECKS/outputs/row_generators.optimized.out` |
 | `.` | `CHECKS/loops/windings.py --level 195 --mutate edge` | `CHECKS/outputs/loop_195_edge.normal.out` | `CHECKS/outputs/loop_195_edge.optimized.out` |
 | `.` | `CHECKS/loops/windings.py --level 195 --mutate unsigned` | `CHECKS/outputs/loop_195_unsigned.normal.out` | `CHECKS/outputs/loop_195_unsigned.optimized.out` |
