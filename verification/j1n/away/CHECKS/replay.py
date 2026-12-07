@@ -20,6 +20,10 @@ CASES = (
         ('wrong-action', 'coefficient action does not fix every geometric cusp'),
         ('omit-infinity', 'split counts and the disjoint involution do not force a unique cusp order'),
     )),
+    ('odd2p', 'odd2p.py', (), (
+        ('level-14', 'point count is even'),
+        ('nonsplit-prime', 'prime does not split completely in Q(zeta_p)'),
+    )),
 )
 
 

@@ -1,0 +1,3 @@
+p 11 ; level 22 genus 6 ; r 67 points 84462890625 parity 1
+p 13 ; level 26 genus 10 ; r 521 points 1015349996487186391699015425 parity 1
+odd counts at split primes, so no point of order 2 over Q(zeta_p) for p in [11, 13]

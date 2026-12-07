@@ -119,7 +119,7 @@ The folders added with this version, and the statements of the paper to which th
 | `relations/` | Theorem 23.3 and Proposition 23.4 (generators and relations); Proposition 24.13 (the extensions at the thirteen pairs) |
 | `mixed/` | the curves $`X_1(M,N)`$ in their form over $`\mathbf{Q}`$ (Corollary 24.9) |
 | `excess/` | Theorems 25.1, 25.3, 25.5 and 25.6; Proposition 25.7 (`principal.py`, `second_method.py`) |
-| `away/` | Theorem 26.1; Proposition 27.1 |
+| `away/` | Theorem 26.1; Proposition 27.1; the odd point counts of $`J_1(22)`$ and $`J_1(26)`$ at primes that split completely in $`\mathbf{Q}(\zeta_{11})`$ and $`\mathbf{Q}(\zeta_{13})`$ (`odd2p.py`) |
 | `seventeen_pairs/` | Proposition 26.4 and the section on the pair $`(3,18)`$ |
 | `fixed_classes/` | Proposition 27.12 (`fixed_stable.py`, `rows_all.py`) |
 | `level2p/` | Theorem 27.2 |
